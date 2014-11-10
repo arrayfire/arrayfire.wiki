@@ -1,4 +1,4 @@
-These are the build steps to compile ArrayFire from source on OSX. We use Homebrew to install dependencies
+These are the build steps to compile ArrayFire from source on OSX. We use [Homebrew](http://brew.sh/) to install dependencies.
 
 Overview:
 * [Getting ArrayFire](#getting-arrayfire)
@@ -11,15 +11,17 @@ Overview:
     * [Installing ArrayFire](#installing-arrayfire)
     * [Running Tests and Examples](#running-tests-and-examples)
 
-##Installing Dependencies
+## Installing Dependencies
 
 ### General Dependencies
+
 Required: clang++, git, subversion, make, cmake
 Recommended: FreeImage
 
 Command: `brew install git subversion cmake freeimage`
 
 ### CPU Build Dependencies
+
 Required: Accelerate Framework, libfftw (brew)
 
 ``` bash
@@ -27,6 +29,7 @@ brew install fftw
 ```
 
 ### CUDA Build Dependencies
+
 Required: CUDA 6.0 and up, Boost (shared_ptr component)
 
 Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
@@ -41,10 +44,12 @@ You can choose to install individual components if you wish.
 
 You can install CUDA using the pkg file from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
 
-*We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
+* We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
 
 ### OpenCL Build Dependencies
-Required: 
+
+Required:
+
 * [clBLAS](https://github.com/arrayfire/clBLAS)
 * [clFFT](https://github.com/arrayfire/clBLAS)
 * [Boost.Compute](https://github.com/kylelutz/compute)
@@ -58,23 +63,21 @@ Install boost: `brew install boost`
 Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
 ``` bash
 cd /path/to/dir
-git clone git@github.com/arrayfire/clBLAS.git
-cd clBLAS
-mkdir build
-cd build
+git clone https://github.com/arrayfire/clBLAS.git && cd clBLAS
+mkdir build && cd build
 cmake ../src -DCMAKE_BUILD_TYPE=Release
-make
-make install #installs to build/package
+make && make install # installs to build/package
 ```
 
 Commands for Boost.Compute
 ``` bash
 cd /path/to/dir
-git clone git@github.com/kylelutz/compute.git
+git clone https://github.com/kylelutz/compute.git
 ```
 Boost.Compute is a header only library and is not required to be installed on the system paths.
 
 ## Building ArrayFire
+
 CMake Options:
 
 | Options            | Descrition             | Default     | 
@@ -89,13 +92,13 @@ CMake Options:
 Commands:
 ``` bash
 cd /path/to/dir/arrayfire
-mkdir build
-cd build
+mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
 make -j8   # or number of threads of your choosing
 ```
 
 ### Installing ArrayFire
+
 The default installation prefix is /usr/local. That is, includes are installed to `/usr/local/include`, libs are installed to `/usr/local/lib`, tests and examples are installed to `/usr/local/arrayfire`.
 
 To change the install prefix use 
