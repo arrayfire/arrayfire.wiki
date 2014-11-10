@@ -11,7 +11,7 @@ git clone -b master --recursive git@github.com:arrayfire/arrayfire
 ### Build Instructions
 
 * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Ubuntu)
-* [OSX]()
+* [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
 * [Windows](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions)
 
 ### Directory Structure
