@@ -11,12 +11,6 @@ Overview:
     * [Installing ArrayFire](#installing-arrayfire)
     * [Running Tests and Examples](#running-tests-and-examples)
 
-##Getting ArrayFire
-Clone ArrayFire
-```bash
-git clone --recursive git@github.com:arrayfire/arrayfire
-```
-
 ##Installing Dependencies
 
 ### General Dependencies
