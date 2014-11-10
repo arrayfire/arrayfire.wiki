@@ -16,18 +16,18 @@ Clone or download: https://github.com/arrayfire/arrayfire/
 
 ##Installing Dependencies
 
-### General
+### General Dependencies
 Required: gcc, g++, git, subversion, make, 
 Recommended: FreeImage
 
 Command: `sudo apt-get install build-essentials git subversion libfreeimage-dev`
 
-### CPU
+### CPU Build Dependencies
 Required: A blas library - atlas, cblas, etc. libfftw3
 
 Command: `sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev`
 
-### CUDA
+### CUDA Build Dependencies
 Required: CUDA 6.0 and up
 Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
 
@@ -39,7 +39,7 @@ Note: The run files on NVIDIA's website are designed to run across multiple dist
 
 *We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
 
-### OpenCL
+### OpenCL Build Dependencies
 Required: [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.com/arrayfire/clBLAS), [Boost.Compute](https://github.com/kylelutz/compute), Boost
 
 An OpenCL SDK
@@ -80,13 +80,14 @@ CMake Options:
 | BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
 | BUILD_EXAMPLES     | Builds Examples        | ON          |
 | BUILD_TESTS        | Builds Tests           | ON          |
+| CMAKE_BUILD_TYPE   | Build type             | Debug       |
 
 Commands:
 ```
 cd /path/to/dir/arrayfire
 mkdir build
 cd build
-cmake .. -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
+cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
 make -j8   # or number of threads of your choosing
 ```
 
