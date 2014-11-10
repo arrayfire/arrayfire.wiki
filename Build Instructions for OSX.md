@@ -17,7 +17,6 @@ Clone ArrayFire
 git clone --recursive git@github.com:arrayfire/arrayfire.git
 ```
 
-
 ##Installing Dependencies
 
 ### General Dependencies
