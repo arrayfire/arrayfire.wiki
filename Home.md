@@ -4,7 +4,7 @@ Welcome to the _**arrayfire**_ wiki!
 
 ### Build Instructions
 
-* [Linux](https://github.com/arrayfire/arrayfire/wiki/Building-ArrayFire-on-Ubuntu)
+* [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Ubuntu)
 * [OSX]()
 * [Windows](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions)
 
