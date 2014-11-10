@@ -1,4 +1,4 @@
-These are the build steps to compile ArrayFire from source on Ubuntu. Other distributions can use the respective commands to get the dependencies.
+The instructions are based on Ubuntu 14.04. Change the packages and package manager to the distro of your choice.
 
 Overview:
 * [Getting ArrayFire](#getting-arrayfire)
