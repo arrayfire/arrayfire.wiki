@@ -1,0 +1,108 @@
+These are the build steps to compile ArrayFire from source on Ubuntu. Other distributions can use the respective commands to get the dependencies.
+
+Overview:
+* [Getting ArrayFire](#getting-arrayfire)
+* [Installing dependencies](#installing-dependencies)
+    * [General dependencies](#general-dependencies)
+    * [CPU Build dependencies](#cpu-build-dependencies)
+    * [CUDA Build dependencies](#cuda-build-dependencies)
+    * [OpenCL Build dependencies](#opencl-build-dependencies)
+* [Building ArrayFire](#building-arrayfire)
+    * [Installing ArrayFire](#installing-arrayfire)
+    * [Running Tests and Examples](#running-tests-and-examples)
+
+##Getting ArrayFire
+Clone or download: https://github.com/arrayfire/arrayfire/
+
+##Installing Dependencies
+
+### General
+Required: gcc, g++, git, subversion, make, 
+Recommended: freeimage
+
+Command: `sudo apt-get install build-essentials git subversion libfreeimage-dev`
+
+### CPU
+Required: A blas library - atlas, cblas, etc. libfftw3
+
+Command: `sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev`
+
+### CUDA
+Required: CUDA 6.0 and up
+Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
+
+Installation:
+
+You can install CUDA using either the deb package in apt-get, the deb package from NVIDIA's website or the run file from NVIDIA's website.
+
+Note: The run files on NVIDIA's website are designed to run across multiple distributions. So even if your distribution or version is not listed, you can download the closest cousin and run it.
+
+*We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
+
+### OpenCL
+Required: clBLAS, clFFT, Boost.Compute, Boost
+
+clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
+
+Install boost: `sudo apt-get install libboost-all-dev`
+
+Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
+```
+cd /path/to/dir
+git clone git@github.com/arrayfire/clBLAS.git
+cd clBLAS
+mkdir build
+cd build
+cmake ../src -DCMAKE_BUILD_TYPE=Release
+make
+make install #installs to build/package
+```
+
+Commands for Boost.Compute
+```
+cd /path/to/dir
+git clone git@github.com/kylelutz/compute.git
+```
+Boost.Compute is a header only library and is not required to be installed on the system paths.
+
+## Building ArrayFire
+CMake Options:
+| Options            | Descrition             | Default     | 
+| ------------------ | ---------------------- | ----------- |
+| BUILD_CPU          | Enable CPU Build       | ON          |
+| BUILD_CUDA         | Enable CUDA Build      | OFF         |
+| BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
+| BUILD_EXAMPLES     | Builds Examples        | ON          |
+| BUILD_TESTS        | Builds Tests           | ON          |
+
+Commands:
+```
+cd /path/to/dir/arrayfire
+mkdir build
+cd build
+cmake .. -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
+make -j8   # or number of threads of your choosing
+```
+
+### Installing ArrayFire
+The default installation prefix is /usr/local. That is, includes are installed to `/usr/local/include`, libs are installed to `/usr/local/lib`, tests and examples are installed to `/usr/local/arrayfire`.
+To change the install prefix use `cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir`.
+Then run `make install` (sudo is installing to system directories).
+
+### Running Tests and Examples
+Run tests:
+```
+cd /path/to/dir/arrayfire/build
+# Choose you preferred command
+make test                      # runs all test
+ctest                          # runs all test
+ctest -R substring             # runs all tests that match the substring
+CTEST_OUTPUT_ON_FAILURE ctest  # runs tests while printing output only if a test fails
+./test/testname_backend        # runs single test with output
+```
+
+Run examples:
+```
+cd /path/to/dir/arrayfire/build
+./examples/example_backend
+```
