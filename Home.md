@@ -1,6 +1,12 @@
-Welcome to the _**arrayfire**_ wiki!
+Welcome to the **arrayfire** wiki!
 
-### [Project Overview](https://github.com/arrayfire/arrayfire/wiki/Project-Overview)
+### Getting ArrayFire
+
+Clone ArrayFire and its submodules using the following command:  
+
+``` bash
+git clone --recursive git@github.com:arrayfire/arrayfire.git
+```
 
 ### Build Instructions
 
@@ -8,4 +14,9 @@ Welcome to the _**arrayfire**_ wiki!
 * [OSX]()
 * [Windows](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions)
 
+### Directory Structure
+
+You can find the layout of the ArrayFire directory structure over [here](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
+
+### Known Issues
 The list of currently known issues/bugs and their corresponding status can be found [here](https://github.com/arrayfire/arrayfire/wiki/Known-Issues).
