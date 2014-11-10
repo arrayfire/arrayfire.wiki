@@ -18,14 +18,16 @@ Required: gcc, g++, git, subversion, make, cmake
 Recommended: FreeImage, cmake-curses-gui
 
 Command:
-```bash
+``` bash
 sudo apt-get install build-essentials git subversion libfreeimage-dev cmake cmake-curse-gui
 ```
 
 ### CPU Build Dependencies
 Required: A blas library - atlas, cblas, etc. libfftw3
 
-Command: `sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev`
+``` bash
+sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev
+```
 
 ### CUDA Build Dependencies
 Required: CUDA 6.0 and up, Boost (shared_ptr component)
@@ -56,10 +58,13 @@ Required:
 
 clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
 
-Install boost: `sudo apt-get install libboost-all-dev`
+Install boost: 
+``` bash
+sudo apt-get install libboost-all-dev
+```
 
 Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
-```bash
+``` bash
 cd /path/to/dir
 git clone git@github.com/arrayfire/clBLAS.git
 cd clBLAS
@@ -90,7 +95,7 @@ CMake Options:
 | CMAKE_BUILD_TYPE   | Build type             | Debug       |
 
 Commands:
-```bash
+``` bash
 cd /path/to/dir/arrayfire
 mkdir build
 cd build
@@ -102,7 +107,7 @@ make -j8   # or number of threads of your choosing
 The default installation prefix is /usr/local. That is, includes are installed to `/usr/local/include`, libs are installed to `/usr/local/lib`, tests and examples are installed to `/usr/local/arrayfire`.
 
 To change the install prefix use 
-```bash
+``` bash
 cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
 ```
 
@@ -110,7 +115,7 @@ Then run `make install` (sudo is installing to system directories).
 
 ### Running Tests and Examples
 Run tests:
-```bash
+``` bash
 cd /path/to/dir/arrayfire/build
 # Choose you preferred command
 make test                      # runs all test
@@ -121,7 +126,7 @@ CTEST_OUTPUT_ON_FAILURE ctest  # runs tests while printing output only if a test
 ```
 
 Run examples:
-```bash
+``` bash
 cd /path/to/dir/arrayfire/build
 ./examples/example_backend
 ```
