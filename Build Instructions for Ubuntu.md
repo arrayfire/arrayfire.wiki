@@ -17,10 +17,13 @@ Clone or download: https://github.com/arrayfire/arrayfire/
 ##Installing Dependencies
 
 ### General Dependencies
-Required: gcc, g++, git, subversion, make, 
-Recommended: FreeImage
+Required: gcc, g++, git, subversion, make, cmake
+Recommended: FreeImage, cmake-curses-gui
 
-Command: `sudo apt-get install build-essentials git subversion libfreeimage-dev`
+Command:
+```bash
+sudo apt-get install build-essentials git subversion libfreeimage-dev cmake cmake-curse-gui
+```
 
 ### CPU Build Dependencies
 Required: A blas library - atlas, cblas, etc. libfftw3
