@@ -28,10 +28,14 @@ Required: A blas library - atlas, cblas, etc. libfftw3
 Command: `sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev`
 
 ### CUDA Build Dependencies
-Required: CUDA 6.0 and up
+Required: CUDA 6.0 and up, Boost (shared_ptr component)
+
 Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
 
 Installation:
+
+Boost: `sudo apt-get install libboost-all-dev`
+You can choose to install individual components if you wish.
 
 You can install CUDA using either the deb package in apt-get, the deb package from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads) or the run file from NVIDIA's website.
 
@@ -40,12 +44,15 @@ Note: The run files on NVIDIA's website are designed to run across multiple dist
 *We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
 
 ### OpenCL Build Dependencies
-Required: [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.com/arrayfire/clBLAS), [Boost.Compute](https://github.com/kylelutz/compute), Boost
-
-An OpenCL SDK
-* [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads)
-* [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
-* [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
+Required: 
+* [clBLAS](https://github.com/arrayfire/clBLAS)
+* [clFFT](https://github.com/arrayfire/clBLAS)
+* [Boost.Compute](https://github.com/kylelutz/compute)
+* Boost
+* An OpenCL SDK
+    * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads)
+    * [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
+    * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
 
 clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
 
