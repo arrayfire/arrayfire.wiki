@@ -1,17 +1,18 @@
+CMake GUI instructions for building arrayfire.
 Overview:
 * [Prerequisites](#prerequisites)
     * [General](#general)
     * [CPU](#cpu-backend)
     * [CUDA](#cuda-backend)
     * [OpenCL](#opencl-backend)
-* [Building ArrayFire](#arrayfire-build-instructions-using-cmake-gui)
+* [Building ArrayFire](#arrayfire-build-instructions)
     * [Common Steps](#common-steps)
     * [CPU](#cpu-backend-1)
     * [CUDA](#cuda-backend-1)
     * [OpenCL](#opencl-backend-1)
 * [Build & Installation Instructions for Dependencies](#build--installation-instructions-for-dependencies)
     * [Boost](#boost-installation-instructions)
-    * [cl[BLAS|FFT]](#clblasfft-build-instructions-using-cmake-gui)
+    * [cl[BLAS|FFT]](#build-instructions-for-clblasclfft)
     * [FFTW](#fftw-installation-instructions)
     * [FreeImage](#build-instructions-for-freeimage-3160)
 
@@ -19,7 +20,7 @@ Overview:
 
 ## General
 * Microsoft Visual Studio 2013 or later.
-* cmake >= 2.8.9 (cmake, cmake-curses-gui)
+* cmake >= 2.8.9 (cmake)
 * git >= 1.8
 * svn >= 1.6 (subversion)
 * FreeImage - This is optional and build and installation instructions are given below.
@@ -42,7 +43,7 @@ Overview:
 * [Boost.Compute](http://github.com/kylelutz/compute)
 * [Boost](http://boost.org) >= 1.48
 
-## ArrayFire Build Instructions Using CMake GUI
+## ArrayFire Build Instructions
 Few entries/variables corresponding to the dependency libraries need to be added and set using CMake GUI to successfully build arrayfire. Lets first look the common variables that need to be set for all backends (cpu, CUDA, OpenCL) followed by backend specific details.
 ### Common Steps
 * FreeImage - this is an dependency that is common to all three backends but also optional. Install instructions for the FreeImage library can be found [here](#build--installation-instructions-for-dependencies).
@@ -79,7 +80,7 @@ No Additional steps are required other than adding Boost and FreeImage entries. 
 ## Boost Installation Instructions
 Boost headers along with the built-in libraries are available for download from [here](http://sourceforge.net/projects/boost/files/boost-binaries/). Once you download the Visual Studio 2013 related installer, follow through the standard installation procedure using the installer and a make note of the installation path of boost. This path will be later used for building clBLAS, clFFT and arrayfire.
 
-## cl[BLAS|FFT] Build Instructions Using CMake GUI.
+## Build Instructions for clBLAS/clFFT.
 1. Create directory named `build` under repository.
 2. Open CMake GUI and set source directory to `<repo name>\src` and the build directory to the newly created `build` directory.
 3. Make sure the check boxes `Grouped` and `Advanced` are checked and hit the `Configure` button.
