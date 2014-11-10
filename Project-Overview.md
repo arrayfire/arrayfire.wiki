@@ -22,16 +22,3 @@ The hierarchy of __**arrayfire**__ source files is as described below
 └── test - Unit test source files
     └── data - Unit tests data, it is a git submodule.
 ```
-
-The typical execution flow for any specific function in __**arrayfire**__ library would take the below route.
-
-                             <src/backend/function_name.cpp>
-                                        |
-                                       \|/
-            ---------------------------------------------------------
-            |                           |                           |
-           \|/                         \|/                         \|/
-    <src/backend/cpu/*.cpp>     <src/backend/cuda/*.cpp>    <src/backend/opencl/*.cpp>
-                                        |                                    |
-                                       \|/                                  \|/
-                             <src/backend/cuda/kernel/*.cu> <src/backend/opencl/kernel/*.cl>
