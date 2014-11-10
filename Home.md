@@ -8,7 +8,4 @@ Welcome to the _**arrayfire**_ wiki!
 * [OSX]()
 * [Windows](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions)
 
-### Contribution Guidelines
-TODO
-
 The list of currently known issues/bugs and their corresponding status can be found [here](https://github.com/arrayfire/arrayfire/wiki/Known-Issues).
