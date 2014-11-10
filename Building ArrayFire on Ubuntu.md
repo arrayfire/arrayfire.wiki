@@ -40,7 +40,7 @@ Note: The run files on NVIDIA's website are designed to run across multiple dist
 *We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
 
 ### OpenCL
-Required: [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.com/arrayfire/clBLAS), [Boost.Compute](https://github.com/kylelutz/compute], Boost
+Required: [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.com/arrayfire/clBLAS), [Boost.Compute](https://github.com/kylelutz/compute), Boost
 
 An OpenCL SDK
 * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads)
