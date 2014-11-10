@@ -44,7 +44,8 @@ Required: [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.
 
 An OpenCL SDK
 * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads)
-* [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
+* [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
+* [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
 
 clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
 
