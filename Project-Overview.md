@@ -10,7 +10,7 @@ The hierarchy of __**arrayfire**__ source files is as described below
 │   ├── array - CPP wrappers for C-API, in general this would be a frontend.
 │   └── backend
 │       ├── cpu - Mostly sequential algorithms.
-│       │   └── TNJ - cpu backend JIT (TNJ - Totally Not JIT) implementation.
+│       │   └── TNJ - Element wise operations.
 │       ├── cuda
 │       │   ├── JIT - cuda backend JIT source files
 │       │   ├── kernel - cuda kernel files(.cl) and wrapper functions
