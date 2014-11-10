@@ -13,11 +13,11 @@ The hierarchy of __**arrayfire**__ source files is as described below
 │       │   └── TNJ - Element wise operations.
 │       ├── cuda
 │       │   ├── JIT - cuda backend JIT source files
-│       │   ├── kernel - cuda kernel files(.cl) and wrapper functions
+│       │   ├── kernel - cuda kernels and wrapper functions
 │       │   └── ptx - PTX files for CUDA Math functions.
 │       ├── opencl
 │       │   ├── JIT - OpenCL backend JIT source files
-│       │   └── kernel - opencl kernel files(.cl) and wrapper functions
+│       │   └── kernel - opencl kernels and wrapper functions
 │       └── template - skeleton structure for adding new backend
 └── test - Unit test source files
     └── data - Unit tests data, it is a git submodule.
