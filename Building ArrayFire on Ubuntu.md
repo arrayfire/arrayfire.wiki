@@ -67,6 +67,7 @@ Boost.Compute is a header only library and is not required to be installed on th
 
 ## Building ArrayFire
 CMake Options:
+
 | Options            | Descrition             | Default     | 
 | ------------------ | ---------------------- | ----------- |
 | BUILD_CPU          | Enable CPU Build       | ON          |
