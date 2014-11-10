@@ -22,7 +22,9 @@ Command: `brew install git subversion cmake libfreeimage-dev`
 ### CPU Build Dependencies
 Required: Accelerate Framework, libfftw3 (brew)
 
-Command: `brew install libfftw3-dev`
+``` bash
+brew install libfftw3-dev
+```
 
 ### CUDA Build Dependencies
 Required: CUDA 6.0 and up, Boost (shared_ptr component)
@@ -31,7 +33,10 @@ Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
 
 Installation:
 
-Boost: `sudo apt-get install libboost-all-dev`
+Boost:
+``` bash
+sudo apt-get install libboost-all-dev
+```
 You can choose to install individual components if you wish.
 
 You can install CUDA using the pkg file from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
@@ -51,7 +56,7 @@ clBLAS, clFFT and Boost.Compute are required to be at the same level as the arra
 Install boost: `brew install boost`
 
 Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
-```bash
+``` bash
 cd /path/to/dir
 git clone git@github.com/arrayfire/clBLAS.git
 cd clBLAS
@@ -63,7 +68,7 @@ make install #installs to build/package
 ```
 
 Commands for Boost.Compute
-```bash
+``` bash
 cd /path/to/dir
 git clone git@github.com/kylelutz/compute.git
 ```
@@ -82,7 +87,7 @@ CMake Options:
 | CMAKE_BUILD_TYPE   | Build type             | Debug       |
 
 Commands:
-```bash
+``` bash
 cd /path/to/dir/arrayfire
 mkdir build
 cd build
@@ -94,7 +99,7 @@ make -j8   # or number of threads of your choosing
 The default installation prefix is /usr/local. That is, includes are installed to `/usr/local/include`, libs are installed to `/usr/local/lib`, tests and examples are installed to `/usr/local/arrayfire`.
 
 To change the install prefix use 
-```bash
+``` bash
 cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
 ```
 
@@ -102,7 +107,7 @@ Then run `make install` (sudo is installing to system directories).
 
 ### Running Tests and Examples
 Run tests:
-```bash
+``` bash
 cd /path/to/dir/arrayfire/build
 # Choose you preferred command
 make test                      # runs all test
@@ -113,7 +118,7 @@ CTEST_OUTPUT_ON_FAILURE ctest  # runs tests while printing output only if a test
 ```
 
 Run examples:
-```bash
+``` bash
 cd /path/to/dir/arrayfire/build
 ./examples/example_backend
 ```
