@@ -20,10 +20,10 @@ Recommended: FreeImage
 Command: `brew install git subversion cmake freeimage`
 
 ### CPU Build Dependencies
-Required: Accelerate Framework, libfftw3 (brew)
+Required: Accelerate Framework, libfftw (brew)
 
 ``` bash
-brew install fftw3
+brew install fftw
 ```
 
 ### CUDA Build Dependencies
