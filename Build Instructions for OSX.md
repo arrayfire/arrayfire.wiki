@@ -17,13 +17,13 @@ Overview:
 Required: clang++, git, subversion, make, cmake
 Recommended: FreeImage
 
-Command: `brew install git subversion cmake libfreeimage-dev`
+Command: `brew install git subversion cmake freeimage`
 
 ### CPU Build Dependencies
 Required: Accelerate Framework, libfftw3 (brew)
 
 ``` bash
-brew install libfftw3-dev
+brew install fftw3
 ```
 
 ### CUDA Build Dependencies
