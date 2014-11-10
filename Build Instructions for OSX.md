@@ -35,7 +35,7 @@ Installation:
 
 Boost:
 ``` bash
-sudo apt-get install libboost-all-dev
+brew install boost
 ```
 You can choose to install individual components if you wish.
 
