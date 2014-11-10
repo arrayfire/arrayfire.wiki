@@ -1,0 +1,99 @@
+# Prerequisites
+
+## General
+* Microsoft Visual Studio 2013 or later.
+* cmake >= 2.8.9 (cmake, cmake-curses-gui)
+* git >= 1.8
+* svn >= 1.6 (subversion)
+* FreeImage - This is optional and build and installation instructions are given below.
+
+## CPU Backend
+* cblas - Details on requirements coming soon.
+* FFTW 3.3.x
+
+## CUDA Backend
+* CUDA toolkit >= 6.5
+* [Boost](http://boost.org) >= 1.48
+
+## OpenCL Backend
+* An OpenCL SDK
+  * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 6.5
+  * [AMDAPPSDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) >= 2.9
+  * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl) >= 4.4
+* ArrayFire fork of [clBLAS](http://github.com/arrayfire/clBLAS)
+* ArrayFire fork of [clFFT](http://github.com/arrayfire/clFFT)
+* [Boost.Compute](http://github.com/kylelutz/compute)
+* [Boost](http://boost.org) >= 1.48
+
+## ArrayFire Build Instructions Using CMake GUI
+Few entries/variables corresponding to the dependency libraries need to be added and set using CMake GUI to successfully build arrayfire. Lets first look the common variables that need to be set for all backends (cpu, CUDA, OpenCL) followed by backend specific details.
+### Common Steps
+* FreeImage - this is an dependency that is common to all three backends but also optional. Install instructions for the FreeImage library can be found in the section __Build & Installation Instructions for Dependencies__.
+    * `FREEIMAGE_FOUND` - Check this.
+    * `FREEIMAGE_INCLUDE_PATH` - Set path to include folder.
+    * `FREEIMAGE_LIBRARY` - Set path to freeimage lib file.
+* Boost - this is required for only CUDA and OpenCL backends. Build instructions for the Boost library can be found in the section __Boost Installation Instructions__.
+    1. Add a new entry(hit Add Entry button) and fill in the following details. 
+	    * `Name` = BOOST_INCLUDEDIR
+	    * `Type` = PATH 
+	    * `value ` = \<path to boost headers\>
+    2. Add another new entry and fill in the following details.
+	    * `Name` = BOOST_LIBRARYDIR
+	    * `Type` = PATH 
+	    * `value ` = \<path to boost 64 bit libraries for msvc-12.0\>
+	
+### CPU Backend
+* FFTW - Add the following entries and set pths appropriately. Once the entry `FFTW_ROOT` is set, make sure all the three(double precision, single precision and long double) version of FFTW library are set properly. Install instructions for the FFTW library can be found in the section __Build & Installation Instructions for Dependencies__.
+    * `FFTW_INCLUDE_DIR`
+    * `FFTW_ROOT`
+* CBLAS - Coming soon.
+
+### CUDA Backend
+Only one extra step is required apart from the common CMAKE entries. Also, make sure you have installed CUDA Toolkit.
+* Make sure CUDA_DRIVER_LIBRARY is pointing to the same lib as CUDA_CUDA_LIBRARY. If you are using command line, you can pass the following option 
+string to cmake build command. `-DCUDA_DRIVER_LIBRARY:STRING=<path to cuda.lib>`
+
+
+### OpenCL Backend
+No Additional steps are required other than adding Boost and FreeImage entries. Make sure the backend specific dependency libraries such as clBAS, clFFT, Boost/compute(compute is header only) are built and an OpenCL SDK is installed. Build & Install instructions for the dependency libraries can be found in the section __Build & Installation Instructions for Dependencies__.
+
+# Build & Installation Instructions for Dependencies
+
+## Boost Installation Instructions
+Boost headers along with the built-in libraries are available for download from [here](http://sourceforge.net/projects/boost/files/boost-binaries/). Once you download the Visual Studio 2013 related installer, follow through the standard installation procedure using the installer and a make note of the installation path of boost. This path will be later used for building clBLAS, clFFT and arrayfire.
+
+## cl[BLAS|FFT] Build Instructions Using CMake GUI.
+1. Create directory named `build` under repository.
+2. Open CMake GUI and set source directory to `<repo name>\src` and the build directory to the newly created `build` directory.
+3. Make sure the check boxes `Grouped` and `Advanced` are checked and hit the `Configure` button.
+4. Specify `Visual Studio 12 2013 Win64` as generator with `use default native compilers` selected. Now hit `Finish` button.
+5. We can disable testing module since that is not our purpose. Expand the group named `BUILD` and uncheck `BUILD_TEST`.
+6. Add a new entry(hit Add Entry button) and fill in the following details. 
+	* `Name` = BOOST_INCLUDEDIR
+	* `Type` = PATH 
+	* `value ` = \<path to boost headers\>
+7. Add another new entry and fill in the following details.
+	* `Name` = BOOST_LIBRARYDIR
+	* `Type` = PATH 
+	* `value ` = \<path to boost 64 bit libraries for msvc-12.0\>
+7. Hopefully, configuration ran smoothly and you can hit `Generate` button now.
+8. Go to build directory and open the clBLAS.sln file and build the library.
+Once everything is built, you should be able to find the built library under `buid/package/`.
+
+## FFTW Installation Instructions
+Pre-built binaries are available for windows for download from [here](http://www.fftw.org/install/windows.html). These binaries have only dlls and the definition files, so .lib files have to be created to work with Visual Studio Compilers. Below command needs to be executed from Visual Studio Command Prompt  to create the necessary lib files.
+
+1. Launch Visual Studio Command Prompt and change working directory to where your def files are present.
+2. Execute the command `lib.exe /machine:x64 /def:def_file_path` for each def file.
+Once these commands are executed, you should have the fftw .lib files for all three precision configurations.
+
+## Build Instructions for FreeImage 3.16.0
+This section is optional in which case the built library will not have imageio functions.
+
+1. Open Visual Studio solution file(most latest version) with Visual Studio 2013 and proceed as indicated by the conversion wizard.
+2. Add `#include <algorithm>` to the following cpp files.
+    * ImfTiledMisc.cpp
+    * ImfScanLineInputFile.cpp
+    * ImfTiledOutputFile.cpp
+    * ImathMatrixAlgo.cpp
+3. Build solution and once the build is finished, you can find the dll and lib files under `Dist` folder.
