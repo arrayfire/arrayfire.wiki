@@ -1,3 +1,20 @@
+Overview:
+* [Prerequisites](#prerequisites)
+    * [General](#general)
+    * [CPU](#cpu-backend)
+    * [CUDA](#cuda-backend)
+    * [OpenCL](#opencl-backend)
+* [Building ArrayFire](#arrayfire-build-instructions-using-cmake-gui)
+    * [Common Steps](#common-steps)
+    * [CPU](#cpu-backend-1)
+    * [CUDA](#cuda-backend-1)
+    * [OpenCL](#opencl-backend-1)
+* [Build & Installation Instructions for Dependencies](#build--installation-instructions-for-dependencies)
+    * [Boost](#boost-installation-instructions)
+    * [cl[BLAS|FFT]](#clblasfft-build-instructions-using-cmake-gui)
+    * [FFTW](#fftw-installation-instructions)
+    * [FreeImage](#build-instructions-for-freeimage-3160)
+
 # Prerequisites
 
 ## General
@@ -28,11 +45,11 @@
 ## ArrayFire Build Instructions Using CMake GUI
 Few entries/variables corresponding to the dependency libraries need to be added and set using CMake GUI to successfully build arrayfire. Lets first look the common variables that need to be set for all backends (cpu, CUDA, OpenCL) followed by backend specific details.
 ### Common Steps
-* FreeImage - this is an dependency that is common to all three backends but also optional. Install instructions for the FreeImage library can be found [here](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions#build--installation-instructions-for-dependencies).
+* FreeImage - this is an dependency that is common to all three backends but also optional. Install instructions for the FreeImage library can be found [here](#build--installation-instructions-for-dependencies).
     * `FREEIMAGE_FOUND` - Check this.
     * `FREEIMAGE_INCLUDE_PATH` - Set path to include folder.
     * `FREEIMAGE_LIBRARY` - Set path to freeimage lib file.
-* Boost - this is required for only CUDA and OpenCL backends. Build instructions for the Boost library can be found [here](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions#build--installation-instructions-for-dependencies).
+* Boost - this is required for only CUDA and OpenCL backends. Build instructions for the Boost library can be found [here](#build--installation-instructions-for-dependencies).
     1. Add a new entry(hit Add Entry button) and fill in the following details. 
 	    * `Name` = BOOST_INCLUDEDIR
 	    * `Type` = PATH 
@@ -43,7 +60,7 @@ Few entries/variables corresponding to the dependency libraries need to be added
 	    * `value ` = \<path to boost 64 bit libraries for msvc-12.0\>
 	
 ### CPU Backend
-* FFTW - Add the following entries and set pths appropriately. Once the entry `FFTW_ROOT` is set, make sure all the three(double precision, single precision and long double) version of FFTW library are set properly. Install instructions for the FFTW library can be found [here](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions#build--installation-instructions-for-dependencies).
+* FFTW - Add the following entries and set pths appropriately. Once the entry `FFTW_ROOT` is set, make sure all the three(double precision, single precision and long double) version of FFTW library are set properly. Install instructions for the FFTW library can be found [here](#build--installation-instructions-for-dependencies).
     * `FFTW_INCLUDE_DIR`
     * `FFTW_ROOT`
 * CBLAS - Coming soon.
@@ -55,7 +72,7 @@ string to cmake build command. `-DCUDA_DRIVER_LIBRARY:STRING=<path to cuda.lib>`
 
 
 ### OpenCL Backend
-No Additional steps are required other than adding Boost and FreeImage entries. Make sure the backend specific dependency libraries such as clBAS, clFFT, Boost/compute(compute is header only) are built and an OpenCL SDK is installed. Build & Install instructions for the dependency libraries can be found [here](https://github.com/arrayfire/arrayfire/wiki/Windows-Build-Instructions#build--installation-instructions-for-dependencies).
+No Additional steps are required other than adding Boost and FreeImage entries. Make sure the backend specific dependency libraries such as clBAS, clFFT, Boost/compute(compute is header only) are built and an OpenCL SDK is installed. Build & Install instructions for the dependency libraries can be found [here](#build--installation-instructions-for-dependencies).
 
 # Build & Installation Instructions for Dependencies
 
