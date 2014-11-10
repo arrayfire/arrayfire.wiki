@@ -12,7 +12,10 @@ Overview:
     * [Running Tests and Examples](#running-tests-and-examples)
 
 ##Getting ArrayFire
-Clone or download: https://github.com/arrayfire/arrayfire/
+Clone ArrayFire
+```bash
+git clone --recursive git@github.com:arrayfire/arrayfire
+```
 
 ##Installing Dependencies
 
