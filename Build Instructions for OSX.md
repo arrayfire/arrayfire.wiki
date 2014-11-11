@@ -15,14 +15,14 @@ Overview:
 
 ### General Dependencies
 
-Required: clang++, git, subversion, make, cmake
-Recommended: FreeImage
+* Required: clang++, git, subversion, make, cmake
+* Recommended: FreeImage
 
 Command: `brew install git subversion cmake freeimage`
 
 ### CPU Build Dependencies
 
-Required: Accelerate Framework, fftw
+* Required: Accelerate Framework, fftw
 
 ``` bash
 brew install fftw
@@ -30,9 +30,8 @@ brew install fftw
 
 ### CUDA Build Dependencies
 
-Required: CUDA 6.0 and up, Boost (shared_ptr component)
-
-Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
+* Required: CUDA 6.0 and up, Boost (shared_ptr component)
+* Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
 
 Installation:
 
