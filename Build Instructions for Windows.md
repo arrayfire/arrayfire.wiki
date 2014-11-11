@@ -27,7 +27,8 @@ Overview:
 * FreeImage - This is optional and build and installation instructions are given below.
 
 ## CPU Backend
-* cblas - Details on requirements coming soon.
+* cblas - Any cblas implementation should theoretically work fine. We have tested the following so far. If you have used an implementation listed below, kindly inform us.
+    * OpenBLAS
 * FFTW 3.3.x
 
 ## CUDA Backend
@@ -65,7 +66,8 @@ Few entries/variables corresponding to the dependency libraries need to be added
 * FFTW - Add the following entries and set pths appropriately. Once the entry `FFTW_ROOT` is set, make sure all the three(double precision, single precision and long double) version of FFTW library are set properly. Install instructions for the FFTW library can be found [here](#build--installation-instructions-for-dependencies).
     * `FFTW_INCLUDE_DIR`
     * `FFTW_ROOT`
-* CBLAS - Coming soon.
+* CBLAS build instructions.
+    * [OpenBLAS Build Instructions](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
 
 ### CUDA Backend
 Only one extra step is required apart from the common CMAKE entries. Also, make sure you have installed CUDA Toolkit.
