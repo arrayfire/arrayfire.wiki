@@ -22,4 +22,6 @@ Follow the below steps to build OpenBLAS for Windows 8.1 64-bit. You would requi
     * libopenblas - Object File Library
 10. Copy the two files generated in step 9 to `OpenBLAS/package/lib`. 
 
-Now, `OpenBLAS/package` is your OpenBLAS installation root which should be later used during ArrayFire CMake build configuration.
+Now, `OpenBLAS/package` is your OpenBLAS installation root which should be later used during ArrayFire CMake build configuration. 
+
+Make sure to add `OpenBLAS/package/bin` folder full path to the windows PATH environment variable so that any mingw dlls required by `OpenBLAS` can be located by any executable that requires it.
