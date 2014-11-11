@@ -22,7 +22,7 @@ Command: `brew install git subversion cmake freeimage`
 
 ### CPU Build Dependencies
 
-Required: Accelerate Framework, libfftw (brew)
+Required: Accelerate Framework, fftw
 
 ``` bash
 brew install fftw
@@ -78,7 +78,7 @@ Boost.Compute is a header only library and is not required to be installed on th
 
 ## Building ArrayFire
 
-CMake Options:
+Configure CMake options via `ccmake .`
 
 | Options            | Descrition             | Default     | 
 | ------------------ | ---------------------- | ----------- |
