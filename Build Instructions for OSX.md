@@ -19,7 +19,7 @@ Overview:
 * Recommended: FreeImage
 
 ``` bash
-brew install git subversion cmake freeimage
+$ brew install git subversion cmake freeimage
 ```
 
 ### CPU Build Dependencies
@@ -27,7 +27,7 @@ brew install git subversion cmake freeimage
 * Required: Accelerate Framework, fftw
 
 ``` bash
-brew install fftw
+$ brew install fftw
 ```
 
 ### CUDA Build Dependencies
@@ -39,7 +39,7 @@ Installation:
 
 Boost:
 ``` bash
-brew install boost
+$ brew install boost
 ```
 You can choose to install individual components if you wish.
 
@@ -63,17 +63,18 @@ Install boost: `brew install boost`
 
 Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
 ``` bash
-cd /path/to/dir
-git clone https://github.com/arrayfire/clBLAS.git && cd clBLAS
-mkdir build && cd build
-cmake ../src -DCMAKE_BUILD_TYPE=Release
-make && make install # installs to build/package
+$ cd /path/to/dir
+$ git clone https://github.com/arrayfire/clBLAS.git
+$ cd clBLAS
+$ mkdir build && cd build
+$ cmake ../src -DCMAKE_BUILD_TYPE=Release
+$ make && make install # installs to build/package
 ```
 
 Commands for Boost.Compute
 ``` bash
-cd /path/to/dir
-git clone https://github.com/kylelutz/compute.git
+$ cd /path/to/dir
+$ git clone https://github.com/kylelutz/compute.git
 ```
 Boost.Compute is a header only library and is not required to be installed on the system paths.
 
@@ -92,10 +93,10 @@ Configure CMake options via `ccmake .`
 
 Commands:
 ``` bash
-cd /path/to/dir/arrayfire
-mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
-make -j8   # or number of threads of your choosing
+$ cd /path/to/dir/arrayfire
+$ mkdir build && cd build
+$ cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
+$ make -j8   # or number of threads of your choosing
 ```
 
 ### Installing ArrayFire
@@ -104,25 +105,27 @@ The default installation prefix is /usr/local. That is, includes are installed t
 
 To change the install prefix use 
 ``` bash
-cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
+$ cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
 ```
 
 Then run `make install` (sudo is installing to system directories).
 
 ### Running Tests and Examples
+
 Run tests:
+
 ``` bash
-cd /path/to/dir/arrayfire/build
-# Choose you preferred command
-make test                      # runs all test
-ctest                          # runs all test
-ctest -R substring             # runs all tests that match the substring
-CTEST_OUTPUT_ON_FAILURE ctest  # runs tests while printing output only if a test fails
-./test/testname_backend        # runs single test with output
+$ cd /path/to/dir/arrayfire/build
+$ # Choose you preferred command
+$ make test                      # runs all test
+$ ctest                          # runs all test
+$ ctest -R substring             # runs all tests that match the substring
+$ CTEST_OUTPUT_ON_FAILURE ctest  # runs tests while printing output only if a test fails
+$ ./test/testname_backend        # runs single test with output
 ```
 
 Run examples:
 ``` bash
-cd /path/to/dir/arrayfire/build
-./examples/example_backend
+$ cd /path/to/dir/arrayfire/build
+$ ./examples/example_backend
 ```
