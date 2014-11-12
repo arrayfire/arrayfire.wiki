@@ -18,7 +18,9 @@ Overview:
 * Required: clang++, git, subversion, make, cmake
 * Recommended: FreeImage
 
-Command: `brew install git subversion cmake freeimage`
+``` bash
+brew install git subversion cmake freeimage
+```
 
 ### CPU Build Dependencies
 
