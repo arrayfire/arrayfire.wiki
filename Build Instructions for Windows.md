@@ -27,7 +27,7 @@ Overview:
 * FreeImage - This is optional and build and installation instructions are given below.
 
 ## CPU Backend
-* cblas - Any cblas implementation should theoretically work fine. We have tested the following so far. If you have used an implementation listed below, kindly inform us.
+* cblas - Any cblas implementation should theoretically work fine. We have tested the following so far. If you have used an implementation that is not listed below, kindly inform us.
     * OpenBLAS
 * FFTW 3.3.x
 
