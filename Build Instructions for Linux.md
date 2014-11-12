@@ -50,7 +50,7 @@ Note: The run files on NVIDIA's website are designed to run across multiple dist
 
 Required: 
 * [clBLAS](https://github.com/arrayfire/clBLAS)
-* [clFFT](https://github.com/arrayfire/clBLAS)
+* [clFFT](https://github.com/arrayfire/clFFT)
 * [Boost.Compute](https://github.com/kylelutz/compute)
 * Boost
 * An OpenCL SDK
