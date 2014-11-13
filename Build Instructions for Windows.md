@@ -86,6 +86,7 @@ Boost headers along with the built-in libraries are available for download from 
 
 ## Build Instructions for clBLAS/clFFT.
 Clone the [clBLAS](https://github.com/arrayfire/clBLAS) and [clFFT](https://github.com/arrayfire/clFFT) repositories from github to the same location where [arrayfire](https://github.com/arrayfire/arrayfire) is cloned to.
+
 1. Create directory named `build` under repository.
 2. Open CMake GUI and set source directory to `<repo name>\src` and the build directory to the newly created `build` directory.
 3. Make sure the check boxes `Grouped` and `Advanced` are checked and hit the `Configure` button.
