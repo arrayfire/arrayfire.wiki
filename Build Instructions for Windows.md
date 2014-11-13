@@ -67,8 +67,8 @@ Few entries/variables corresponding to the dependency libraries need to be added
     * `FFTW_INCLUDE_DIR`
     * `FFTW_ROOT`
 * CBLAS - Build instructions for CBLAS on windows can be found [here](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows). Set the following CMake variables to appropriate values.
-    * CBLAS_cblas_INCLUDE
-    * CBLAS_cblas_LIBRARY
+    * `CBLAS_cblas_INCLUDE`
+    * `CBLAS_cblas_LIBRARY`
 
 ### CUDA Backend
 Only one extra step is required apart from the common CMAKE entries. Also, make sure you have installed CUDA Toolkit.
