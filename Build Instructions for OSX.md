@@ -52,7 +52,7 @@ You can install CUDA using the pkg file from [NVIDIA's website](https://develope
 Required:
 
 * [clBLAS](https://github.com/arrayfire/clBLAS)
-* [clFFT](https://github.com/arrayfire/clBLAS)
+* [clFFT](https://github.com/arrayfire/clFFT)
 * [Boost.Compute](https://github.com/kylelutz/compute)
 * Boost
 * OpenCL Libraries from OpenCL Framework
