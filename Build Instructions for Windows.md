@@ -63,7 +63,7 @@ Few entries/variables corresponding to the dependency libraries need to be added
 	    * `value ` = \<path to boost 64 bit libraries for msvc-12.0\>
 	
 ### CPU Backend
-* FFTW - Add the following entries and set pths appropriately. Once the entry `FFTW_ROOT` is set, make sure all the three(double precision, single precision and long double) version of FFTW library are set properly. Install instructions for the FFTW library can be found [here](#build--installation-instructions-for-dependencies).
+* FFTW - Add the following entries and set paths appropriately. Once the entry `FFTW_ROOT` is set and configure is clicked, cmake will automatically identify main double precision fftw library and set it to `FFTW_LIB` but will ask you to set `FFTWF_LIB` and `FFTWL_LIB` as well. Make sure to set all the three(double precision, single precision and long double) versions of FFTW libraries. Install instructions for the FFTW library can be found [here](#build--installation-instructions-for-dependencies).
     * `FFTW_INCLUDE_DIR`
     * `FFTW_ROOT`
 * CBLAS - Build instructions for CBLAS on windows can be found [here](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows). Set the following CMake variables to appropriate values.
