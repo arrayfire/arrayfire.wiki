@@ -28,7 +28,7 @@ Overview:
 
 ## CPU Backend
 * cblas - Any cblas implementation should theoretically work fine. We have tested the following so far. If you have used an implementation that is not listed below, kindly inform us or update the wiki with all necessary details.
-    * OpenBLAS
+    * OpenBLAS - Building OpenBLAS would require the latest 64bit cygwin installation.
 * FFTW 3.3.x
 
 ## CUDA Backend
