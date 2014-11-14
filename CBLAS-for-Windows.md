@@ -6,7 +6,7 @@ Build Instructions for following implementations are currently available. If you
 ## OpenBLAS
 Follow the below steps to build OpenBLAS for Windows 8.1 64-bit. You would require cygwin installation with 64-bit MinGW compilers for x86_64 architecture.
 
-1. Download cygwin from [here](https://cygwin.com/setup-x86_64.exe) and make sure you install `x86_64-w64-mingw32-gcc-*` and `x86_64-w64-mingw32-gfortran` compiler packages. It would be better if you install all standard dev packages to avoid hiccups in the build process.
+1. Download cygwin from [here](https://cygwin.com/setup-x86_64.exe) and make sure you install `x86_64-w64-mingw32-gcc-*` and `x86_64-w64-mingw32-gfortran` compiler packages. It would be better if you install all standard dev packages to avoid hiccups in the build process. Also, make sure `<cygwin_install_root>/bin` is added to your path so that any cygwin dlls required by OpenBLAS library would be found later.
 2. Launch cygwin64 terminal and change directory to where your git repositories are generally cloned.
 3. `git clone git@github.com:xianyi/OpenBLAS.git`
 4. `cd OpenBLAS`
