@@ -68,7 +68,7 @@ $ sudo apt-get install libboost-all-dev
 Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
 ``` bash
 $ cd /path/to/dir
-$ git clone git@github.com/arrayfire/clBLAS.git
+$ git clone git@github.com:arrayfire/clBLAS.git
 $ cd clBLAS
 $ mkdir build && cd build
 $ cmake ../src -DCMAKE_BUILD_TYPE=Release
@@ -78,7 +78,7 @@ $ make && make install # installs to build/package
 Commands for Boost.Compute
 ```bash
 $ cd /path/to/dir
-$ git clone git@github.com/kylelutz/compute.git
+$ git clone git@github.com:kylelutz/compute.git
 ```
 Boost.Compute is a header only library and is not required to be installed on the system paths.
 
