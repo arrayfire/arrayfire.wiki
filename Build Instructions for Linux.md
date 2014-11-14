@@ -15,8 +15,8 @@ Overview:
 
 ### General Dependencies
 
-* Required: gcc, g++, git, subversion, make, cmake
-* Recommended: FreeImage, cmake-curses-gui
+* Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake
+* Recommended: FreeImage (version 3), cmake-curses-gui
 
 ``` bash
 $ sudo apt-get install build-essentials git subversion libfreeimage-dev cmake cmake-curse-gui
@@ -52,7 +52,7 @@ Required:
 * [clBLAS](https://github.com/arrayfire/clBLAS)
 * [clFFT](https://github.com/arrayfire/clFFT)
 * [Boost.Compute](https://github.com/kylelutz/compute)
-* Boost
+* Boost (>= 1.48. Latest recommended)
 * An OpenCL SDK
     * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads)
     * [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
