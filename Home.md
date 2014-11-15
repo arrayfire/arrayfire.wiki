@@ -15,7 +15,7 @@ $ git clone -b master --recursive https://github.com/arrayfire/arrayfire.git
 * [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
 
 ### How to add Unit tests for ArrayFire
-If you are unfamiliar with GoogleTest framework, you may follow our [Guidelines for Writing Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests-for-ArrayFire-using-GoogleTest) for writing tests for ArrayFire.
+If you are unfamiliar with GoogleTest framework, you may follow our [Guidelines for Writing Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests) for writing tests for ArrayFire.
 
 ### Directory Structure
 
