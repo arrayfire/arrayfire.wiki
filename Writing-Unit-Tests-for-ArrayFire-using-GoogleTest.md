@@ -11,16 +11,19 @@ ArrayFire uses GoogleTest framework for implementing unit tests for the library 
 ```c++
 template<typename T>
 class MedianFilter : public ::testing::Test
-{ // You can name the class after the function you writing tests for
+{ // You can name the class after the function 
+  // you writing tests for
     public:
         virtual void SetUp() {
-            // Any initialization that all tests need to see can go here
+            // Any initialization that all tests 
+            // need to see can go here
         }
 };
 ```
 * Create the list of data types for which you need to test the function.
 ```c++
-    typedef ::testing::Types<float, double, int, uint, char, uchar> TestTypes;
+    typedef ::testing::Types<float, double, int, 
+                             uint, char, uchar> TestTypes;
 ```
 * Register the types with the class you created earlier.
 ```c++
@@ -28,10 +31,14 @@ TYPED_TEST_CASE(MedianFilter, TestTypes);
 ```
 * That's it, that is pretty much what you need to write a unit test. Your unit test skeleton would like below.
 ```c++
-TYPED_TEST(MedianFilter, SYMMETRIC_PAD) // second argument to TYPED_TEST is your test name
+TYPED_TEST(MedianFilter, SYMMETRIC_PAD) 
+// second argument to TYPED_TEST is your test name
 {   
     // Your testing code goes here.
-    // Use the keyword TypeParam to refer to the types you registered with class MedianFilter
+
+    // Use the keyword TypeParam to refer to the types 
+    // you registered with class MedianFilter
+
     // The tests are instantiated and run for each type you have 
     // registered during the call TYPED_TEST_CASE
 }
