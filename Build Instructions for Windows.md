@@ -71,10 +71,7 @@ Few entries/variables corresponding to the dependency libraries need to be added
     * `CBLAS_cblas_LIBRARY`
 
 ### CUDA Backend
-Only one extra step is required apart from the common CMAKE entries. Also, make sure you have installed CUDA Toolkit.
-* Make sure CUDA_DRIVER_LIBRARY is pointing to the same lib as CUDA_CUDA_LIBRARY. If you are using command line, you can pass the following option 
-string to cmake build command. `-DCUDA_DRIVER_LIBRARY:STRING=<path to cuda.lib>`
-
+No additional steps required.
 
 ### OpenCL Backend
 No Additional steps are required other than adding Boost and FreeImage entries. Make sure the backend specific dependency libraries such as clBAS, clFFT, Boost/compute(compute is header only) are built and an OpenCL SDK is installed. Build & Install instructions for the dependency libraries can be found [here](#build--installation-instructions-for-dependencies).
