@@ -71,7 +71,7 @@ Few entries/variables corresponding to the dependency libraries need to be added
     * `CBLAS_cblas_LIBRARY`
 
 ### CUDA Backend
-No additional steps required.
+No Additional steps are required other than adding Boost and FreeImage entries.
 
 ### OpenCL Backend
 No Additional steps are required other than adding Boost and FreeImage entries. Make sure the backend specific dependency libraries such as clBAS, clFFT, Boost/compute(compute is header only) are built and an OpenCL SDK is installed. Build & Install instructions for the dependency libraries can be found [here](#build--installation-instructions-for-dependencies).
