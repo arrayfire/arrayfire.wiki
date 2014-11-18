@@ -112,7 +112,7 @@ Pre-built binaries are available for windows for download from [here](http://www
 Once these commands are executed, you should have the fftw .lib files for all three precision configurations.
 
 ## Build Instructions for FreeImage 3.16.0
-This section is optional in which case the built library will not have imageio functions.
+This section is optional. If you skip this section, the built ArrayFire library will not have imageio functions. To build FreeImage, you would need MFC classes for C++ installed. This package comes along with Visual Studio installation. We are mentioning it here specifically just so that you wouldn't uncheck this package during custom installation.
 
 1. Open Visual Studio solution file(most latest version) with Visual Studio 2013 and proceed as indicated by the conversion wizard.
 2. Add `#include <algorithm>` to the following cpp files.
