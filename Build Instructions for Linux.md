@@ -19,7 +19,7 @@ Overview:
 * Recommended: FreeImage (version 3), cmake-curses-gui
 
 ``` bash
-$ sudo apt-get install build-essentials git subversion libfreeimage-dev cmake cmake-curse-gui
+$ sudo apt-get install build-essential git subversion libfreeimage-dev cmake cmake-curse-gui
 ```
 
 ### CPU Build Dependencies
