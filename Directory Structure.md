@@ -7,7 +7,8 @@ The hierarchy of __**arrayfire**__ source files is as described below
 ├── include - Library Headers
 │   └── af
 ├── src
-│   ├── frontend 
+│   ├── api 
+|   |   └── c  -  C API implementation
 |   |   └── cpp - C++ wrapper.
 │   └── backend
 │       ├── cpu - Mostly sequential algorithms.
