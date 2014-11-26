@@ -116,5 +116,6 @@ This section is optional. If you skip this section, the built ArrayFire library 
     * ImfTiledMisc.cpp
     * ImfScanLineInputFile.cpp
     * ImfTiledOutputFile.cpp
+    * ImfOutputFile.cpp
     * ImathMatrixAlgo.cpp
 3. Build solution and once the build is finished, you can find the dll and lib files under `Dist` folder.
