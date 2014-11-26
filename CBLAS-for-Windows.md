@@ -4,6 +4,7 @@ Build Instructions for following implementations are currently available. If you
 * [OpenBLAS](#openblas)
 
 ## OpenBLAS
+### Source build
 Follow the below steps to build OpenBLAS for Windows 8.1 64-bit. You would require cygwin installation with 64-bit MinGW compilers for x86_64 architecture.
 
 1. Download cygwin from [here](https://cygwin.com/setup-x86_64.exe) and make sure you install `x86_64-w64-mingw32-gcc-*` and `x86_64-w64-mingw32-gfortran` compiler packages. It would be better if you install all standard dev packages to avoid hiccups in the build process. Also, make sure `<cygwin_install_root>/bin` is added to your path so that any cygwin dlls required by OpenBLAS library would be found later.
@@ -25,3 +26,31 @@ Follow the below steps to build OpenBLAS for Windows 8.1 64-bit. You would requi
 Now, `OpenBLAS/package` is your OpenBLAS installation root which should be later used during ArrayFire CMake build configuration. 
 
 Make sure to add `OpenBLAS/package/bin` folder full path to the windows PATH environment variable so that any mingw dlls required by `OpenBLAS` can be located by any executable that requires it.
+
+### Pre-built binaries
+
+If you don't wish to compile the OpenBlas source distribution, it is possible to use the pre-built binaries
+provided by the project by following the steps below:
+
+1. Visit the OpenBLAS project page (http://www.openblas.net/) and download the latest source arquive (eg: http://github.com/xianyi/OpenBLAS/zipball/v0.2.12)
+2. Download DependencyWalker (http://www.dependencywalker.com/)
+3. Extract the OpenBlas and DependencyWalker archives
+4. Run DependencyWalker (`depends.exe`) and open `libopenblas.dll` (in the "bin" directory)
+5. In the function list view, press CTRL+A to select all the entries, then right-click and "Copy Function Names"
+6. Create a new text file called `libopenblas.txt` in the same directory as `libopenblas.dll`, edit it and paste in the list of functions
+7. At the very top of the file (first line), insert "EXPORTS" on a line by its own.
+	Example:
+```
+		EXPORTS
+		caxpy
+		caxpy_
+		CAXPY
+		ccopy
+		ccopy_
+		CCOPY
+		...
+```
+8. Rename the file to `libopenblas.def`
+9. Open the Visual Studio Developer Console (x64) in the same directory and run: `lib.exe /machine:x64 /def:libopenblas.def`
+
+There will now be a valid `libopenblas.lib` file available.
