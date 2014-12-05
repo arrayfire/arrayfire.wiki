@@ -92,7 +92,7 @@ CMake Options:
 | BUILD_CUDA         | Enable CUDA Build      | OFF         |
 | BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
 | BUILD_EXAMPLES     | Builds Examples        | ON          |
-| BUILD_TESTS        | Builds Tests           | ON          |
+| BUILD_TEST        | Builds Tests           | ON          |
 | CMAKE_BUILD_TYPE   | Build type             | Debug       |
 
 Commands:
