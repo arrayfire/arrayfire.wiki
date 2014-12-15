@@ -21,7 +21,7 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
 
 3. **Setting upstream and creating new branch**
     
-    It is advisable that the `devel` branch tracks `upstream`. You can do this by doing the following.
+    It is advisable that the `devel` branch tracks `upstream`. You can do this by using the following commands.
     ```
     git remote add upstream https://github.com/arrayfire/arrayfire
     git branch -u upstream/devel
