@@ -4,7 +4,7 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
 
 1. **Fork ArrayFire**
 
-    You can follow [these instructions](https://help.github.com/articles/fork-a-repo/) to fork ArrayFire. You should have a version of ArrayFire at `https://github.com/MYNAME/arrayfire`
+    You can follow [these instructions](https://help.github.com/articles/fork-a-repo/) to fork ArrayFire. If this succeeds, you should now have a version of ArrayFire at `https://github.com/MYNAME/arrayfire`
 
 2. **Clone your fork**
     
