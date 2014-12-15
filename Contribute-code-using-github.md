@@ -1,4 +1,4 @@
-This method will require you to sign up on github. If you want to contribute without signing up on github, please check the [Using Email]() section.
+This method will require you to sign up on github. If you want to contribute without signing up on github, please check the [Using Email](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-email) section.
 
 For this entire section, we are going to assume your github id is `MYNAME`. Please replace it with your actual id where appropriate.
 
