@@ -25,5 +25,5 @@ wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.g
 tar -xvzf boost_1_55_0.tar.gz
 cd boost_1_55_0/
 ./bootstrap.sh --prefix=/usr/local
-./b2 install --with-all
+./b2 install --with=all
 ```
