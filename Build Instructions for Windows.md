@@ -118,4 +118,5 @@ This section is optional. If you skip this section, the built ArrayFire library 
     * ImfTiledOutputFile.cpp
     * ImfOutputFile.cpp
     * ImathMatrixAlgo.cpp
-3. Build solution and once the build is finished, you can find the dll and lib files under `Dist` folder.
+3. Build solution using RELEASE mode and once the build is finished, you can find the dll and lib files under `Dist` folder.
+4. Move "FreeImage.h" to ${PROJECT_SOURCE_DIR}/extern/FreeImage and the release-version .dll files to ${PROJECT_SOURCE_DIR}/FreeImage.
