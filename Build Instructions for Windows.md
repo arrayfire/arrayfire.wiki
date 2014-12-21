@@ -1,5 +1,12 @@
 CMake GUI instructions for building arrayfire.
 
+Before you proceed with the build, make sure the submodules are up to date. You can do that by running the following commands from the root of ArrayFire directory.
+
+```
+git submodule init
+git submodule update
+```
+
 Overview:
 * [Prerequisites](#prerequisites)
     * [General](#general)
