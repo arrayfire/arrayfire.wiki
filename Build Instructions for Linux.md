@@ -1,5 +1,12 @@
 The instructions are based on Ubuntu 14.04. Change the packages and package manager to the distro of your choice.
 
+Before you proceed with the build, make sure the submodules are up to date. You can do that by running the following commands from the root of ArrayFire directory.
+
+```
+git submodule init
+git submodule update
+```
+
 Overview:
 * [Getting ArrayFire](#getting-arrayfire)
 * [Installing dependencies](#installing-dependencies)
