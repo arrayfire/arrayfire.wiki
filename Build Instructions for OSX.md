@@ -31,7 +31,7 @@ $ brew install subversion cmake freeimage
 
 ### CPU Build Dependencies
 
-* Required: Accelerate Framework, fftw
+* Required: fftw
 
 ``` bash
 $ brew install fftw
