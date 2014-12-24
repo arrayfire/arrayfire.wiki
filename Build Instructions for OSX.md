@@ -60,9 +60,12 @@ Required:
 
 clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
 
-Install boost: `brew install boost`
+#### Boost
 
-Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
+`brew install boost`
+
+#### clBLAS
+
 ``` bash
 $ cd /path/to/dir
 $ git clone https://github.com/arrayfire/clBLAS.git
@@ -72,7 +75,19 @@ $ cmake ../src -DCMAKE_BUILD_TYPE=Release
 $ make && make install # installs to build/package
 ```
 
-Commands for Boost.Compute
+#### clFFT
+
+``` bash
+$ cd /path/to/dir
+$ git clone https://github.com/arrayfire/clFFT.git
+$ cd clFFT
+$ mkdir build && cd build
+$ cmake ../src -DCMAKE_BUILD_TYPE=Release
+$ make && make install # installs to build/package
+```
+
+#### Boost.Compute
+
 ``` bash
 $ cd /path/to/dir
 $ git clone https://github.com/kylelutz/compute.git
