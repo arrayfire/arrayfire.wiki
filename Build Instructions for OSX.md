@@ -56,16 +56,9 @@ Refer to [NVIDIA's website](https://developer.nvidia.com/cuda-downloads) to inst
 
 Required:
 
-* [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.com/arrayfire/clFFT), [Boost.Compute](https://github.com/kylelutz/compute), Boost, OpenCL Libraries from OpenCL Framework
+* [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.com/arrayfire/clFFT), [Boost.Compute](https://github.com/kylelutz/compute), Boost, OpenCL Libraries from OpenCL Framework. 
 
-clBLAS, clFFT, and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie:
-
-``` bash
-/path/to/dir/arrayfire
-/path/to/dir/clBLAS
-/path/to/dir/clFFT 
-/path/to/dir/compute
-```
+clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
 
 Install boost: `brew install boost`
 
