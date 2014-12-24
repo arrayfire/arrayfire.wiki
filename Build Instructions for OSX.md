@@ -39,20 +39,18 @@ $ brew install fftw
 
 ### CUDA Build Dependencies
 
-* Required: CUDA 6.0 and up, Boost (shared_ptr component)
+* Required: >=CUDA 6.0, Boost (shared_ptr component)
 * Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
 
-Installation:
+#### Boost
 
-Boost:
 ``` bash
 $ brew install boost
 ```
-You can choose to install individual components if you wish.
 
-You can install CUDA using the pkg file from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
+#### CUDA
 
-* We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
+Refer to [NVIDIA's website](https://developer.nvidia.com/cuda-downloads) to install CUDA.
 
 ### OpenCL Build Dependencies
 
