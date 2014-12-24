@@ -22,11 +22,11 @@ Overview:
 
 ### General Dependencies
 
-* Required: clang++, git, subversion, make, cmake
+* Required: subversion, cmake
 * Recommended: FreeImage
 
 ``` bash
-$ brew install git subversion cmake freeimage
+$ brew install subversion cmake freeimage
 ```
 
 ### CPU Build Dependencies
