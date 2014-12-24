@@ -62,7 +62,9 @@ clBLAS, clFFT and Boost.Compute are required to be at the same level as the arra
 
 #### Boost
 
-`brew install boost`
+``` bash
+$ brew install boost
+```
 
 #### clBLAS
 
