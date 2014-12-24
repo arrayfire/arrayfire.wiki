@@ -63,7 +63,9 @@ clBLAS, clFFT, and Boost.Compute are required to be at the same level as the arr
 ``` bash
 /path/to/dir/arrayfire
 /path/to/dir/clBLAS
-/path/to/dir/clFFT `/path/to/dir/compute`
+/path/to/dir/clFFT 
+/path/to/dir/compute
+```
 
 Install boost: `brew install boost`
 
