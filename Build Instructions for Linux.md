@@ -24,6 +24,7 @@ Overview:
 
 * Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake
 * Recommended: FreeImage (version 3), cmake-curses-gui
+* Also OpenGL headers are required (included e.g. in libgl1-mesa-dev)
 
 ``` bash
 $ sudo apt-get install build-essential git subversion libfreeimage-dev cmake cmake-curses-gui
