@@ -53,8 +53,10 @@ Overview:
 * [Boost](http://boost.org) >= 1.48
 
 ## ArrayFire Build Instructions
-Note: The instructions below show how to build ArrayFire dependencies as well as ArrayFire. If you want to use pre-built versions of the dependencies, use the [ArrayFire Windows Scripts](https://github.com/shehzan10/arrayfire-windows-scripts)
+### Using pre-built dependencies:
+The instructions below show how to build ArrayFire dependencies as well as ArrayFire. If you want to use pre-built versions of the dependencies, use the [ArrayFire Windows Scripts](https://github.com/shehzan10/arrayfire-windows-scripts). These scripts use command prompt / powershell tools to build ArrayFire and is recommended if building ArrayFire on unattended machines.
 
+### Building all dependencies:
 Few entries/variables corresponding to the dependency libraries need to be added and set using CMake GUI to successfully build arrayfire. Lets first look the common variables that need to be set for all backends (cpu, CUDA, OpenCL) followed by backend specific details.
 ### Common Steps
 * FreeImage - this is an dependency that is common to all three backends but also optional. Install instructions for the FreeImage library can be found [here](#build--installation-instructions-for-dependencies).
