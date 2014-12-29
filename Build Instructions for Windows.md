@@ -53,18 +53,20 @@ Overview:
 * [Boost](http://boost.org) >= 1.48
 
 ## ArrayFire Build Instructions
+Note: The instructions below show how to build ArrayFire dependencies as well as ArrayFire. If you want to use pre-built versions of the dependencies, use the [ArrayFire Windows Scripts](https://github.com/shehzan10/arrayfire-windows-scripts)
+
 Few entries/variables corresponding to the dependency libraries need to be added and set using CMake GUI to successfully build arrayfire. Lets first look the common variables that need to be set for all backends (cpu, CUDA, OpenCL) followed by backend specific details.
 ### Common Steps
 * FreeImage - this is an dependency that is common to all three backends but also optional. Install instructions for the FreeImage library can be found [here](#build--installation-instructions-for-dependencies).
     * `FREEIMAGE_FOUND` - Check this.
     * `FREEIMAGE_INCLUDE_PATH` - Set path to include folder.
     * `FREEIMAGE_LIBRARY` - Set path to freeimage lib file.
-* Boost - this is required for only CUDA and OpenCL backends. Build instructions for the Boost library can be found [here](#build--installation-instructions-for-dependencies).
+* Boost - Only Boost headers are required for CUDA and OpenCL backends. Build instructions for the Boost library (required for clBLAS and clFFT can be found [here](#build--installation-instructions-for-dependencies).
     1. Add a new entry(hit Add Entry button) and fill in the following details. 
 	    * `Name` = BOOST_INCLUDEDIR
 	    * `Type` = PATH 
 	    * `value ` = \<path to boost headers\>
-    2. Add another new entry and fill in the following details.
+    2. (Optional) Add another new entry and fill in the following details.
 	    * `Name` = BOOST_LIBRARYDIR
 	    * `Type` = PATH 
 	    * `value ` = \<path to boost 64 bit libraries for msvc-12.0\>
@@ -96,11 +98,11 @@ Clone the [clBLAS](https://github.com/arrayfire/clBLAS) and [clFFT](https://gith
 3. Make sure the check boxes `Grouped` and `Advanced` are checked and hit the `Configure` button.
 4. Specify `Visual Studio 12 2013 Win64` as generator with `use default native compilers` selected. Now hit `Finish` button.
 5. We can disable testing module since that is not our purpose. Expand the group named `BUILD` and uncheck `BUILD_TEST`.
-6. Add a new entry(hit Add Entry button) and fill in the following details. 
+6. (Optional) Add a new entry(hit Add Entry button) and fill in the following details. 
 	* `Name` = BOOST_INCLUDEDIR
 	* `Type` = PATH 
 	* `value ` = \<path to boost headers\>
-7. Add another new entry and fill in the following details.
+7. (Optional) Add another new entry and fill in the following details.
 	* `Name` = BOOST_LIBRARYDIR
 	* `Type` = PATH 
 	* `value ` = \<path to boost 64 bit libraries for msvc-12.0\>
