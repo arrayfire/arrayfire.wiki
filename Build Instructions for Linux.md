@@ -24,7 +24,9 @@ Overview:
 
 * Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake
 * Recommended: FreeImage (version 3), cmake-curses-gui
-* OpenGL headers are required for the graphics branch (included in libgl1-mesa-dev)
+* The following packages are required for the graphics to be enabled in the graphics branch
+    * libglew-dev (>=1.8)
+    * GLFW >= 3.0 (build instructions available [here](http://stackoverflow.com/questions/17768008/how-to-build-install-glfw-3-and-use-it-in-a-linux-project). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
 
 ``` bash
 $ sudo apt-get install build-essential git subversion libfreeimage-dev cmake cmake-curses-gui
