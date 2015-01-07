@@ -7,7 +7,7 @@ Clone ArrayFire and its submodules using the following command:
 Please note the **`--recursive`** part of the clone command.
 
 ``` bash
-$ git clone -b master --recursive https://github.com/arrayfire/arrayfire.git
+$ git clone --recursive https://github.com/arrayfire/arrayfire.git
 ```
 
 ### Build Instructions
