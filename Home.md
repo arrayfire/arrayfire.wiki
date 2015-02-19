@@ -2,12 +2,10 @@ Welcome to the **arrayfire** wiki!
 
 ### Getting ArrayFire
 
-Clone ArrayFire and its submodules using the following command: 
-
-Please note the **`--recursive`** part of the clone command.
+Clone ArrayFire using the following command: 
 
 ``` bash
-$ git clone --recursive https://github.com/arrayfire/arrayfire.git
+$ git clone https://github.com/arrayfire/arrayfire.git
 ```
 
 ### Build Instructions
