@@ -52,6 +52,24 @@ Overview:
 * [Boost.Compute](http://github.com/kylelutz/compute)
 * [Boost](http://boost.org) >= 1.48
 
+## Using ArrayFire without building
+1. Download a ArrayFire pre-built archive from here: http://ci.arrayfire.org/job/arrayfire-windows/branch/devel/lastSuccessfulBuild/artifact/artifacts/
+  1. Extract the files from step 2.
+  2. Copy build/package to a suitable location. You can rename this folder ArrayFire or af_package or as suitable to you.
+2. Download ArrayFire dependency DLLs from here: http://ci.arrayfire.org/userContent/arrayfire_deps.zip
+  1. Copy all lib and dll files from this archive to ArrayFire/lib. (Note: the .lib file are optional to be copied)
+3. Create an environment variable AF_PATH which contains the full path to the ArrayFire directory you created.
+4. Edit the PATH environment variable and append "%AF_PATH%\lib;" to it.
+5. We have created a sample Visual Studio 2013 project. You can download it from http://ci.arrayfire.org/userContent/ArrayFire_VS2013.zip
+  a. You can use the solution configuration box to switch between CPU, CUDA and OpenCL backends.
+
+####Notes:
+* We assume that you are other dependencies such as CUDA and OpenCL installed along with Visual Studio 2013.
+* The pre-build libraries use CUDA 6.5. It will not work with other versions of CUDA.
+* To update ArrayFire, simply follow the step 1, expect you can just replace the files in the directory with the build/package directory you extract from the new archive.
+* For any issues using the steps above, please post on our [Google Groups](https://groups.google.com/forum/#!forum/arrayfire-users) with the subject "
+ArrayFire on Windows using CI Builds"
+
 ## ArrayFire Build Instructions
 ### Using pre-built dependencies:
 The instructions below show how to build ArrayFire dependencies as well as ArrayFire. If you want to use pre-built versions of the dependencies, use the [ArrayFire Windows Scripts](https://github.com/shehzan10/arrayfire-windows-scripts). These scripts use command prompt / powershell tools to build ArrayFire and is recommended if building ArrayFire on unattended machines.
