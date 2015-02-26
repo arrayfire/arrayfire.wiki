@@ -10,7 +10,7 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
     
     You can now clone your fork using the following command.
     ```
-    git clone --recursive https://github.com/MYNAME/arrayfire
+    git clone https://github.com/MYNAME/arrayfire
     ```
     When you clone the repository, the current branch should be `devel`. You can verify this by running the following command.
     ```
