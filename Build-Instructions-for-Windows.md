@@ -65,7 +65,7 @@ Overview:
 
 ####Notes:
 * We assume that you are other dependencies such as CUDA and OpenCL installed along with Visual Studio 2013.
-* The pre-build libraries use CUDA 6.5. It will not work with other versions of CUDA.
+* The pre-built libraries use CUDA 6.5. It will not work with other versions of CUDA.
 * To update ArrayFire, simply follow the step 1, expect you can just replace the files in the directory with the build/package directory you extract from the new archive.
 * For any issues using the steps above, please post on our [Google Groups](https://groups.google.com/forum/#!forum/arrayfire-users) with the subject "
 ArrayFire on Windows using CI Builds"
