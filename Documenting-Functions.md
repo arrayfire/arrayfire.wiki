@@ -1,0 +1,1 @@
+ArrayFire is documented using [Doxygen](www.doxygen.org). The goal with the documentation is to provide function information in the headers and via HTML pages. This page will define guidelines on how to document functions in ArrayFire
