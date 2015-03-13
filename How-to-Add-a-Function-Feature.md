@@ -3,9 +3,11 @@ We have an example function built into the library itself. All you need to do is
 Given below is the layout of the example function inside the library.
 
     include
-    |__ af/ <domain.h> - If you are working a function that already belongs to existing group
-                          such as image processing, statistics add your declaration to that group.
-                          Otherwise, create a header and include it in `include/arrayfire.h`
+    |__ af/ <domain.h> - If you are working a function that already belongs 
+                         to an existing group such as image processing, 
+                         statistics etc. add your declaration to that group. 
+                         Otherwise, create a header and include it in the 
+                         file `include/arrayfire.h`
 
     src
      |__ api
