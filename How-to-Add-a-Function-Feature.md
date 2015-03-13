@@ -22,7 +22,7 @@ Given below is the layout of the example function inside the library.
           |__ cuda
           |    |__ exampleFunction.[hpp|cu]
           |    |__ kernel
-          |          |__ exampleFunction.hpp (CUDA kernels and wrapper function)
+          |          |__ exampleFunction.hpp (CUDA kernels & wrapper function)
           |
           |__ opencl
                |__ exampleFunction.[hpp|cpp]
