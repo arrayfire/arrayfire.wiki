@@ -32,6 +32,6 @@ Given below is the layout of the example function inside the library.
 
 For example, if you are about to implement median filter feature, copy all the files mentioned above and replace the file name `exampleFunction` with `medianfilter`. Now open the files one after another using your favorite editor starting at the top of the hierarchy and change the content to fit to your needs.
 
-**All the exampleFunction.* files shown below are documented to explain how the user facing API (C/C++) talks to each backend and how a complete newbie might go about to implement a new function in ArrayFire.**
+**All the exampleFunction.* files shown below are documented to explain how the user facing API (C/C++) talks to each backend and how a new developer might go about to implement a new function in ArrayFire.**
 
 **Important Note:** This is only a simple example of how an function is added to ArrayFire. You may have to modify other files some times depending on the situation. You can always discuss with us through our [Developers Google group](https://groups.google.com/forum/#!forum/arrayfire-dev).
