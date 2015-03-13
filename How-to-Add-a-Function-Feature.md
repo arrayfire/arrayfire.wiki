@@ -1,0 +1,35 @@
+We have an example function built into the library itself. All you need to do is to copy the files with  appropriate file names corresponding to the new feature and add your implementation.
+
+Given below is the layout of the example function inside the library.
+
+    include
+    |__ af/ <domain.h> - If you are working a function that already belongs to existing group
+                          such as image processing, statistics add your declaration to that group.
+                          Otherwise, create a header and include it in `include/arrayfire.h`
+
+    src
+     |__ api
+     |    |__ c  / exampleFunction.cpp
+     |__ api
+     |    |__ cpp/ exampleFunction.cpp
+     |
+     |__backend
+          |__ cpu
+          |    |__ exampleFunction.[hpp|cpp]
+          |
+          |__ cuda
+          |    |__ exampleFunction.[hpp|cu]
+          |    |__ kernel
+          |          |__ exampleFunction.hpp (CUDA kernels and wrapper function)
+          |
+          |__ opencl
+               |__ exampleFunction.[hpp|cpp]
+               |__ kernel
+                     |__ exampleFunction.hpp (OpenCL kernel wrapper function)
+                     |__ example.cl (OpenCL Kernel file)
+
+For example, if you are about to implement median filter feature, copy all the files mentioned above and replace the file name `exampleFunction` with `medianfilter`. Now open the files one after another using your favorite editor starting at the top of the hierarchy and change the content to fit to your needs.
+
+**All the exampleFunction.* files shown below are documented to explain how the user facing API (C/C++) talks to each backend and how a complete newbie might go about to implement a new function in ArrayFire.**
+
+**Important Note:** This is only a simple example of how an function is added to ArrayFire. You may have to modify other files some times depending on the situation. You can always discuss with us through our [Developers Google group](https://groups.google.com/forum/#!forum/arrayfire-dev).
