@@ -2,8 +2,13 @@ Welcome to the **arrayfire** wiki!
 
 ### Getting ArrayFire
 
-Clone ArrayFire using the following command: 
+#### Binaries and Installers
+ArrayFire binaries and installers can be downloaded from http://arrayfire.com/download/.
 
+These binaries are built with CUDA 6.5 for the CUDA backend.
+
+#### Source
+Clone ArrayFire using the following command: 
 ``` bash
 $ git clone https://github.com/arrayfire/arrayfire.git
 ```
