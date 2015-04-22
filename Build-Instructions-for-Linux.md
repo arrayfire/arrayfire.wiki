@@ -140,5 +140,5 @@ CTEST_OUTPUT_ON_FAILURE ctest  # runs tests while printing output only if a test
 Run examples:
 ``` bash
 cd /path/to/dir/arrayfire/build
-./examples/example_backend
+./examples/directory/example_backend
 ```
