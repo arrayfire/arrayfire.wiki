@@ -22,14 +22,14 @@ Overview:
 
 ### General Dependencies
 
-* Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake
+* Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake, libfftw3-dev
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled in the graphics branch
     * libglew-dev (>=1.8)
     * GLFW >= 3.0 (build instructions available [here](http://stackoverflow.com/questions/17768008/how-to-build-install-glfw-3-and-use-it-in-a-linux-project). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
 
 ``` bash
-$ sudo apt-get install build-essential git subversion libfreeimage-dev cmake cmake-curses-gui
+$ sudo apt-get install build-essential git subversion libfreeimage-dev cmake cmake-curses-gui libfftw3-dev
 ```
 
 ### CPU Build Dependencies
