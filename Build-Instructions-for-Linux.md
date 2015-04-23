@@ -29,7 +29,8 @@ Overview:
     * GLFW >= 3.0 (build instructions available [here](http://stackoverflow.com/questions/17768008/how-to-build-install-glfw-3-and-use-it-in-a-linux-project). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
 
 ``` bash
-$ sudo apt-get install build-essential git subversion libfreeimage-dev cmake cmake-curses-gui libfftw3-dev
+sudo apt-get install -y build-essential git subversion libfreeimage-dev cmake
+sudo apt-get install -y cmake-curses-gui libfftw3-dev
 ```
 
 ### CPU Build Dependencies
