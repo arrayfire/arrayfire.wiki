@@ -32,4 +32,10 @@ If you wish to create a project with ArrayFire that uses custom CPU and/or OpenC
 
 If you wish to write your own CUDA code, you will need to create a CUDA NVCC project in Visual Studio and then follow the steps listed above. CUDA code will not work using the examples as the examples are platform independent and use the Visual Studio CL compiler rather than NVCC.
 
+For ArrayFire CUDA, add the following lines to _Project Properties -> Build Events -> Post Build Events_
+```
+echo copy "$(CUDA_PATH)\nvvm\bin\nvvm64*.dll" "$(OutDir)"
+copy "$(CUDA_PATH)\nvvm\bin\nvvm64*.dll" "$(OutDir)"
+```
+
 Ensure that you use x64 based configurations.
