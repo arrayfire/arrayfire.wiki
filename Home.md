@@ -15,9 +15,14 @@ $ git clone https://github.com/arrayfire/arrayfire.git
 
 ### Build Instructions
 
+* [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
 * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
 * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
-* [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
+
+### Using ArrayFire
+
+* [Windows (Microsoft Visual Studio)](Using-ArrayFire-on-Microsoft-Windows-with-Visual-Studio)
+* [Linux (CMake / Makefiles)](Using-ArrayFire-on-Linux)
 
 ### How to add Unit tests for ArrayFire
 If you are unfamiliar with GoogleTest framework, you may follow our [Guidelines for Writing Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests) for writing tests for ArrayFire.
