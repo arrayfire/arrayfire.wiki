@@ -1,6 +1,3 @@
-Using ArrayFire with Microsoft Windows and Visual Studio
-=====
-
 ## Step 1: Adding ArrayFire to PATH for all users
 
 The ArrayFire installer for Windows creates a user `PATH` variable containing
