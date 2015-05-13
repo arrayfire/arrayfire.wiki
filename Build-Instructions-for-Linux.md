@@ -29,11 +29,11 @@ sudo apt-get install -y cmake-curses-gui
 
 ### CPU Build Dependencies
 
-* Required: BLAS and LAPACK libraries (e.g. atlas or cblas with lapack)
+* Required: BLAS and LAPACK C++ libraries (e.g. atlas or cblas with lapacke)
 * Required: libfftw3
 
 ``` bash
-$ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapack-dev
+$ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 ```
 
 ### CUDA Build Dependencies
@@ -55,9 +55,6 @@ Note: The run files on NVIDIA's website are designed to run across multiple dist
 ### OpenCL Build Dependencies
 
 Required: 
-* [clBLAS](https://github.com/arrayfire/clBLAS)
-* [clFFT](https://github.com/arrayfire/clFFT)
-* [Boost.Compute](https://github.com/kylelutz/compute)
 * Boost (>= 1.48. Latest recommended)
 * An OpenCL SDK
     * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads)
@@ -71,22 +68,9 @@ Install boost:
 sudo apt-get install libboost-all-dev
 ```
 
-Commands for clBLAS and clFFT (replace clBLAS with clFFT for clFFT):
-``` bash
-cd /path/to/dir
-git clone https://github.com/arrayfire/clBLAS.git
-cd clBLAS
-mkdir build && cd build
-cmake ../src -DCMAKE_BUILD_TYPE=Release
-make && make install # installs to build/package
-```
-
-Commands for Boost.Compute
-```bash
-cd /path/to/dir
-git clone https://github.com/kylelutz/compute.git
-```
-Boost.Compute is a header only library and is not required to be installed on the system paths.
+Please note that ArrayFire also requires [clBLAS](https://github.com/arrayfire/clBLAS), 
+[clFFT](https://github.com/arrayfire/clFFT) and [Boost.Compute](https://github.com/kylelutz/compute)
+but these will automatically be checked out during the compilation stage.
 
 ## Getting ArrayFire
 
@@ -109,7 +93,7 @@ CMake Options:
 | BUILD_CUDA         | Enable CUDA Build      | OFF         |
 | BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
 | BUILD_EXAMPLES     | Builds Examples        | ON          |
-| BUILD_TEST        | Builds Tests           | ON          |
+| BUILD_TEST         | Builds Tests           | ON          |
 | CMAKE_BUILD_TYPE   | Build type             | Debug       |
 
 Commands:
