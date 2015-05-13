@@ -3,9 +3,9 @@ The instructions are based on Ubuntu 14.04. Change the packages and package mana
 Overview:
 * [Installing dependencies](#installing-dependencies)
     * [General dependencies](#general-dependencies)
-    * [CPU Build dependencies](#cpu-build-dependencies)
-    * [CUDA Build dependencies](#cuda-build-dependencies)
-    * [OpenCL Build dependencies](#opencl-build-dependencies)
+    * [CPU backend dependencies](#cpu-build-dependencies)
+    * [CUDA backend dependencies](#cuda-build-dependencies)
+    * [OpenCL backend dependencies](#opencl-build-dependencies)
 * [Getting ArrayFire](#getting-arrayfire)
 * [Building ArrayFire](#building-arrayfire)
     * [Installing ArrayFire](#installing-arrayfire)
@@ -26,7 +26,7 @@ sudo apt-get install -y build-essential git subversion cmake libfreeimage-dev
 sudo apt-get install -y cmake-curses-gui
 ```
 
-### CPU Build Dependencies
+### CPU backend dependencies
 
 * Required: BLAS and LAPACK C++ libraries (e.g. atlas or cblas with lapacke)
 * Required: libfftw3
@@ -35,32 +35,39 @@ sudo apt-get install -y cmake-curses-gui
 $ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 ```
 
-### CUDA Build Dependencies
+### CUDA backend dependencies
 
-* Required: CUDA 6.0 and up, Boost (shared_ptr component)
+* Required: CUDA 6.0 and later, Boost (shared_ptr component)
 * Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
 
-Installation:
+#### Installing boost
 
-Boost: `sudo apt-get install libboost-all-dev`
-You can choose to install individual components if you wish.
+The easiest way to install boost is with the following command
 
-You can install CUDA using either the deb package in apt-get, the deb package from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads) or the run file from NVIDIA's website.
+```bash
+sudo apt-get install libboost-all-dev
+```
 
-Note: The run files on NVIDIA's website are designed to run across multiple distributions. So even if your distribution or version is not listed, you can download the closest cousin and run it.
+although you can install individual subcomponents if you wish.
 
-* We build and test with CUDA 6.5. ArrayFire is compatible with CUDA 6.0 as well.
+#### Installing CUDA
 
-### OpenCL Build Dependencies
+You may install CUDA using either your operating system's package manager, e.g.:
+
+sudo apt-get install nvidia-cuda-dev
+
+or you may install CUDA from from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
+
+Note: We build and test with CUDA 6.5, but ArrayFire is comparable with CUDA 6.0 as well.
+
+### OpenCL backend dependencies
 
 Required: 
 * Boost (>= 1.48. Latest recommended)
-* An OpenCL SDK
-    * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads)
+* An OpenCL SDK which may be one of the following
+    * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads), see instructions above
     * [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
     * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
-
-clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
 
 Install boost: 
 ``` bash
