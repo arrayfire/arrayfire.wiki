@@ -32,7 +32,7 @@ sudo apt-get install -y cmake-curses-gui
 * Required: libfftw3
 
 ``` bash
-$ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
+sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 ```
 
 ### CUDA backend dependencies
