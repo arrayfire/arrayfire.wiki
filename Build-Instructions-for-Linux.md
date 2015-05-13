@@ -1,8 +1,10 @@
 The instructions are based on Ubuntu 14.04. Change the packages and package manager to the distro of your choice.
 
-Before you proceed with the build, make sure the submodules are up to date. You can do that by running the following commands from the root of ArrayFire directory.
+In order to compile ArrayFire you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
 
 ```
+git clone https://github.com/arrayfire/arrayfire.git
+cd arrayfire
 git submodule init
 git submodule update
 ```
