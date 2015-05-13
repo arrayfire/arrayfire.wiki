@@ -6,7 +6,7 @@ either CMake or Makefiles with CMake being the preferred build system.
 This is the suggested method of using ArrayFire on Linux. 
 ArrayFire ships with support for CMake by default, including a series of 
 `Find` scripts installed  in the `/usr/local/share/ArrayFire` (or similar) 
-directories. 
+directory. 
 These scripts will automatically find the CUDA, OpenCL, and CPU versions
 of ArrayFire and automatically choose the most powerful installed backend 
 (typically CUDA).
