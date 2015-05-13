@@ -16,7 +16,6 @@ Overview:
 ### General Dependencies
 
 * Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake
-* Recommended: lapack (>= 3.5)
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled in the graphics branch
     * libglew-dev (>=1.8)
