@@ -1,21 +1,12 @@
 The instructions are based on Ubuntu 14.04. Change the packages and package manager to the distro of your choice.
 
-In order to compile ArrayFire you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
-
-```
-git clone https://github.com/arrayfire/arrayfire.git
-cd arrayfire
-git submodule init
-git submodule update
-```
-
 Overview:
-* [Getting ArrayFire](#getting-arrayfire)
 * [Installing dependencies](#installing-dependencies)
     * [General dependencies](#general-dependencies)
     * [CPU Build dependencies](#cpu-build-dependencies)
     * [CUDA Build dependencies](#cuda-build-dependencies)
     * [OpenCL Build dependencies](#opencl-build-dependencies)
+* [Getting ArrayFire](#getting-arrayfire)
 * [Building ArrayFire](#building-arrayfire)
     * [Installing ArrayFire](#installing-arrayfire)
     * [Running Tests and Examples](#running-tests-and-examples)
@@ -25,22 +16,24 @@ Overview:
 ### General Dependencies
 
 * Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake
+* Recommended: lapack (>= 3.5)
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled in the graphics branch
     * libglew-dev (>=1.8)
     * GLFW >= 3.0 (build instructions available [here](http://stackoverflow.com/questions/17768008/how-to-build-install-glfw-3-and-use-it-in-a-linux-project). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
 
 ``` bash
-sudo apt-get install -y build-essential git subversion libfreeimage-dev cmake
+sudo apt-get install -y build-essential git subversion cmake libfreeimage-dev
 sudo apt-get install -y cmake-curses-gui
 ```
 
 ### CPU Build Dependencies
 
-* Required: A blas library - atlas, cblas, etc. libfftw3
+* Required: BLAS and LAPACK libraries (e.g. atlas or cblas with lapack)
+* Required: libfftw3
 
 ``` bash
-$ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev
+$ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapack-dev
 ```
 
 ### CUDA Build Dependencies
@@ -94,6 +87,17 @@ cd /path/to/dir
 git clone https://github.com/kylelutz/compute.git
 ```
 Boost.Compute is a header only library and is not required to be installed on the system paths.
+
+## Getting ArrayFire
+
+In order to compile ArrayFire you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
+
+```
+git clone https://github.com/arrayfire/arrayfire.git
+cd arrayfire
+git submodule init
+git submodule update
+```
 
 ## Building ArrayFire
 
