@@ -21,6 +21,7 @@ wget https://github.com/glfw/glfw/archive/3.0.4.zip -O glfw-3.0.4.zip
 unzip glfw-3.0.4.zip
 cd glfw-3.0.4
 mkdir build
+cd build
 cmake .. -DBUILD_SHARED_LIBS=ON
 make -j8
 sudo make install
