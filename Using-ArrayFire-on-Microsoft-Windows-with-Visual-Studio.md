@@ -37,8 +37,14 @@ To allow DLL detection for all users, it needs to be added to the system
 
 ## Step 3: Creating your own Visual Studio Project
 
-### A new project from scratch
+### Download pre-configured projects
+We have available 2 types of pre-configured Visual Studio 2013 solutions.
+  1. [ArrayFire Generic Solution](http://ci.arrayfire.org/userContent/Windows/ArrayFire-3.0_VS2013.zip):
+This project has all 3 backends set up, similar to the examples. Uses the cl compiler. This supports switching between the different backends but does not allow custom CUDA calls or kernels.
+  2. [ArrayFire CUDA 7 Solution](http://ci.arrayfire.org/userContent/Windows/ArrayFire-3.0_CUDA-7_VS2013.zip):
+This project is configured only to build with ArrayFire CUDA library. It uses an NVCC type project using the nvcc compiler. This project allows custom CUDA code and kernels.
 
+### A new project from scratch
 If you are creating a new project which is intended to be platform-independent,
 the best option is to simply copy the existing `helloworld` solution files
 and modify them to suit your needs. This will retain all the platform based 
