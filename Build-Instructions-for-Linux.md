@@ -86,7 +86,9 @@ Required:
 * libglew-dev (>=1.10 preferably) 
 * libglfw-dev (>=3.0.4)
 
-    sudo apt-get install libglew-dev libglewmx-dev libglfw3-dev
+```
+sudo apt-get install libglew-dev libglewmx-dev libglfw3-dev
+```
 
 NOTE: If your system does not have `libglfw3` you will need to [build it from source](https://github.com/glfw/glfw) and install it to a system directory.
 
