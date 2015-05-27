@@ -4,14 +4,12 @@ ArrayFire requires [GLFW](http://www.glfw.org/) (>=3.0.4) for Graphics support.
 This document show how you can install and/or build GLFW on the various distributions.
 
 # Linux and OSX
-Some of the older linux distributions do not ship with GLFW 3.x.
-
 Most new linux distributions have GLFW in the package manager. Some common package names are:
 * libglfw3-dev (Ubuntu and debian system)
 * glfw-devel (Fedora)
 * glfw (Arch)
 
-GLFW is also available from 3rd party repositories. You can search the internet for one that supports your distribution.
+Some of the older linux distributions do not ship with GLFW 3.x. The solution to this is to use 3rd party package manager repositories to install GLFW or build it as shown below. You can search the internet for repositories with GLFW 3 that support your distribution.
 
 ## Building GLFW
 GLFW on linux depends on `xorg-dev` and `libglu1-mesa-dev` packages (packages corresenpond to debian based systems). You will also need `build-essential` and `cmake` (`cmake-curses-gui` is recommended).
