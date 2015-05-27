@@ -1,0 +1,32 @@
+# Introduction
+ArrayFire requires [GLFW](http://www.glfw.org/) (>=3.0.4) for Graphics support.
+
+This document show how you can install and/or build GLFW on the various distributions.
+
+# Linux and OSX
+Some of the older linux distributions do not ship with GLFW 3.x.
+
+Most new linux distributions have GLFW in the package manager. Some common package names are:
+* libglfw3-dev (Ubuntu and debian system)
+* glfw-devel (Fedora)
+* glfw (Arch)
+
+GLFW is also available from 3rd party repositories. You can search the internet for one that supports your distribution.
+
+## Building GLFW
+GLFW on linux depends on `xorg-dev` and `libglu1-mesa-dev` packages (packages corresenpond to debian based systems). You will also need `build-essential` and `cmake` (`cmake-curses-gui` is recommended).
+
+The following commands are for debian based systems to build GLFW 3.0.4 Newer releases use the same steps as well. Simply update the wget command.
+```base
+sudo apt-get install build-essential cmake cmake-curse-gui xorg-dev libglu1-mesa-dev
+wget https://github.com/glfw/glfw/archive/3.0.4.zip -O glfw-3.0.4.zip
+unzip glfw-3.0.4.zip
+cd glfw-3.0.4
+mkdir build
+cmake .. -DBUILD_SHARED_LIBS=ON
+make -j8
+sudo make install
+```
+
+# Windows
+It is highly recommended to simply download the GLFW 64-bit binaries for Windows from the [GLFW website]http://www.glfw.org/download.html.
