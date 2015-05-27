@@ -14,6 +14,7 @@ Overview:
     * [CPU Build dependencies](#cpu-build-dependencies)
     * [CUDA Build dependencies](#cuda-build-dependencies)
     * [OpenCL Build dependencies](#opencl-build-dependencies)
+    * [Graphics library](#arrayfire-graphics-dependencies)
 * [Building ArrayFire](#building-arrayfire)
     * [Installing ArrayFire](#installing-arrayfire)
     * [Running Tests and Examples](#running-tests-and-examples)
@@ -60,47 +61,19 @@ Refer to [NVIDIA's website](https://developer.nvidia.com/cuda-downloads) to inst
 
 ### OpenCL Build Dependencies
 
-Required:
-
-* [clBLAS](https://github.com/arrayfire/clBLAS), [clFFT](https://github.com/arrayfire/clFFT), [Boost.Compute](https://github.com/kylelutz/compute), Boost, OpenCL Libraries from OpenCL Framework. 
-
-clBLAS, clFFT and Boost.Compute are required to be at the same level as the arrayfire directory for automated cmake detection. ie `/path/to/dir/arrayfire`, `/path/to/dir/clBLAS`, `/path/to/dir/clFFT`, `/path/to/dir/compute`
-
-#### Boost
+In addition to the OpenCL library (installed by default on OSX), the OpenCL backend requires
+`boost`. You can install it using brew:
 
 ``` bash
 $ brew install boost
 ```
 
-#### clBLAS
+## ArrayFire graphics dependencies
 
-``` bash
-$ cd /path/to/dir
-$ git clone https://github.com/arrayfire/clBLAS.git
-$ cd clBLAS
-$ mkdir build && cd build
-$ cmake ../src -DCMAKE_BUILD_TYPE=Release
-$ make && make install # installs to build/package
-```
+The graphics backend takes advantage of the latest GLEW and GLFW libraries. These can
+be installed via. brew:
 
-#### clFFT
-
-``` bash
-$ cd /path/to/dir
-$ git clone https://github.com/arrayfire/clFFT.git
-$ cd clFFT
-$ mkdir build && cd build
-$ cmake ../src -DCMAKE_BUILD_TYPE=Release
-$ make && make install # installs to build/package
-```
-
-#### Boost.Compute
-
-``` bash
-$ cd /path/to/dir
-$ git clone https://github.com/kylelutz/compute.git
-```
-Boost.Compute is a header only library and is not required to be installed on the system paths.
+    brew install glew glfw3
 
 ## Building ArrayFire
 
@@ -116,6 +89,7 @@ Configure CMake options via `ccmake .`
 | CMAKE_BUILD_TYPE   | Build type             | Debug       |
 
 Commands:
+
 ``` bash
 $ cd /path/to/dir/arrayfire
 $ mkdir build && cd build
