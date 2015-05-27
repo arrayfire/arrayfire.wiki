@@ -6,6 +6,7 @@ Overview:
     * [CPU backend dependencies](#cpu-build-dependencies)
     * [CUDA backend dependencies](#cuda-build-dependencies)
     * [OpenCL backend dependencies](#opencl-build-dependencies)
+    * [Graphics support](#arrayfire-graphics-library)
 * [Getting ArrayFire](#getting-arrayfire)
 * [Building ArrayFire](#building-arrayfire)
     * [Installing ArrayFire](#installing-arrayfire)
