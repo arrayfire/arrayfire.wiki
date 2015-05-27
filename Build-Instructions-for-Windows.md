@@ -6,7 +6,7 @@ Overview:
     * [OpenCL](#opencl-backend)
     * [Backend Independent](#backend-independent)
 * [Building ArrayFire](#arrayfire-build-instructions)
-* [After Build/Install](#after-build-install)
+* [After Build/Install](#after-buildinstall)
     
 # Prerequisites
 All the backend specific prerequisites are available in the ArrayFire dependencies that can be downloaded [here](http://ci.arrayfire.org/userContent/Windows/arrayfire_deps.zip).
