@@ -11,6 +11,7 @@ Overview:
 * [Building ArrayFire](#building-arrayfire)
     * [Installing ArrayFire](#installing-arrayfire)
     * [Running Tests and Examples](#running-tests-and-examples)
+* [CPack packaging](#packaging)
 
 ## Installing Dependencies
 
@@ -153,3 +154,17 @@ Run examples:
 cd /path/to/dir/arrayfire/build
 ./examples/directory/example_backend
 ```
+
+## Packaging
+
+The ArrayFire source code also includes support for CPack, an automatic package
+script from CMake. On Linux, CPack will build `RPM`, `DEB`, `tar.gz`, and self-extracting `.sh`
+installers. On a Debian-based system you will only need to install the `rpmbuild` 
+executable which may be found in the `rpm` package:
+
+```
+sudo apt-get install rpm
+```
+
+To make packages, simply issue the `make package` command after compilation is complete.
+The RPM, DEB, tar.gz, and .sh files will be built in the `build` directory.
