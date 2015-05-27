@@ -45,7 +45,7 @@ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 The easiest way to install boost is with the following command
 
 ```bash
-sudo apt-get install libboost-all-dev
+sudo apt-get install libboost-all-dev nvidia-cuda-toolkit
 ```
 
 although you can install individual subcomponents if you wish.
@@ -77,6 +77,10 @@ sudo apt-get install libboost-all-dev
 Please note that ArrayFire also requires [clBLAS](https://github.com/arrayfire/clBLAS), 
 [clFFT](https://github.com/arrayfire/clFFT) and [Boost.Compute](https://github.com/kylelutz/compute)
 but these will automatically be checked out during the compilation stage.
+
+## ArrayFire graphics library
+
+    sudo apt-get install libglew-dev libglewmx-dev libglfw3
 
 ## Getting ArrayFire
 
