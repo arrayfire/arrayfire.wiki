@@ -38,8 +38,8 @@ If you wish to use a specific backend, the find script also defines these variab
     ArrayFire_OpenCL_LIBRARIES - Location of ArrayFire's OpenCL library, if found
 
 Therefore, if you wish to target a specific specific backend, switch 
-`${ArrayFire_LIBRARIES}` to `${ArrayFire_CPU}` `${ArrayFire_OPENCL}` or 
-`${ArrayFire_CUDA}` in the `TARGET_LINK_LIBRARIES` command above.
+`${ArrayFire_LIBRARIES}` to `${ArrayFire_CPU_LIBRARIES}` `${ArrayFire_OpenCL_LIBRARIES}` or 
+`${ArrayFire_CUDA_LIBRARIES}` in the `TARGET_LINK_LIBRARIES` command above.
 
 Finally, if you have installed ArrayFire to a non-standard location, CMake can still help
 you out. When you execute CMake specify the path to the `ArrayFireConfig*` files that
