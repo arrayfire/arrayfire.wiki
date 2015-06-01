@@ -14,11 +14,21 @@ Most new linux distributions have GLFW in the package manager. Some common packa
 Some of the older linux distributions do not ship with GLFW 3.x. The solution to this is to use 3rd party package manager repositories to install GLFW or build it as shown below. You can search the internet for repositories with GLFW 3 that support your distribution.
 
 ## Building GLFW
-GLFW on linux depends on `xorg-dev` and `libglu1-mesa-dev` packages (packages corresenpond to debian based systems). You will also need `build-essential` and `cmake` (`cmake-curses-gui` is recommended).
+GLFW on linux depends on xorg server and glu packages. To build GFLW, you will also need `gcc` and `cmake`
 
-The following commands are for debian based systems to build GLFW 3.0.4 Newer releases use the same steps as well. Simply update the wget command.
+To install the dependencies on debian based systems, use the following commands
 ```base
 sudo apt-get install build-essential cmake cmake-curses-gui xorg-dev libglu1-mesa-dev
+```
+
+To install the dependencies on Centos on Redhad, use the following commands
+```base
+sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils libXi-devel
+```
+
+Once the dependencies are installed, glfw3 can be built using the following commands:
+```base
+
 wget https://github.com/glfw/glfw/archive/3.0.4.zip -O glfw-3.0.4.zip
 unzip glfw-3.0.4.zip
 cd glfw-3.0.4
