@@ -18,7 +18,7 @@ GLFW on linux depends on `xorg-dev` and `libglu1-mesa-dev` packages (packages co
 
 The following commands are for debian based systems to build GLFW 3.0.4 Newer releases use the same steps as well. Simply update the wget command.
 ```base
-sudo apt-get install build-essential cmake cmake-curse-gui xorg-dev libglu1-mesa-dev
+sudo apt-get install build-essential cmake cmake-curses-gui xorg-dev libglu1-mesa-dev
 wget https://github.com/glfw/glfw/archive/3.0.4.zip -O glfw-3.0.4.zip
 unzip glfw-3.0.4.zip
 cd glfw-3.0.4
