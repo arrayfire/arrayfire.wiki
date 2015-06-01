@@ -16,12 +16,12 @@ Some of the older linux distributions do not ship with GLFW 3.x. The solution to
 ## Building GLFW
 GLFW on linux depends on xorg server and glu packages. To build GFLW, you will also need `gcc` and `cmake`
 
-For *Debian* based systems:
+For **Debian** based systems:
 ```base
 sudo apt-get install build-essential cmake cmake-curses-gui xorg-dev libglu1-mesa-dev
 ```
 
-For *Redhat / Centos* systems:
+For **Redhat / Centos** systems:
 ```base
 sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils libXi-devel
 ```
