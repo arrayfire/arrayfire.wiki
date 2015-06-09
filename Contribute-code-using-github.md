@@ -12,19 +12,19 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
     ```
     git clone https://github.com/MYNAME/arrayfire
     ```
-    When you clone the repository, the current branch should be `devel`. You can verify this by running the following command.
+    When you clone the repository, the current branch should be `master`. You can verify this by running the following command.
     ```
     $ git branch
-    * devel
-    master
+    devel
+    * master
     ```
 
 3. **Setting upstream and creating new branch**
     
-    It is advisable that the `devel` branch tracks `upstream`. You can do this by using the following commands.
+    It is advisable that the `master` branch tracks `upstream`. You can do this by using the following commands.
     ```
     git remote add upstream https://github.com/arrayfire/arrayfire
-    git branch -u upstream/devel
+    git branch -u upstream/master
     ```
     You can now create a new branch using the following commands.
     ```
@@ -51,10 +51,15 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
 
      You can now send a pull request for your code to be merged upstream. The instructions for doing this can be [found here](https://help.github.com/articles/using-pull-requests/#initiating-the-pull-request).
 
-7. **Update devel**
+     We follow [this](http://nvie.com/posts/a-successful-git-branching-model/) branching model.
+     * If your pull request does not change any API, then send it to the `hostfixes-x.y.z` branch.
+     * If your pull request adds new functions/features, or adds default arguments to existing functions,  without breaking the current API, then send it to the `devel` branch.
+     * If your pull request breaks API or removes support for certain features, then send it to the `devel` branch. However, mark it as a deliverable for the next major release milestone (currently 4.0). This will not be merged until the 4.0 branch is created.
 
-     **After** your branch has been merged, you can update your `devel` branch using the following
+7. **Update master**
+
+     **After** your branch has been merged, you can update your `master` branch using the following
     ```
-    git checkout devel
+    git checkout master
     git pull
     ```
