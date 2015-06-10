@@ -34,4 +34,4 @@ For example, if you are about to implement median filter feature, copy all the f
 
 **All the exampleFunction.* files shown below are documented to explain how the user facing API (C/C++) talks to each backend and how a new developer might go about to implement a new function in ArrayFire.**
 
-**Important Note:** This is only a simple example of how an function is added to ArrayFire. You may have to modify other files some times depending on the situation. You can always discuss with us through our [Developers Google group](https://groups.google.com/forum/#!forum/arrayfire-dev).
+**Important Note:** This is only a simple example of how an function is added to ArrayFire. You may have to modify other files some times depending on the situation. You can always discuss with us through our [Mailing List](https://groups.google.com/forum/#!forum/arrayfire-users).
