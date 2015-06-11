@@ -21,7 +21,7 @@ To allow DLL detection for all users, it needs to be added to the system
 
 4. In edit mode, append `%AF_PATH%/lib;`. NOTE: Ensure that there is a semi-colon
    separating `%AF_PATH%/lib;` from any existing content (e.g. 
-   `EXITINGS_PATHS;%AF_PATH%/lib;`) otherwise other software may not function
+   `EXISTING_PATHS;%AF_PATH%/lib;`) otherwise other software may not function
    correctly.
 
 ## Step 2: Verify the path addition functions correctly
