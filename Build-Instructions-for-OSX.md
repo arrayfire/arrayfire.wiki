@@ -73,7 +73,10 @@ $ brew install boost
 The graphics backend takes advantage of the latest GLEW and GLFW libraries. These can
 be installed via. brew:
 
-    brew install glew glfw3
+``` bash
+$ brew tap homebrew/versions
+$ brew install glew glfw3
+```
 
 ## Building ArrayFire
 
