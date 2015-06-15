@@ -41,7 +41,7 @@ Therefore, if you wish to target a specific specific backend, switch
 `${ArrayFire_LIBRARIES}` to `${ArrayFire_CPU_LIBRARIES}` `${ArrayFire_OpenCL_LIBRARIES}` or 
 `${ArrayFire_CUDA_LIBRARIES}` in the `TARGET_LINK_LIBRARIES` command above.
 
-Finally, if you have installed ArrayFire to a non-standard location, CMake can still help
+If you have installed ArrayFire to a non-standard location, CMake can still help
 you out. When you execute CMake specify the path to the `ArrayFireConfig*` files that
 are found in the `share/ArrayFire` subdirectory of the installation folder.
 For example, if ArrayFire were installed locally to `/opt/ArrayFire` then you would 
@@ -50,6 +50,18 @@ modify the `cmake` command above to contain the following definition:
 ```
 cmake -DArrayFire_DIR=/opt/ArrayFire/share/ArrayFire ...
 ```
+
+If you have installed CUDA from the NVIDIA website rather than the package
+manager, you may receive linker errors indicating several CUDA libraries
+could not be found. If this is the case, simply add the location of CUDA's
+libraries and NVVM to your `LD_LIBRARY_PATH`. For example with CUDA 7
+installed to /usr/local/cuda, I would add these lines to my `.bashrc` file
+or specify it at make time.
+
+```
+LD_LIBRARY_PATH=/usr/local/cuda/lib64/:/usr/local/cuda/nvvm/lib64/
+```
+
 
 ## MakeFiles
 
