@@ -54,11 +54,13 @@ although you can install individual subcomponents if you wish.
 
 #### Installing CUDA
 
-You may install CUDA using either your operating system's package manager, e.g.:
-
-sudo apt-get install nvidia-cuda-dev
-
-or you may install CUDA from from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
+Download the latest CUDA repository from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
+You want to download the network installer deb file for your particular ubuntu version. Install CUDA using
+```
+$ sudo dpkg -i cuda-repo-ubuntu1404_7.0-28_amd64.deb
+$ sudo apt-get update
+$ sudo apt-get install cuda
+```
 
 Note: We build and test with CUDA 6.5, but ArrayFire is comparable with CUDA 6.0 as well.
 
