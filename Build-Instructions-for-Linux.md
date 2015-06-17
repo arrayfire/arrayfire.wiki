@@ -39,15 +39,15 @@ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 
 ### CUDA backend dependencies
 
-* Required: CUDA 6.0 and later, Boost (shared_ptr component)
-* Recommended: Latest version of CUDA (CUDA 6.5 at the time of writing)
+* Required: CUDA 6.0 or later, Boost (shared_ptr component)
+* Recommended: Latest version of CUDA (CUDA 7.0 at the time of writing)
 
 #### Installing boost
 
 The easiest way to install boost is with the following command
 
 ```bash
-sudo apt-get install libboost-all-dev nvidia-cuda-toolkit
+sudo apt-get install libboost-all-dev
 ```
 
 although you can install individual subcomponents if you wish.
