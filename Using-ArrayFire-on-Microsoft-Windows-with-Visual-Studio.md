@@ -58,6 +58,7 @@ To allow DLL detection for all users, it needs to be added to the system
 3. Run the `helloworld` example
 
 ## Step 3: Creating your own Visual Studio Project
+Note: Template projects can be downloaded from here: https://github.com/shehzan10/AF_VS2013
 
 ### A new project from scratch
 
