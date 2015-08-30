@@ -25,6 +25,7 @@ Overview:
 
 * Required: subversion, cmake
 * Recommended: FreeImage
+* OSX 10.9 or later
 
 ``` bash
 $ brew install subversion cmake freeimage
