@@ -5,7 +5,7 @@ Welcome to the **arrayfire** wiki!
 #### Binaries and Installers
 ArrayFire binaries and installers can be downloaded from http://arrayfire.com/download/.
 
-These binaries are built with CUDA 6.5 for the CUDA backend.
+These binaries are built with CUDA 7.5 for the CUDA backend.
 
 #### Source
 Clone ArrayFire using the following command: 
