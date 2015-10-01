@@ -117,7 +117,7 @@ CMake Options:
 | BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
 | BUILD_EXAMPLES     | Builds Examples        | ON          |
 | BUILD_TEST         | Builds Tests           | ON          |
-| CMAKE_BUILD_TYPE   | Build type             | Debug       |
+| CMAKE_BUILD_TYPE   | Build type             | Release     |
 
 Commands:
 ``` bash
