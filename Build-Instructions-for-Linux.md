@@ -21,7 +21,7 @@ Overview:
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled in the graphics branch
     * libglew-dev (>=1.8)
-    * GLFW >= 3.0 (build instructions available [here](http://stackoverflow.com/questions/17768008/how-to-build-install-glfw-3-and-use-it-in-a-linux-project). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
+    * GLFW >= 3.0 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
 
 ``` bash
 sudo apt-get install -y build-essential git subversion cmake libfreeimage-dev
