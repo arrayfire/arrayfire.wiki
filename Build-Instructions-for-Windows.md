@@ -15,7 +15,6 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 * Microsoft Visual Studio 2013 or later.
 * cmake >= 3.0
 * git >= 1.8 (Best to use Github for Windows)
-* [XQuartz](http://xquartz.macosforge.org/landing/)
 
 ## CPU Backend
 * A Blas library - MKL, OpenBLAS, Lapacke
