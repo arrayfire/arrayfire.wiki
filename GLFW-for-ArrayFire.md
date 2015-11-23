@@ -45,4 +45,4 @@ After you are done installing, please make sure you add the following to the end
 export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
 ```
 # Windows
-It is highly recommended to simply download the GLFW 64-bit binaries for Windows from the [GLFW website]http://www.glfw.org/download.html.
+It is highly recommended to simply download the GLFW 64-bit binaries for Windows from the [GLFW website](http://www.glfw.org/download.html).
