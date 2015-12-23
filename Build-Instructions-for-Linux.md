@@ -17,14 +17,14 @@ Overview:
 
 ### General Dependencies
 
-* Required: gcc (>=4.7), g++, git (>=1.8), subversion, make, cmake
+* Required: gcc (>=4.7), g++, git (>=1.8), make, cmake
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled in the graphics branch
     * libglew-dev (>=1.8)
     * GLFW >= 3.0 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
 
 ``` bash
-sudo apt-get install -y build-essential git subversion cmake libfreeimage-dev
+sudo apt-get install -y build-essential git cmake libfreeimage-dev
 sudo apt-get install -y cmake-curses-gui
 ```
 
