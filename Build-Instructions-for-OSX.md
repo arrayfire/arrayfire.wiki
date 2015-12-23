@@ -23,12 +23,12 @@ Overview:
 
 ### General Dependencies
 
-* Required: subversion, cmake
+* Required: cmake
 * Recommended: FreeImage
 * OSX 10.9 or later
 
 ``` bash
-$ brew install subversion cmake freeimage
+$ brew install cmake freeimage
 ```
 
 ### Compilers
