@@ -73,6 +73,12 @@ Required:
     * [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
     * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
 
+For all the above, ensure that you install the common opencl-headers package prior to building the OpenCL back-end:
+
+``` bash
+sudo apt-get install opencl-headers
+```
+
 Install boost: 
 ``` bash
 sudo apt-get install libboost-all-dev
