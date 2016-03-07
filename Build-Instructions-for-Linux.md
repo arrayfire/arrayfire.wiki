@@ -99,13 +99,15 @@ Required:
 sudo apt-get install libglew-dev libglewmx-dev libglfw3-dev
 ```
 
-NOTE: If your system does not have `libglfw3` you can either [build it from source](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire) and install it to a system directory or use the following `ppa`
+NOTE: If your system does not have `libglfw3`, on debian / ubuntu based systems you can install it to a system directory or use the following `ppa`
 
 ```
 sudo apt-add-repository ppa:keithw/glfw3
 sudo apt-get update
 sudo apt-get install glfw3
 ```
+
+For other distributions / OS you can [build it from source](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire).
 
 ## Getting ArrayFire
 
