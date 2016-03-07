@@ -7,7 +7,7 @@ If your compiler cannot find the cblas_* symbols when linking, make sure the cbl
 Install devtoolset-2 using the instructions from [here](http://people.centos.org/tru/devtools-2/readme).
 
 ``` bash
-scl enable detoolset-2 bash
+scl enable devtoolset-2 bash
 ccmake ..
 make
 make test
