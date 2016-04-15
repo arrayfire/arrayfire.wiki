@@ -27,12 +27,3 @@ cd boost_1_55_0/
 ./bootstrap.sh --prefix=/usr/local
 ./b2 install --with=all
 ```
-
-#### JIT / PTX fails on outdated CUDA versions
-ArrayFire uses the most recent version of CUDA. If your system has an outdated version of CUDA installed you may encounter an error similar to the following:
-
-```bash
-ptxas application ptx input, line 7; fatal   : Unsupported .version X.Y; current version is 'A.B'
-```
-
-Where `X.Y` is the most recent version of CUDA's PTX and `A.B` is the version installed on your system. The workaround is to recompile the CUDA PTX backend as discussed [in issue 298](https://github.com/arrayfire/arrayfire/issues/298)
