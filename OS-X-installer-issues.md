@@ -38,6 +38,6 @@ clang++ -I/usr/local/include -L/usr/local/lib -lafopencl helloworld.cpp -o hello
 clang++ -I/usr/local/include -L/usr/local/lib -lafopencl helloworld.cpp -o hello_cuda && ./hello_cuda
 ```
 
-NOTE: You'll need `nvcc` on your system with the appropriate directory in your `$PATH`.
+NOTE: For `CUDA`, you'll need `nvcc` on your system with the appropriate directory in your `$PATH`.
 
 For more information, refer to our [Getting Started on OS X](http://arrayfire.org/docs/using_on_osx.htm) page.
