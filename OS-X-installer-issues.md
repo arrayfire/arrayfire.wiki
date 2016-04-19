@@ -21,7 +21,7 @@ Any missing dependencies can be installed using `brew` via
 brew install <pkg>
 ```
 
-Verify that ArrayFire is installed and all dependencies exist in your system by running our [https://github.com/arrayfire/arrayfire/blob/devel/examples/helloworld/helloworld.cpp](`helloworld.cpp`)
+Verify that ArrayFire is installed and all dependencies exist in your system by running our [`helloworld.cpp`](https://github.com/arrayfire/arrayfire/blob/devel/examples/helloworld/helloworld.cpp)
 example.
 
 ```
