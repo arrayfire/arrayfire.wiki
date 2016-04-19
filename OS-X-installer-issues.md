@@ -1,4 +1,4 @@
-If the OSX installer fails, there are a few things you can do to debug the issue.
+If the OS X installer fails, there are a few things you can do to debug the issue.
 
 __1. Check error logs__
 
