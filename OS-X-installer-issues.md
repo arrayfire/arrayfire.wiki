@@ -1,6 +1,6 @@
 If the OSX installer fails, there are a few things you can do to debug the issue.
 
-__Error logs__
+__1. Check error logs__
 
 Whenever the installer runs, it logs any errors to `/tmp/AFInstaller{CPU,OpenCL,CUDA}.err` on your system. Type the following command into a terminal to view the error files:
 
@@ -8,7 +8,7 @@ Whenever the installer runs, it logs any errors to `/tmp/AFInstaller{CPU,OpenCL,
 cat /tmp/AFInstaller{CPU,OpenCL,CUDA}.err  # print installer error logs
 ```
 
-__Missing dependencies__
+__2. Check for missing dependencies__
 
 Missing dependencies are oftentimes the cause for installer failures.
 
@@ -25,7 +25,7 @@ Any missing dependencies can be installed using `brew` via
 brew install <pkg>
 ```
 
-__Verify ArrayFire installation__
+__3. Verify ArrayFire installation__
 
 Verify that ArrayFire is installed and all dependencies exist in your system by running our [`helloworld.cpp`](https://github.com/arrayfire/arrayfire/blob/devel/examples/helloworld/helloworld.cpp)
 example.
