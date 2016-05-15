@@ -36,6 +36,7 @@ sudo apt-get install -y cmake-curses-gui
 ``` bash
 sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 ```
+Note: On Ubuntu 16.04, change libatlas3g-base to libatlas3-base
 
 ### CUDA backend dependencies
 
