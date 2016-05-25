@@ -41,7 +41,7 @@ clang++ -I/usr/local/include -L/usr/local/lib -lafcpu helloworld.cpp -o hello_cp
 clang++ -I/usr/local/include -L/usr/local/lib -lafopencl helloworld.cpp -o hello_opencl && ./hello_opencl
 
 # Test the `CUDA` backend (if you have it installed on your system)
-clang++ -I/usr/local/include -L/usr/local/lib -lafopencl helloworld.cpp -o hello_cuda && ./hello_cuda
+clang++ -I/usr/local/include -L/usr/local/lib -lafcuda helloworld.cpp -o hello_cuda && ./hello_cuda
 ```
 
 NOTE: For `CUDA`, you'll need `nvcc` on your system with the appropriate directory in your `$PATH`.
