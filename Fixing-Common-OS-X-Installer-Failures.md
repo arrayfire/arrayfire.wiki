@@ -12,7 +12,7 @@ __2. Check for missing dependencies__
 
 Missing dependencies are oftentimes the cause for installer failures.
 
-We can use `brew` to check for missing ArrayFire dependcencies by running the
+Use `brew` to check for missing ArrayFire dependcencies by running the
 following command:
 
 ```
