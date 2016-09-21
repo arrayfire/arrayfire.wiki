@@ -14,14 +14,14 @@ Overview:
 * [CPack packaging](#packaging)
 
 ## Installing Dependencies
-
 ### General Dependencies
-
 * Required: gcc (>=4.7), g++, git (>=1.8), make, cmake
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled in the graphics branch
-    * libglew-dev (>=1.8)
-    * GLFW >= 3.0 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire). 3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available)
+    * GLFW >= 3.1 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire).
+      3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available).
+    * ArrayFire also requires [Forge](https://github.com/arrayfire/forge) and [glbinding](https://github.com/cginternals/glbinding)
+      but these will automatically be checked out during the compilation stage.
 
 ``` bash
 sudo apt-get install -y build-essential git cmake libfreeimage-dev
@@ -29,45 +29,41 @@ sudo apt-get install -y cmake-curses-gui
 ```
 
 ### CPU backend dependencies
-
-* Required: BLAS and LAPACK C++ libraries (e.g. atlas or cblas with lapacke)
+* Required: BLAS and LAPACK C++ libraries (e.g. openblas, atlas or cblas with lapacke)
 * Required: libfftw3
 
 ``` bash
+# Using OpenBLAS
+sudo apt-get install libopenblas-dev libfftw3-dev liblapacke-dev
+ # Using ATLAS
 sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 ```
 Note: On Ubuntu 16.04, change libatlas3g-base to libatlas3-base
 
 ### CUDA backend dependencies
-
 * Required: CUDA 6.0 or later, Boost (shared_ptr component)
-* Recommended: Latest version of CUDA (CUDA 7.0 at the time of writing)
+* Recommended: Latest version of CUDA (CUDA 7.5 at the time of writing)
 
 #### Installing boost
-
 The easiest way to install boost is with the following command
-
 ```bash
 sudo apt-get install libboost-all-dev
 ```
-
-although you can install individual subcomponents if you wish.
+although you can install individual sub-components if you wish.
 
 #### Installing CUDA
-
 Download the latest CUDA repository from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
 You want to download the network installer deb file for your particular ubuntu version. Install CUDA using
 ```
-$ sudo dpkg -i cuda-repo-ubuntu1404_7.0-28_amd64.deb
+$ sudo dpkg -i cuda-repo-*amd64.deb
 $ sudo apt-get update
 $ sudo apt-get install cuda
 ```
 
-Note: We build and test with CUDA 6.5, but ArrayFire is comparable with CUDA 6.0 as well.
+Note: We build and test with CUDA 6.5 and the latest release of CUDA, but ArrayFire is comparable with CUDA 6.0 as well.
 
 ### OpenCL backend dependencies
-
-Required: 
+Required:
 * Boost (>= 1.48. Latest recommended)
 * An OpenCL SDK which may be one of the following
     * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads), see instructions above
@@ -90,14 +86,12 @@ Please note that ArrayFire also requires [clBLAS](https://github.com/arrayfire/c
 but these will automatically be checked out during the compilation stage.
 
 ## ArrayFire graphics library
-
 Required:
 
-* libglew-dev (>=1.10 preferably) 
-* libglfw-dev (>=3.0.4)
+* libglfw-dev (>=3.1.4)
 
 ```
-sudo apt-get install libglew-dev libglewmx-dev libglfw3-dev
+sudo apt-get install libglfw3-dev
 ```
 
 NOTE: If your system does not have `libglfw3`, on debian / ubuntu based systems you can install it to a system directory or use the following `ppa`
@@ -138,7 +132,7 @@ Commands:
 ``` bash
 cd /path/to/dir/arrayfire
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
+cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j8   # or number of threads of your choosing
 ```
 
@@ -175,9 +169,13 @@ cd /path/to/dir/arrayfire/build
 ## Packaging
 
 The ArrayFire source code also includes support for CPack, an automatic package
-script from CMake. On Linux, CPack will build `RPM`, `DEB`, `tar.gz`, and self-extracting `.sh`
-installers. On a Debian-based system you will only need to install the `rpmbuild` 
-executable which may be found in the `rpm` package:
+script from CMake. On Linux, CPack will build a self-extracting `.sh` installers.
+We provide an option to enable building RPM and DEB packages as well. To enable these, use
+```
+cmake .. -DCREATE_DEB=ON -DCREATE_RPM=ON
+```
+
+For RPM, the `rpm` package is required.
 
 ```
 sudo apt-get install rpm
