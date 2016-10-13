@@ -38,7 +38,7 @@ sudo apt-get install build-essential cmake cmake-curses-gui xorg-dev libglu1-mes
 
 For **Redhat / Centos** systems:
 ```bash
-sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils libXi-devel libxinerama-dev libxcursor-dev
+sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils libXi-devel libxinerama-dev libXcursor-devel
 ```
 
 Once the dependencies are installed, glfw3 can be built using the following commands:
