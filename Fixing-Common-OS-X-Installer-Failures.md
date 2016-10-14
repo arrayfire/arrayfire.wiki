@@ -16,7 +16,7 @@ Use `brew` to check for missing ArrayFire dependencies by running the
 following command:
 
 ```
-brew ls --versions cmake fontconfig fftw glfw3
+brew ls --versions cmake fontconfig glfw3
 ```
 
 Any missing dependencies can be installed using `brew` via
