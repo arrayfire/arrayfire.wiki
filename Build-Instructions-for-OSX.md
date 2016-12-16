@@ -1,6 +1,6 @@
 These are the build steps to compile ArrayFire from source on OSX. We use [Homebrew](http://brew.sh/) to install dependencies.
 
-Before you proceed with the build, make sure the submodules are up to date. You can do that by running the following commands from the root of ArrayFire directory.
+Before you proceed with the build, make sure the submodules are up to date by running the following commands from the root of ArrayFire directory.
 
 ```
 git submodule init
