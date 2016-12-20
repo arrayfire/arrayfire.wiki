@@ -23,7 +23,7 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 * Lapacke, FFTW are available in the ArrayFire dependencies archive linked above.
 
 ## CUDA Backend
-* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 6.5
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
 * [Boost](http://boost.org) >= 1.48 (headers only)
 * Boost headers are available in the ArrayFire Dependencies archive linked above.
 
