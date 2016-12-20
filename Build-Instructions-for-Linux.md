@@ -41,8 +41,8 @@ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 Note: On Ubuntu 16.04, change libatlas3g-base to libatlas3-base
 
 ### CUDA backend dependencies
-* Required: CUDA 6.0 or later, Boost (shared_ptr component)
-* Recommended: Latest version of CUDA (CUDA 7.5 at the time of writing)
+* Required: CUDA 7.0 or later, Boost (shared_ptr component)
+* Recommended: Latest version of CUDA (CUDA 8 at the time of writing)
 
 #### Installing boost
 The easiest way to install boost is with the following command
@@ -59,8 +59,6 @@ $ sudo dpkg -i cuda-repo-*amd64.deb
 $ sudo apt-get update
 $ sudo apt-get install cuda
 ```
-
-Note: We build and test with CUDA 6.5 and the latest release of CUDA, but ArrayFire is comparable with CUDA 6.0 as well.
 
 ### OpenCL backend dependencies
 Required:
