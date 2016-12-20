@@ -29,7 +29,7 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 
 ## OpenCL Backend
 * An OpenCL SDK
-  * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 6.5
+  * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
   * [AMDAPPSDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) >= 2.9
   * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl) >= 4.4
 * [Boost](http://boost.org) >= 1.48
