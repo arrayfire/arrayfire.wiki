@@ -1,13 +1,15 @@
-Welcome to the **arrayfire** wiki!
+Welcome to the **ArrayFire** wiki!
 
 ### Getting ArrayFire
 
 #### Binaries and Installers
+
 ArrayFire binaries and installers can be downloaded from http://arrayfire.com/download/.
 
-These binaries are built with CUDA 8 for the CUDA backend.
+These binaries are built with CUDA 8.0 for the CUDA backend.
 
 #### Source
+
 Clone ArrayFire using the following command: 
 ``` bash
 $ git clone https://github.com/arrayfire/arrayfire.git
@@ -25,6 +27,7 @@ $ git clone https://github.com/arrayfire/arrayfire.git
 * [Linux (CMake / Makefiles)](Using-ArrayFire-on-Linux)
 
 ### How to add Unit tests for ArrayFire
+
 If you are unfamiliar with GoogleTest framework, you may follow our [Guidelines for Writing Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests) for writing tests for ArrayFire.
 
 ### Directory Structure
