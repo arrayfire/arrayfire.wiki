@@ -31,12 +31,6 @@ Overview:
 $ brew install cmake freeimage
 ```
 
-### Compilers
-
-You will have the smoothest building experience using the g++ compiler version 4.7 or 4.8. These are not hard requirements but using clang or other compilers will be more challenging on OSX. This is because the CUDA toolkit currently requires the use of libstdc++ when using the clang++ compiler. On OSX this library is version 4.2 and will cause errors in some ArrayFire tests.  The CUDA toolkit also does not support g++ version 4.9. This should be addressed in future versions of the CUDA toolkit. If you only want to build the CPU or the OpenCL backends then you should not have any issues using clang or g++ 4.7 or later.
-
-You can set the compiler in CMake by adding the `-DCMAKE_CXX_COMPILER=/usr/local/bin/g++-4.7 -DCMAKE_C_COMPILER=/usr/local/bin/gcc-4.7` flags to the `cmake` command in the [Building ArrayFire](#building-arrayfire) section.
-
 ### CPU Build Dependencies
 
 * Required: fftw
