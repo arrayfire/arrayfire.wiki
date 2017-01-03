@@ -136,7 +136,7 @@ make -j8   # or number of threads of your choosing
 
 ### Installing ArrayFire
 
-The default installation prefix is /usr/local. That is, includes are installed to `/usr/local/include`, libs are installed to `/usr/local/lib`, tests and examples are installed to `/usr/local/arrayfire`.
+The default installation prefix is `/usr/local`. That is, includes are installed to `/usr/local/include`, libs are installed to `/usr/local/lib`, tests and examples are installed to `/usr/local/arrayfire`.
 
 To change the install prefix use 
 ``` bash
