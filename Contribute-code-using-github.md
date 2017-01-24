@@ -52,7 +52,7 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
      You can now send a pull request for your code to be merged upstream. The instructions for doing this can be [found here](https://help.github.com/articles/using-pull-requests/#initiating-the-pull-request).
 
      We follow [this](http://nvie.com/posts/a-successful-git-branching-model/) branching model.
-     * If your pull request does not change any API, then send it to the `hotfixes-x.y.z` branch.
+     * If your pull request does not change any API, then send it to the `hotfix-x.y.z` branch.
      * If your pull request adds new functions/features, or adds default arguments to existing functions,  without breaking the current API, then send it to the `devel` branch.
      * If your pull request breaks API or removes support for certain features, then send it to the `devel` branch. However, mark it as a deliverable for the next major release milestone (currently 4.0). This will not be merged until the 4.0 branch is created.
 
