@@ -70,7 +70,7 @@ be installed via. brew:
 
 ``` bash
 $ brew tap homebrew/versions
-$ brew install glew glfw3
+$ brew install glew glfw
 ```
 
 ## Building ArrayFire
