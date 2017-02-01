@@ -97,7 +97,7 @@ NOTE: If your system does not have `libglfw3`, on debian / ubuntu based systems 
 ```
 sudo apt-add-repository ppa:keithw/glfw3
 sudo apt-get update
-sudo apt-get install glfw3
+sudo apt-get install libglfw3
 ```
 
 For other distributions / OS you can [build it from source](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire).
