@@ -35,12 +35,15 @@ GLFW on Linux depends on X.Org Server and GLU (OpenGL Utility Library) packages.
 
 For **Debian** based systems:
 ```bash
-sudo apt-get install build-essential cmake cmake-curses-gui xorg-dev libglu1-mesa-dev libxinerama-dev libxcursor-dev
+sudo apt-get install build-essential cmake cmake-curses-gui xorg-dev \
+     libglu1-mesa-dev libxinerama-dev libxcursor-dev
 ```
 
 For **Redhat / Centos** systems:
 ```bash
-sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils libXi-devel libxinerama-dev libXcursor-devel
+sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel \
+     xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils \
+     libXi-devel libxinerama-dev libXcursor-devel
 ```
 
 Once the dependencies are installed, glfw3 can be built using the following commands:
@@ -55,7 +58,7 @@ make -j8
 sudo make install
 ```
 
-After you are done installing, please make sure you add the following to the end of your bash config file. 
+After installation, make sure you add the following to the end of your bash config file. 
 
 ```
 export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
