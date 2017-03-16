@@ -3,13 +3,13 @@
 This document explains how to build and/or install GLFW on various operating systems and distributions.
 
 ArrayFire requires [GLFW](http://www.glfw.org/) (>=3.1.2) for graphics support.
-GLFW v3.0.4 will also work, but is not recommended as bug fixes following that release may create problems. Whatever you do, **do not* install GLFW 2.
+GLFW v3.0.4 will also work, but is not recommended as bug fixes following that release may create problems. Whatever you do, **do not** install GLFW 2!
 
-# Windows
+## Windows
 
 It is highly recommended to simply download the GLFW 64-bit binaries for Windows from the [GLFW website](http://www.glfw.org/download.html).
 
-# OSX - Homebrew
+## OSX - Homebrew
 
 GLFW 3.1.2 can be installed using Homebrew using the following commands:
 
@@ -18,7 +18,7 @@ brew tap homebrew/versions
 brew install glfw
 ```
 
-# Linux
+## Linux
 
 Most new Linux distributions have GLFW in their respective package manager. Common package names are:
 
@@ -28,7 +28,7 @@ Most new Linux distributions have GLFW in their respective package manager. Comm
 
 Some of the older Linux distributions do not ship with GLFW 3.x. The solution to this is to use 3rd party package manager repositories to install GLFW or build it as shown below. You can search the internet for repositories with GLFW 3 that support your distribution.
 
-## Building GLFW (Linux and OSX)
+### Building GLFW (Linux and OSX)
 
 GLFW on Linux depends on X.Org Server and GLU (OpenGL Utility Library) packages. To build GFLW, you will also need `gcc` and `cmake`.
 
