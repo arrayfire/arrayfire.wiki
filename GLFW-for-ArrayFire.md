@@ -9,9 +9,9 @@ GLFW v3.0.4 will also work, but is not recommended as bug fixes following that r
 
 It is highly recommended to simply download the GLFW 64-bit binaries for Windows from the [GLFW website](http://www.glfw.org/download.html).
 
-## OSX - Homebrew
+## OSX
 
-GLFW 3.1.2 can be installed using Homebrew using the following commands:
+Install GLFW 3.1.2 using [Homebrew](https://brew.sh/) like so:
 
 ```
 brew tap homebrew/versions
