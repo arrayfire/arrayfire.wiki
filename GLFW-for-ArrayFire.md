@@ -13,7 +13,8 @@ It is highly recommended to simply download the GLFW 64-bit binaries for Windows
 
 # OSX - Homebrew
 
-GLFW 3.1.2 can be installed using Homebrew using the following commands.
+GLFW 3.1.2 can be installed using Homebrew using the following commands:
+
 ```
 brew tap homebrew/versions
 brew install glfw
@@ -34,19 +35,22 @@ Some of the older Linux distributions do not ship with GLFW 3.x. The solution to
 GLFW on Linux depends on X.Org Server and GLU (OpenGL Utility Library) packages. To build GFLW, you will also need `gcc` and `cmake`.
 
 For **Debian** based systems:
+
 ```bash
 sudo apt-get install build-essential cmake cmake-curses-gui xorg-dev \
      libglu1-mesa-dev libxinerama-dev libxcursor-dev
 ```
 
 For **Redhat / CentOS** systems:
+
 ```bash
 sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel \
      xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils \
      libXi-devel libxinerama-dev libXcursor-devel
 ```
 
-Once the dependencies are installed, glfw3 can be built using the following commands:
+Once the dependencies are installed, glfw3 can be built and installed using the following commands:
+
 ```bash
 wget https://github.com/glfw/glfw/archive/3.1.2.zip -O glfw-3.1.2.zip
 unzip glfw-3.1.2.zip
