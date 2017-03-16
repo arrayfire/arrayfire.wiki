@@ -1,11 +1,9 @@
 # Introduction
 
+This document explains how to build and/or install GLFW on various operating systems and distributions.
+
 ArrayFire requires [GLFW](http://www.glfw.org/) (>=3.1.2) for graphics support.
-Note: GLFW v3.0.4 will also work, but bug fixes following that release may create problems.
-
-### !!!DO NOT USE GLFW 2 OR INSTALL IT FROM YOUR PACKAGE MANAGER!!!
-
-This document explains how to install and/or build GLFW on various operating systems and distributions.
+GLFW v3.0.4 will also work, but is not recommended as bug fixes following that release may create problems. Whatever you do, **do not* install GLFW 2.
 
 # Windows
 
