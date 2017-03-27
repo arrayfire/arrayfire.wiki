@@ -8,7 +8,7 @@
   * [Contributing with Github](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github)
 * Building Dependencies
   * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
-  * [CLBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
+  * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
 * Development Guidelines
   * [Arrayfire Directory Structure](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
   * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
