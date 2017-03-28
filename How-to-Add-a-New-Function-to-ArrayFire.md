@@ -1,4 +1,4 @@
-We have an example function built into the library itself. All you need to do is to copy the files with  appropriate file names corresponding to the new feature and add your implementation.
+We have an example function built into the library itself. All you need to do is to copy the files with appropriate file names corresponding to the new feature and add your implementation.
 
 Given below is the layout of the example function inside the library.
 
@@ -30,8 +30,8 @@ Given below is the layout of the example function inside the library.
                      |__ exampleFunction.hpp (OpenCL kernel wrapper function)
                      |__ example.cl (OpenCL Kernel file)
 
-For example, if you are about to implement median filter feature, copy all the files mentioned above and replace the file name `exampleFunction` with `medianfilter`. Now open the files one after another using your favorite editor starting at the top of the hierarchy and change the content to fit to your needs.
+For example, if you are about to implement median filter feature, copy all the files mentioned above and replace the file name `exampleFunction` with `medianfilter`. Now open the files one after another using your favorite editor starting at the top of the hierarchy and change the content to fit your needs.
 
 **All the exampleFunction.* files shown below are documented to explain how the user facing API (C/C++) talks to each backend and how a new developer might go about to implement a new function in ArrayFire.**
 
-**Important Note:** This is only a simple example of how an function is added to ArrayFire. You may have to modify other files some times depending on the situation. You can always discuss with us through our [Mailing List](https://groups.google.com/forum/#!forum/arrayfire-users) or [email](mailto:technical@arrayfire.com).
+**Important Note:** This is only a simple example of how a function is added to ArrayFire. You may have to modify other files some times depending on the situation. You can always discuss with us through [Gitter](https://gitter.im/arrayfire/arrayfire), our [mailing list](https://groups.google.com/forum/#!forum/arrayfire-users), or [email](mailto:technical@arrayfire.com).
