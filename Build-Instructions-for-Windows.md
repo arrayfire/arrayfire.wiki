@@ -17,8 +17,8 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 * `git` >= 1.8 (Best to use Github for Windows)
 
 ## CPU Backend
-* A BLAS library - MKL, OpenBLAS, Lapacke
-* A FFTW Library - MKL, FFTW, ACML 6.1 iFortran
+* A BLAS library (e.g. MKL, OpenBLAS, LAPACKE)
+* A FFTW Library (e.g MKL, FFTW, ACML 6.1 iFortran)
   * ACML is known to fail FFT tests
 * LAPACKE, FFTW are available in the ArrayFire dependencies archive linked above.
 
@@ -33,17 +33,17 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
   * [AMDAPPSDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) >= 2.9
   * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl) >= 4.4
 * [Boost](http://boost.org) >= 1.48
-* A host side blas library - MKL, LAPACKE
-* Requires clBLAS, clFFT and Boost.Compute too. But these are automatically downloaded and built by CMake. So no user actions are necessary.
+* A host side blas library (e.g. MKL, LAPACKE)
+* Requires clBLAS, clFFT and Boost.Compute, too. However, these are automatically downloaded and built by CMake, so no user actions are necessary.
 * Boost headers, LAPACKE are available in the ArrayFire dependencies archive linked above.
 
 ## Backend Independent
 * [FreeImage](http://freeimage.sourceforge.net/) >= 3.16
 * Graphics
-  * Forge - This is downloaded and built as an external project by CMake
+  * Forge - Automatically downloaded and built as an external project by CMake
   * [GLEW](http://glew.sourceforge.net) (>= 1.10)
   * [GLFW](http://www.glfw.org/) (>= 3.0.4)
-* To turn of Graphics, set the BUILD_GRAPHICS option in cmake to OFF.
+* To turn off graphics support, set the BUILD_GRAPHICS option in cmake to OFF.
 * FreeImage, GLFW, GLEW are available in the ArrayFire dependencies archive linked above.
 
 # ArrayFire Build Instructions
