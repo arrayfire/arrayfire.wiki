@@ -12,15 +12,15 @@ Overview:
 All the backend specific prerequisites are available in the ArrayFire dependencies that can be downloaded [here](http://ci.arrayfire.org/userContent/Windows/arrayfire_deps.zip).
 
 ## General
-* Microsoft Visual Studio 2013 or later.
-* cmake >= 3.0
-* git >= 1.8 (Best to use Github for Windows)
+* Microsoft Visual Studio 2013 or later
+* `cmake` >= 3.0
+* `git` >= 1.8 (Best to use Github for Windows)
 
 ## CPU Backend
-* A Blas library - MKL, OpenBLAS, Lapacke
+* A BLAS library - MKL, OpenBLAS, Lapacke
 * A FFTW Library - MKL, FFTW, ACML 6.1 iFortran
   * ACML is known to fail FFT tests
-* Lapacke, FFTW are available in the ArrayFire dependencies archive linked above.
+* LAPACKE, FFTW are available in the ArrayFire dependencies archive linked above.
 
 ## CUDA Backend
 * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
@@ -33,9 +33,9 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
   * [AMDAPPSDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) >= 2.9
   * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl) >= 4.4
 * [Boost](http://boost.org) >= 1.48
-* A host side blas library - MKL, lapacke
+* A host side blas library - MKL, LAPACKE
 * Requires clBLAS, clFFT and Boost.Compute too. But these are automatically downloaded and built by CMake. So no user actions are necessary.
-* Boost headers, lapacke are available in the ArrayFire dependencies archive linked above.
+* Boost headers, LAPACKE are available in the ArrayFire dependencies archive linked above.
 
 ## Backend Independent
 * [FreeImage](http://freeimage.sourceforge.net/) >= 3.16
