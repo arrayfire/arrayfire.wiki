@@ -12,12 +12,16 @@ Given below is the layout of the example function inside the library.
     src
      |__ api
      |    |__ c  / exampleFunction.cpp
-     |__ api
+     |    |
      |    |__ cpp/ exampleFunction.cpp
+     |    |
+     |    |__ unified/ <header_name>.cpp (contains API delegation from unified level to C-API level)
      |
      |__backend
           |__ cpu
-          |    |__ exampleFunction.[hpp|cpp]
+          |    |__ exampleFunction.[hpp|cpp] (Wrapper level for CPU Algorithm)
+          |    |__ kernel
+          |          |__ exampleFunction.hpp (CPU Backend core algorithm)
           |
           |__ cuda
           |    |__ exampleFunction.[hpp|cu]
