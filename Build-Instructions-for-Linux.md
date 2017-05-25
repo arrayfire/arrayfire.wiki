@@ -68,6 +68,11 @@ Required:
     * [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
     * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
 
+On 64-bit installs, AMDAPPSDK-3.0 installs with a [broken symbolic link](https://github.com/arrayfire/arrayfire/issues/292) which can be fixed by going to `$AMDAPPSDKROOT/lib/x86_64/`and executing:
+```bash
+sudo ln -sf sdk/libOpenCL.so.1 libOpenCL.so
+```
+
 For all the above, ensure that you install the common opencl-headers package prior to building the OpenCL back-end:
 
 ``` bash
@@ -87,9 +92,10 @@ but these will automatically be checked out during the compilation stage.
 Required:
 
 * libglfw-dev (>=3.1.4)
+* libfontconfig1-dev
 
 ```
-sudo apt-get install libglfw3-dev
+sudo apt-get install libglfw3-dev libfontconfig1-dev
 ```
 
 NOTE: If your system does not have `libglfw3`, on debian / ubuntu based systems you can install it to a system directory or use the following `ppa`
