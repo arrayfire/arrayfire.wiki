@@ -1,4 +1,4 @@
-###Common Issues
+### Common Issues
 
 If your compiler cannot find the cblas_* symbols when linking, make sure the cblas library that CMake found is correct. You can set the correct cblas library in ccmake.
 
