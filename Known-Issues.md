@@ -18,7 +18,8 @@ make test
 CMake (>= 2.8) is required. Follow instructions from [here](https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-CMake-2.8.10.2-in-CentOS6.3).
 
 #### Boost
-Required version of Boost (>=1.48) may not be available using the package manager. It needs to be downloaded and installed. The following commands are for version 1.55. For a different version, simply change the version number. You may also choose a --perfix path of your choosing, but may need to manually edit the cmake path if it is not in one of the standard locations.
+
+Required version of Boost (>=1.48) may not be available using the package manager. It needs to be downloaded and installed. The following commands are for version 1.55. For a different version, simply change the version number. You may also choose a `--prefix` path of your choosing, but may need to manually edit the `cmake` path if it is not in one of the standard locations.
 
 ``` bash
 wget http://sourceforge.net/projects/boost/files/boost/1.55.0/boost_1_55_0.tar.gz
