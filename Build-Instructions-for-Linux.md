@@ -122,8 +122,8 @@ CMake Options:
 | BUILD_TEST         | Builds Tests           | ON             |
 | CMAKE_BUILD_TYPE   | Build type             | Release        |
 
-<sup>1</sup> If CUDA toolkit is found.
-<sup>2</sup> If OpenCL libraries are found.
+- <sup>1</sup> If CUDA toolkit is found.
+- <sup>2</sup> If OpenCL libraries are found.
 
 Commands:
 ``` bash
