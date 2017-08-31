@@ -41,15 +41,8 @@ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 Note: On Ubuntu 16.04, change libatlas3g-base to libatlas3-base
 
 ### CUDA backend dependencies
-* Required: CUDA 7.0 or later, Boost (shared_ptr component)
+* Required: CUDA 7.5 or later, gcc < 6.1
 * Recommended: Latest version of CUDA (CUDA 8 at the time of writing)
-
-#### Installing boost
-The easiest way to install boost is with the following command
-```bash
-sudo apt-get install libboost-all-dev
-```
-although you can install individual sub-components if you wish.
 
 #### Installing CUDA
 Download the latest CUDA repository from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
@@ -113,24 +106,24 @@ For other distributions / OS you can [build it from source](https://github.com/a
 In order to compile ArrayFire you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
 
 ```
-git clone https://github.com/arrayfire/arrayfire.git
-cd arrayfire
-git submodule init
-git submodule update
+git clone --recursive https://github.com/arrayfire/arrayfire.git
 ```
 
 ## Building ArrayFire
 
 CMake Options:
 
-| Options            | Descrition             | Default     | 
-| ------------------ | ---------------------- | ----------- |
-| BUILD_CPU          | Enable CPU Build       | ON          |
-| BUILD_CUDA         | Enable CUDA Build      | OFF         |
-| BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
-| BUILD_EXAMPLES     | Builds Examples        | ON          |
-| BUILD_TEST         | Builds Tests           | ON          |
-| CMAKE_BUILD_TYPE   | Build type             | Release     |
+| Options            | Descrition             | Default        | 
+| ------------------ | ---------------------- | -----------    |
+| BUILD_CPU          | Enable CPU Build       | ON             |
+| BUILD_CUDA         | Enable CUDA Build      | ON <sup>1</sup> |
+| BUILD_OPENCL       | Enable OpenCL Build    | ON <sup>2</sup> |
+| BUILD_EXAMPLES     | Builds Examples        | ON             |
+| BUILD_TEST         | Builds Tests           | ON             |
+| CMAKE_BUILD_TYPE   | Build type             | Release        |
+
+<sup>1</sup> If CUDA toolkit is found.
+<sup>2</sup> If OpenCL libraries are found.
 
 Commands:
 ``` bash
@@ -147,6 +140,14 @@ The default installation prefix is `/usr/local`. That is, includes are installed
 To change the install prefix use 
 ``` bash
 cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
+```
+
+**NOTE:** If the default `gcc` on your machine is gcc >= 6.1 and you want to use CUDA, you will have to run cmake by using an older gcc. 
+
+For example on archlinux, you'd have to install gcc5 from the repositories and then run the followinng commad.
+
+``` bash
+CC=/usr/bin/gcc5 CXX=/usr/bin/g++5 cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
 ```
 
 Then run `make install` (sudo is installing to system directories).
