@@ -12,7 +12,7 @@ These binaries are built with CUDA 8.0 for the CUDA backend.
 
 Clone ArrayFire using the following command: 
 ``` bash
-$ git clone https://github.com/arrayfire/arrayfire.git
+$ git clone --recursive https://github.com/arrayfire/arrayfire.git
 ```
 
 ### Build Instructions
