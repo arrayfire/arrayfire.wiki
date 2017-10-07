@@ -25,14 +25,14 @@ Follow the below steps to build OpenBLAS for Windows 8.1 64-bit. You would requi
 
 Now, `OpenBLAS/package` is your OpenBLAS installation root which should be later used during ArrayFire CMake build configuration. 
 
-Make sure to add `OpenBLAS/package/bin` folder full path to the windows PATH environment variable so that any mingw dlls required by `OpenBLAS` can be located by any executable that requires it.
+Make sure to add `OpenBLAS/package/bin` folder full path to the windows PATH environment variable so that any mingw DLLs required by `OpenBLAS` can be located by any executable that requires it.
 
 ### Pre-built binaries (x86_64)
 
 If you don't wish to compile the OpenBLAS source distribution, it is possible to use the pre-built binaries
 provided by the project by following the steps below:
 
-1. Visit the OpenBLAS project page (http://www.openblas.net/) and download the latest source arquive (eg: http://sourceforge.net/projects/openblas/files/v0.2.12/)
+1. Visit the OpenBLAS project page (http://www.openblas.net/) and download the latest source archive (eg: http://sourceforge.net/projects/openblas/files/v0.2.12/)
   * **Note:** on 64bit Windows you should use the "int32" build (`OpenBLAS-<version>-Win64-int32`), so that the types used in OpenBLAS' headers are compatible with Arrayfire. Otherwise the BLAS backend won't build without manually editing `openblas_config.h` and setting the `blasint` typedef to `int` (or commenting out `#define OPENBLAS_USE64BITINT`).
 2. Download DependencyWalker (http://www.dependencywalker.com/)
 3. Extract the OpenBlas and DependencyWalker archives
