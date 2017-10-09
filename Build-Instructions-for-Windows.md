@@ -47,7 +47,7 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 * [FreeImage](http://freeimage.sourceforge.net/) >= 3.16
 * Graphics
   * Forge - Automatically downloaded and built as an external project by CMake
-  * [GLEW](http://glew.sourceforge.net) (>= 1.10)
+  * [glbinding](https://github.com/cginternals/glbinding) (>= 1.10)
   * [GLFW](http://www.glfw.org/) (>= 3.0.4)
 * To disable graphics support, set the BUILD_GRAPHICS option in cmake to OFF.
 * FreeImage, GLFW, GLEW are available in the ArrayFire dependencies archive linked above.
