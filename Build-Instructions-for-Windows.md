@@ -15,7 +15,7 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 ## General
 
 * Microsoft Visual Studio 2015 or later
-* `cmake` >= 3.0
+* `cmake` >= 3.5.1
 * `git` >= 1.8 (Best to use Github for Windows)
 
 ## CPU Backend
@@ -28,8 +28,9 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 ## CUDA Backend
 
 * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
-* [Boost](http://boost.org) >= 1.48 (headers only)
+* [Boost](http://boost.org) >= 1.51 (headers only) (1.61 preferred)
 * Boost headers are available in the ArrayFire Dependencies archive linked above.
+* Latest CUDA drivers. (Known issues with 37x drivers)
 
 ## OpenCL Backend
 
@@ -50,7 +51,7 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
   * [glbinding](https://github.com/cginternals/glbinding) (>= 1.10)
   * [GLFW](http://www.glfw.org/) (>= 3.0.4)
 * To disable graphics support, set the BUILD_GRAPHICS option in cmake to OFF.
-* FreeImage, GLFW, GLEW are available in the ArrayFire dependencies archive linked above.
+* FreeImage and GLFW are available in the ArrayFire dependencies archive linked above.
 
 # ArrayFire Build Instructions
 
