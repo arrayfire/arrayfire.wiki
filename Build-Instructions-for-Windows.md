@@ -56,10 +56,10 @@ All the backend specific prerequisites are available in the ArrayFire dependenci
 # ArrayFire Build Instructions
 
 1. Install Visual Studio, CMake, Git, CUDA, OpenCL etc.
-2. Clone the [ArrayFire-Windows-Scripts](https://github.com/shehzan10/arrayfire-windows-scripts).
+2. Clone the [ArrayFire-Windows-Scripts](https://github.com/arrayfire/arrayfire-windows-scripts).
 3. Follow the instruction in the ReadMe of the ArrayFire-Windows-Scripts.
 
-NOTE: For any issues with the Windows scripts, please open issues on the [ArrayFire-Windows-Scripts](https://github.com/shehzan10/arrayfire-windows-scripts) repository and not on the ArrayFire repository.
+NOTE: For any issues with the Windows scripts, please open issues on the [ArrayFire-Windows-Scripts](https://github.com/arrayfire/arrayfire-windows-scripts) repository and not on the ArrayFire repository.
 
 # After Build/Install
 
