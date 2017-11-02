@@ -30,11 +30,11 @@ The find script will automatically define several variables including:
     
 If you wish to use a specific backend, the find script also defines these variables:
 
-    ArrayFire_CPU_FOUND        - True of the ArrayFire CPU library has been found.
+    ArrayFire_CPU_FOUND        - True if the ArrayFire CPU library has been found.
     ArrayFire_CPU_LIBRARIES    - Location of ArrayFire's CPU library, if found
-    ArrayFire_CUDA_FOUND       - True of the ArrayFire CUDA library has been found.
+    ArrayFire_CUDA_FOUND       - True if the ArrayFire CUDA library has been found.
     ArrayFire_CUDA_LIBRARIES   - Location of ArrayFire's CUDA library, if found
-    ArrayFire_OpenCL_FOUND     - True of the ArrayFire OpenCL library has been found.
+    ArrayFire_OpenCL_FOUND     - True if the ArrayFire OpenCL library has been found.
     ArrayFire_OpenCL_LIBRARIES - Location of ArrayFire's OpenCL library, if found
 
 Therefore, if you wish to target a specific specific backend, switch 
