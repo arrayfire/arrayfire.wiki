@@ -43,7 +43,7 @@ For **Redhat / CentOS** systems:
 
 ```bash
 sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel \
-     xorg-x11-server-utils libXrandr-devel xorg-x11-server-utils \
+     xorg-x11-server-utils libXrandr-devel \
      libXi-devel libxinerama-dev libXcursor-devel
 ```
 
