@@ -44,7 +44,7 @@ For **Redhat / CentOS** systems:
 ```bash
 sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel \
      xorg-x11-server-utils libXrandr-devel \
-     libXi-devel libxinerama-dev libXcursor-devel
+     libXi-devel libXinerama-devel libXcursor-devel
 ```
 
 Once the dependencies are installed, glfw3 can be built and installed using the following commands:
