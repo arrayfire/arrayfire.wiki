@@ -73,7 +73,7 @@ instructions.
 Then, in your linker line specify the path to ArrayFire using the `-L` option 
 (typically `-L/usr/lib` or `-L/usr/local/lib` and the specific ArrayFire backend 
 you wish to use with the `-l` option (i.e. `-lafcpu`, `-lafopencl` or `-lafcuda` 
-for the CPU, OpenCL and CUDA backends repsectively).
+for the CPU, OpenCL and CUDA backends respectively).
 
 Here is a minimial example MakeFile which uses ArrayFire's CPU backend:
 
