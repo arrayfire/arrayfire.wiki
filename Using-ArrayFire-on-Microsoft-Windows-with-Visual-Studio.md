@@ -21,25 +21,6 @@ The installer also appends `%%AF_PATH%/lib` to the User PATH variable.
 To add `%%AF_PATH%/lib` to PATH for all users see the windows section in
 [installation instructions](\ref installing).
 
-### <a name="nvvm_dlls" />Dealing with CUDA NMMV DLLs
-When using CUDA with ArrayFire you may encounter a linker error indicating the
-NVVM DLLs are missing. This is because the NVVM DLLs are not part of the
-standard `CUDA_PATH\bin` installation directory that is added to your `PATH`
-when the CUDA installer runs. Thus, NVVM will not be found during runtime. There
-are a few ways to deal with this issue:
-
-1. Copy the DLLs to the exectuable location. This is, by far, the cleanest
-   solution and we recommend doing this with ArrayFire projects. To do so,
-   create a post-build event to copy the NVVM DLL as discusses below in
-   [Step 3 - Part A](#s3partA).
-2. Copy `CUDA_PATH\nvvm\bin\nvvm64_30_0.dll` to `CUDA_PATH\bin`. This is a one time
-   copy such that the NVVM DLL is now with all the other CUDA dlls and in a
-   directory that is a part of PATH and hence the DLL can be detected automatically.
-3. Add `%%CUDA_PATH%\nvvm\bin` to the system PATH environment variable.
-   This will allow automatic detection by the system and No further copying will
-   be required. ArrayFire does not add this to PATH since the CUDA installer
-   doesn't add it to PATH.
-
 ## <a name="step1" />Step 1: Running pre-built executables
 
 The ArrayFire installer ships with a few pre-built executables with the examples.
@@ -52,8 +33,6 @@ Some prebuilt examples are:
 * Pi Estimation (examples/benchmarks)
 * Conway (Graphics) (examples/graphics)
 
-Note: For the CUDA executables, you will need to copy `CUDA_PATH\nvvm\bin\nvvm64_30_0.dll`
-to the location of the executables.
 
 ## <a name="step2" />Step 2: Build and Run a Project
 
@@ -89,17 +68,6 @@ Adding a single backend to an existing project is quite simple.
    and/or `AF_<DEBUG/RELEASE>` in your projects. This can be added to
    _Project Properties -> C/C++ -> General -> Preprocessor-> Preprocessory definitions_.
 
-If you are using the CUDA backend, it is important to ensure that the CUDA NVVM
-DLLs are copied to the exectuable directory. This can be done by adding a post
-build event.
-
-Open the _Project Properties -> Build Events -> Post Build Events_ dialog and
-add the following lines to it.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~{.c}
-echo copy "$(CUDA_PATH)\nvvm\bin\nvvm64*.dll" "$(OutDir)"
-copy "$(CUDA_PATH)\nvvm\bin\nvvm64*.dll" "$(OutDir)"
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
 ### <a name="s3partB" />Part B: Adding ArrayFire CUDA to a new/existing CUDA project
 Lastly, if your project contains custom CUDA code, the instructions are slightly
 different as it requires using a CUDA NVCC Project:
@@ -115,8 +83,6 @@ different as it requires using a CUDA NVCC Project:
 5. (Optional) You may choose to define `NOMINMAX`, `AF_CUDA`
    and/or `AF_<DEBUG/RELEASE>` in your projects. This can be added to
    _Project Properties -> C/C++ -> General -> Preprocessor-> Preprocessory definitions_.
-6. Pick a solution to handle the NVVM DLLs. We recommend the post build event
-   method used in [Part A](#s3partA).
 
 ### <a name="s3partC" />Part C: Project with all ArrayFire backends
 If you wish to create a project that allows you to use all the ArrayFire
@@ -161,10 +127,9 @@ and populate it with the following code:
     FIND_PACKAGE(OpenCL)
     SET(EXTRA_LIBS ${CMAKE_THREAD_LIBS_INIT} ${OpenCL_LIBRARIES})
 
-    # Or if you intend to use CUDA, you need it as well as NVVM:
+    # Or if you intend to use CUDA:
     FIND_PACKAGE(CUDA)
-    FIND_PACKAGE(NVVM) # this FIND script can be found in the ArrayFire CMake example repository
-    SET(EXTRA_LIBS ${CMAKE_THREAD_LIBS_INIT} ${CUDA_LIBRARIES} ${NVVM_LIB})
+    SET(EXTRA_LIBS ${CMAKE_THREAD_LIBS_INIT} ${CUDA_LIBRARIES})
 
     ADD_EXECUTABLE(my_executable [list your source files here])
     TARGET_LINK_LIBRARIES(my_executable ${ArrayFire_LIBRARIES} ${EXTRA_LIBS})
@@ -217,7 +182,3 @@ and source files cleanly separated. To do this open the CMake GUI.
 
 The [ArrayFire CMake Example](https://github.com/arrayfire/arrayfire-project-templates/tree/master/CMake)
 is a CMake project used to demo how ArrayFire can be using with a CMake project.
-
-Note: The CMake project does not add the post build event to copy the NVVM DLLs
-in case of CUDA backend. You will need to either copy it manually to the exectuable
-directory, or pick another solution for it.
