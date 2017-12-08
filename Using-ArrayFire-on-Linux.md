@@ -54,12 +54,12 @@ cmake -DArrayFire_DIR=/opt/ArrayFire/share/ArrayFire ...
 If you have installed CUDA from the NVIDIA website rather than the package
 manager, you may receive linker errors indicating several CUDA libraries
 could not be found. If this is the case, simply add the location of CUDA's
-libraries and NVVM to your `LD_LIBRARY_PATH`. For example with CUDA 7
+libraries to your `LD_LIBRARY_PATH`. For example with CUDA 7
 installed to /usr/local/cuda, I would add these lines to my `.bashrc` file
 or specify it at make time.
 
 ```
-LD_LIBRARY_PATH=/usr/local/cuda/lib64/:/usr/local/cuda/nvvm/lib64/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64
 ```
 
 
