@@ -15,7 +15,6 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
     When you clone the repository, the current branch should be `master`. You can verify this by running the following command.
     ```
     $ git branch
-    devel
     * master
     ```
 
@@ -51,10 +50,10 @@ For this entire section, we are going to assume your github id is `MYNAME`. Plea
 
      You can now send a pull request for your code to be merged upstream. The instructions for doing this can be [found here](https://help.github.com/articles/using-pull-requests/#initiating-the-pull-request).
 
-     We follow [this](http://nvie.com/posts/a-successful-git-branching-model/) branching model.
-     * If your pull request does not change any API, then send it to the `hotfix-x.y.z` branch.
-     * If your pull request adds new functions/features, or adds default arguments to existing functions,  without breaking the current API, then send it to the `devel` branch.
-     * If your pull request breaks API or removes support for certain features, then send it to the `devel` branch. However, mark it as a deliverable for the next major release milestone (currently 4.0). This will not be merged until the 4.0 branch is created.
+     All pull requests go into `master` branch.
+     * If your pull request does not change any API, then it will be later picked into corresponding `v<Major>-<Minor>` branch and will be made available in the next fix release for that feature release(`v<Major>-<Minor>`).
+     * If your pull request adds new functions/features, or adds default arguments to existing functions,  without breaking the current API, then it will be made available in the next feature release.
+     * If your pull request breaks API or removes support for certain features, then send it to the `master` branch. However, mark it as a deliverable for the next major release milestone (currently 4.0). This will not be merged until the 4.0 branch is created.
 
 7. **Update master**
 
