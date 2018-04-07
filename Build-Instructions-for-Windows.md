@@ -10,7 +10,7 @@ Overview:
     
 # Prerequisites
 
-All the backend specific prerequisites are available in the ArrayFire dependencies that can be downloaded [here](http://ci.arrayfire.org/userContent/Windows/arrayfire_deps.zip).
+All the backend specific prerequisites are available in the ArrayFire dependencies that can be downloaded [here](http://159.203.187.113//userContent/Windows/arrayfire_deps.zip).
 
 ## General
 
