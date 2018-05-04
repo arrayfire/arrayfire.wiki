@@ -11,6 +11,7 @@ The hierarchy of __**arrayfire**__ source files is as described below
 |   |   └── c  -  C API implementation
 |   |   └── cpp - C++ wrapper.
 │   └── backend
+│       ├── common - Implementations common to all backends.
 │       ├── cpu - Mostly sequential algorithms.
 │       │   └── TNJ - Element wise operations.
 │       ├── cuda
