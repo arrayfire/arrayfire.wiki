@@ -3,85 +3,74 @@ either CMake or Makefiles with CMake being the preferred build system.
 
 ## CMake
 
-This is the suggested method of using ArrayFire on Linux. 
-ArrayFire ships with support for CMake by default, including a series of 
-`Find` scripts installed  in the `/usr/local/share/ArrayFire` (or similar) 
-directory. 
-These scripts will automatically find the CUDA, OpenCL, and CPU versions
-of ArrayFire and automatically choose the most powerful installed backend 
-(typically CUDA).
+ArrayFire ships with a series of CMake scripts to make finding and using our library easy.
 
-To use ArrayFire, simply insert the `FIND_PACKAGE` command inside of your 
-`CMakeLists.txt` file as follows:
+First create a file called `CMakeLists.txt` in your project directory:
 
-    FIND_PACKAGE(ArrayFire)
-    INCLUDE_DIRECTORIES(${ArrayFire_INCLUDE_DIRS})
-    ...
-    
-    ADD_EXECUTABLE(some_executable ...)
-    TARGET_LINK_LIBRARIES(some_executable ${ArrayFire_LIBRARIES} )
+    cd your-project-directory
+    touch CMakeLists.txt
 
-The find script will automatically define several variables including:
+and populate it with the following code:
 
-    ArrayFire_INCLUDE_DIRS    - Location of ArrayFire's include directory.
-    ArrayFire_LIBRARIES       - Location of ArrayFire's libraries. This will default 
-                                to a GPU backend if one 
-    ArrayFire_FOUND           - True if ArrayFire has been located
-    
-If you wish to use a specific backend, the find script also defines these variables:
+    find_package(ArrayFire)
+    add_executable(<my_executable> [list your source files here])
 
-    ArrayFire_CPU_FOUND        - True if the ArrayFire CPU library has been found.
-    ArrayFire_CPU_LIBRARIES    - Location of ArrayFire's CPU library, if found
-    ArrayFire_CUDA_FOUND       - True if the ArrayFire CUDA library has been found.
-    ArrayFire_CUDA_LIBRARIES   - Location of ArrayFire's CUDA library, if found
-    ArrayFire_OpenCL_FOUND     - True if the ArrayFire OpenCL library has been found.
-    ArrayFire_OpenCL_LIBRARIES - Location of ArrayFire's OpenCL library, if found
+    # To use Unified backend, do the following.
+    # Unified backend lets you choose the backend at runtime
+    target_link_libraries(<my_executable> ArrayFire::af)
 
-Therefore, if you wish to target a specific specific backend, switch 
-`${ArrayFire_LIBRARIES}` to `${ArrayFire_CPU_LIBRARIES}` `${ArrayFire_OpenCL_LIBRARIES}` or 
-`${ArrayFire_CUDA_LIBRARIES}` in the `TARGET_LINK_LIBRARIES` command above.
+where `my_executable` is the name of the executable you wish to create. See the
+[CMake documentation](https://cmake.org/documentation/) for more information on
+how to use CMake. To link with a specific backend directly, replace the
+`ArrayFire::af` with the following for their respective backends.
 
-If you have installed ArrayFire to a non-standard location, CMake can still help
-you out. When you execute CMake specify the path to the `ArrayFireConfig*` files that
-are found in the `share/ArrayFire` subdirectory of the installation folder.
-For example, if ArrayFire were installed locally to `/opt/ArrayFire` then you would 
-modify the `cmake` command above to contain the following definition:
+* `ArrayFire::afcpu` for CPU backend.
+* `ArrayFire::afcuda` for CUDA backend.
+* `ArrayFire::afopencl` for OpenCL backend.
 
-```
-cmake -DArrayFire_DIR=/opt/ArrayFire/share/ArrayFire ...
-```
+Next we need to instruct CMake to create build instructions and then compile. We
+suggest using CMake's out-of-source build functionality to keep your build and
+source files cleanly separated. To do this open the CMake GUI.
 
-If you have installed CUDA from the NVIDIA website rather than the package
-manager, you may receive linker errors indicating several CUDA libraries
-could not be found. If this is the case, simply add the location of CUDA's
-libraries to your `LD_LIBRARY_PATH`. For example with CUDA 7
-installed to /usr/local/cuda, I would add these lines to my `.bashrc` file
-or specify it at make time.
+    cd your-project-directory
+    mkdir build
+    cd build
+    cmake ..
+    make
 
-```
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64
-```
+*NOTE:* If you have installed ArrayFire to a non-standard location, CMake can
+still help you out. When you execute CMake specify the path to ArrayFire
+installation root as `ArrayFire_DIR` variable.
 
+For example, if ArrayFire were installed locally to `/home/user/ArrayFire` then
+you would modify the `cmake` command above to contain the following definition:
 
-## MakeFiles
+    cmake -DArrayFire_DIR=/home/user/ArrayFire ..
 
-Using ArrayFire with Makefiles is almost as easy as CMake, but you will
-need to specify paths manually. In your makefile specify the include path to 
-the directory containing `arrayfire.h`. Typically this will be `-I /usr/include` 
-or `-I /usr/local/include` if you installed ArrayFire using our installation 
-instructions. 
-Then, in your linker line specify the path to ArrayFire using the `-L` option 
-(typically `-L/usr/lib` or `-L/usr/local/lib` and the specific ArrayFire backend 
-you wish to use with the `-l` option (i.e. `-lafcpu`, `-lafopencl` or `-lafcuda` 
-for the CPU, OpenCL and CUDA backends respectively).
+You can also specify this information in the `ccmake` command-line interface.
 
-Here is a minimial example MakeFile which uses ArrayFire's CPU backend:
+## Makefiles
+
+Building ArrayFire projects with Makefiles is fairly similar to CMake except you
+must specify all paths and libraries manually.
+
+As with any `make` project, you need to specify the include path to the
+directory containing `arrayfire.h` file. This should be `-I
+/opt/arrayfire/include` if you followed our installation instructions.
+
+Similarly, you will need to specify the path to the ArrayFire library using the
+`-L` option (e.g. `-L/opt/arrayfire/lib`) followed by the specific ArrayFire
+library you wish to use using the `-l` option (for example `-lafcpu`,
+`-lafopencl`, `-lafcuda`, or `-laf` for the CPU, OpenCL, CUDA, and unified
+backends, respectively.
+
+Here is a minimal example Makefile which uses ArrayFire's CPU backend:
 
     LIBS=-lafcpu
-    LIB_PATHS=/usr/lib
-    INCLUDES=-I/usr/include
+    LIB_PATHS=-L/opt/arrayfire/lib
+    INCLUDES=-I/opt/arrayfire/include
     CC=g++ $(COMPILER_OPTIONS)
     COMPILER_OPTIONS=-std=c++11 -g
 
     all: main.cpp Makefile
-	    $(CC) main.cpp -o test $(INCLUDES) $(LIBS) $(LIB_PATHS)
+        $(CC) main.cpp -o test $(INCLUDES) $(LIBS) $(LIB_PATHS)
