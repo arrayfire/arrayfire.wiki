@@ -7,19 +7,19 @@ configured, and tested ArrayFire following the [installation instructions](http:
 ## The big picture
 
 The ArrayFire Windows installer creates the following:
-1. **AF_PATH** environment variable to point to the installation location. The
+1. `AF_PATH` environment variable to point to the installation location. The
    default install location is `C:\Program Files\ArrayFire\v3`
-2. **AF_PATH/include** : Header files for ArrayFire (include directory)
-3. **AF_PATH/lib** : All ArrayFire backends libraries, dlls and dependency dlls
+2. `AF_PATH/include` : Header files for ArrayFire (include directory)
+3. `AF_PATH/lib` : All ArrayFire backends libraries, dlls and dependency dlls
    (library directory)
-4. **AF_PATH/examples** : Examples to get started.
-5. **AF_PATH/cmake** : CMake config files
-6. **AF_PATH/uninstall.exe** : Uninstaller
+4. `AF_PATH/examples` : Examples to get started.
+5. `AF_PATH/cmake` : CMake config files
+6. `AF_PATH/uninstall.exe` : Uninstaller
 
 The installer will prompt the user for following three options.
-* Do not add **%%AF_PATH%/lib** to PATH
-* Add **%%AF_PATH%/lib** to PATH environment variable of current user
-* Add **%%AF_PATH%/lib** to PATH environment variable for all users
+* Do not add `%%AF_PATH%/lib` to PATH
+* Add `%%AF_PATH%/lib` to PATH environment variable of current user
+* Add `%%AF_PATH%/lib` to PATH environment variable for all users
 
 If you chose not to modify PATH during installation please make sure to do so
 manually so that all applications using ArrayFire libraries will be able to find
