@@ -17,7 +17,7 @@ Overview:
 ### General Dependencies
 * Required: gcc (>=4.7), g++, git (>=1.8), make, cmake
 * Recommended: FreeImage (version 3), cmake-curses-gui
-* The following packages are required for the graphics to be enabled in the graphics branch
+* The following packages are required for the graphics to be enabled:
     * GLFW >= 3.1 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire).
       3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available).
     * ArrayFire also requires [Forge](https://github.com/arrayfire/forge) and [glbinding](https://github.com/cginternals/glbinding)
@@ -41,11 +41,12 @@ sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
 Note: On Ubuntu 16.04, change libatlas3g-base to libatlas3-base
 
 ### CUDA backend dependencies
-* Required: CUDA 7.5 or later, gcc < 6.1
-* Recommended: Latest version of CUDA (CUDA 8 at the time of writing)
+
+* Required: CUDA 7.5 or later
+* Recommended: Latest version of CUDA (v9.1 at the time of writing)
 
 #### Installing CUDA
-Download the latest CUDA repository from [NVIDIA's website](https://developer.nvidia.com/cuda-downloads).
+Download the latest [CUDA toolkit](https://developer.nvidia.com/cuda-downloads).
 You want to download the network installer deb file for your particular ubuntu version. Install CUDA using
 ```
 $ sudo dpkg -i cuda-repo-*amd64.deb
@@ -103,24 +104,26 @@ For other distributions / OS you can [build it from source](https://github.com/a
 
 ## Getting ArrayFire
 
-In order to compile ArrayFire you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
+To build ArrayFire, first clone the repository with the `--recursive` flag in order to grab the necessary submodules for the project:
 
 ```
 git clone --recursive https://github.com/arrayfire/arrayfire.git
 ```
 
+In order to build ArrayFire you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
+
 ## Building ArrayFire
 
 CMake Options:
 
-| Options            | Descrition             | Default        | 
-| ------------------ | ---------------------- | -----------    |
-| BUILD_CPU          | Enable CPU Build       | ON             |
-| BUILD_CUDA         | Enable CUDA Build      | ON <sup>1</sup> |
-| BUILD_OPENCL       | Enable OpenCL Build    | ON <sup>2</sup> |
-| BUILD_EXAMPLES     | Builds Examples        | ON             |
-| BUILD_TEST         | Builds Tests           | ON             |
-| CMAKE_BUILD_TYPE   | Build type             | Release        |
+| Options               | Descrition               | Default        |
+| --------------------- | ------------------------ | -----------    |
+| AF_BUILD_CPU          | Enable CPU backend       | ON             |
+| AF_BUILD_CUDA         | Enable CUDA backend      | ON <sup>1</sup> |
+| AF_BUILD_OPENCL       | Enable OpenCL backend    | ON <sup>2</sup> |
+| AF_BUILD_EXAMPLES     | Build examples           | ON             |
+| BUILD_TESTING         | Build tests              | ON             |
+| CMAKE_BUILD_TYPE      | Set build type           | Release        |
 
 - <sup>1</sup> If CUDA toolkit is found.
 - <sup>2</sup> If OpenCL libraries are found.
