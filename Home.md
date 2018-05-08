@@ -19,8 +19,8 @@ $ git clone --recursive https://github.com/arrayfire/arrayfire.git
 Otherwise, submodules may also be pulled by running the following from the arrayfire repository:
 
 ```bash
-git submodule init
-git submodule update
+$ git submodule init
+$ git submodule update
 ```
 
 ### Build Instructions
