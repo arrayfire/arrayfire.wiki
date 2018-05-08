@@ -1,65 +1,115 @@
 Overview:
 * [Prerequisites](#prerequisites)
-    * [General](#general)
+    * [Backend-independent](#backend-independent)
     * [CPU](#cpu-backend)
     * [CUDA](#cuda-backend)
     * [OpenCL](#opencl-backend)
-    * [Backend Independent](#backend-independent)
 * [Building ArrayFire](#arrayfire-build-instructions)
 * [After Build/Install](#after-buildinstall)
     
 # Prerequisites
 
-All the backend specific prerequisites are available in the ArrayFire dependencies that can be downloaded [here](http://159.203.187.113//userContent/Windows/arrayfire_deps.zip).
+- Microsoft Visual Studio 2015 or later
+- [CMake](https://cmake.org/download/) v3.5.1 and above
+- [vcpkg](https://github.com/Microsoft/vcpkg) (latest version)
 
-## General
+In this guide, we use [vcpkg](https://github.com/Microsoft/vcpkg) to install
+necessary dependencies for each of ArrayFire's backends: CPU, CUDA, and
+OpenCL.
 
-* Microsoft Visual Studio 2015 or later
-* `cmake` >= 3.5.1
-* `git` >= 1.8 (Best to use Github for Windows)
+## Backend-independent
 
-## CPU Backend
+All backends require [FreeImage](http://freeimage.sourceforge.net/) >= 3.16.
 
-* BLAS library (e.g. MKL, OpenBLAS, LAPACKE)
-* FFTW Library (e.g MKL, FFTW, ACML 6.1 iFortran)
-  * ACML is known to fail FFT tests
-* LAPACKE, FFTW are available in the ArrayFire dependencies archive linked above.
+```bash
+vcpkg install --triplet x64-windows freeimage
+```
 
-## CUDA Backend
+### Graphics support
 
+```bash
+vcpkg install --triplet x64-windows glbinding glfw
+```
+
+- Graphics support controlled via the `AF_WITH_GRAPHICS` variable in CMake
+- [Forge](https://github.com/arrayfire/forge), our high-performance
+  visualization library is automatically downloaded and built as an external
+  project by CMake.
+- [glbinding](https://github.com/cginternals/glbinding) (>= 1.10)
+- [GLFW](http://www.glfw.org/) (>= 3.0.4)
+
+## CPU backend
+
+```bash
+vcpkg install --triplet x64-windows freeimage openblas fftw3
+```
+
+- Alternative BLAS libraries: MKL and LAPACKE
+- Alternative FFT libraries: MKL and ACML 6.1 iFortran (known to fail FFT tests)
+
+## CUDA backend
+
+```bash
+vcpkg install --triplet x64-windows boost freeimage
+```
+
+In addition to Boost (>= v1.51) and FreeImage, you will also need:
+
+* Latest CUDA [drivers](http://www.nvidia.com/Download/index.aspx). Note:
+  There are known issues with 37x drivers.
 * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
-* [Boost](http://boost.org) >= 1.51 (headers only) (1.61 preferred)
-* Boost headers are available in the ArrayFire Dependencies archive linked above.
-* Latest CUDA drivers. (Known issues with 37x drivers)
+* Note: Visual Studio 2017 (v15.5 and above) comes with platform toolset v141,
+  which NVCC does not support as of v9.1.
+  - Follow these
+  [instructions](https://blogs.msdn.microsoft.com/vcblog/2017/11/15/side-by-side-minor-version-msvc-toolsets-in-visual-studio-2017)
+  to install the v140 platform toolset.
+  - Follow the build instructions below to configure the project to point to
+    the v140 toolset.
 
-## OpenCL Backend
+## OpenCL backend
 
-* OpenCL SDK
+```bash
+vcpkg install --triplet x64-windows boost freeimage openblas
+```
+
+In addition to Boost (>= v1.48), FreeImage, and a host-side BLAS library
+(openblas, in this instance), you will also need to install one of the
+available OpenCL SDKs.
+
+* Available OpenCL SDKs:
   * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
   * [AMDAPPSDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) >= 2.9
   * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl) >= 4.4
-* [Boost](http://boost.org) >= 1.48
-* Host-side BLAS library (e.g. MKL, LAPACKE)
-* Requires clBLAS, clFFT and Boost.Compute, too. However, these are automatically downloaded and built by CMake, so no user actions are necessary.
-* Boost headers, LAPACKE are available in the ArrayFire dependencies archive linked above.
 
-## Backend Independent
-
-* [FreeImage](http://freeimage.sourceforge.net/) >= 3.16
-* Graphics
-  * Forge - Automatically downloaded and built as an external project by CMake
-  * [glbinding](https://github.com/cginternals/glbinding) (>= 1.10)
-  * [GLFW](http://www.glfw.org/) (>= 3.0.4)
-* To disable graphics support, set the BUILD_GRAPHICS option in cmake to OFF.
-* FreeImage and GLFW are available in the ArrayFire dependencies archive linked above.
+Note: clBLAS, clFFT and Boost.Compute are automatically downloaded and built
+by CMake.
 
 # ArrayFire Build Instructions
 
-1. Install Visual Studio, CMake, Git, CUDA, OpenCL etc.
-2. Clone the [ArrayFire-Windows-Scripts](https://github.com/arrayfire/arrayfire-windows-scripts).
-3. Follow the instruction in the ReadMe of the ArrayFire-Windows-Scripts.
+__1. Configure ArrayFire__
 
-NOTE: For any issues with the Windows scripts, please open issues on the [ArrayFire-Windows-Scripts](https://github.com/arrayfire/arrayfire-windows-scripts) repository and not on the ArrayFire repository.
+```bash
+cd arrayfire
+mkdir build
+cd build
+cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
+```
+
+If you are building the CUDA backend with Visual Studio 2017 (v15.5 and
+above), you will need to point to the v140 toolset during the configuration
+step:
+
+```bash
+cmake -Tv140 -G "Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
+```
+
+Consult with the "CUDA backend" section above for how to download and install
+the v140 toolset in Visual Studio 2017.
+
+__2. Build ArrayFire__
+
+Once ArrayFire has been configured, you may build ArrayFire by opening the
+`build\ArrayFire.sln` file in Visual Studio.
 
 # After Build/Install
 
