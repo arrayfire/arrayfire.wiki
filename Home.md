@@ -38,7 +38,7 @@ For general usage of ArrayFire, we recommend the installer binaries. However, if
 
 ### Adding unit tests to ArrayFire
 
-If you are unfamiliar with GoogleTest framework, you may follow our [Guidelines for Writing Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests) for writing tests for ArrayFire.
+ArrayFire uses the Google Test framework. For adding unit tests, we recommend visiting our [guideline](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests) to writing unit tests for ArrayFire.
 
 ### Directory Structure
 
