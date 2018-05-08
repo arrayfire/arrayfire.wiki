@@ -13,7 +13,7 @@ Overview:
 - [CMake](https://cmake.org/download/) v3.5.1 and above
 - [vcpkg](https://github.com/Microsoft/vcpkg) (latest version)
 
-In this guide, we use [vcpkg](https://github.com/Microsoft/vcpkg) to install
+We recommend using [vcpkg](https://github.com/Microsoft/vcpkg) to install
 necessary dependencies for each of ArrayFire's backends: CPU, CUDA, and
 OpenCL.
 
@@ -28,12 +28,12 @@ vcpkg install --triplet x64-windows freeimage
 ### Graphics support
 
 ```bash
-vcpkg install --triplet x64-windows glbinding glfw
+vcpkg install --triplet x64-windows glbinding glm glfw3
 ```
 
 - Graphics support controlled via the `AF_WITH_GRAPHICS` variable in CMake
 - [Forge](https://github.com/arrayfire/forge), our high-performance
-  visualization library is automatically downloaded and built as an external
+  visualization library, is automatically downloaded and built as an external
   project by CMake.
 - [glbinding](https://github.com/cginternals/glbinding) (>= 1.10)
 - [GLFW](http://www.glfw.org/) (>= 3.0.4)
@@ -74,12 +74,13 @@ vcpkg install --triplet x64-windows boost freeimage openblas
 
 In addition to Boost (>= v1.48), FreeImage, and a host-side BLAS library
 (openblas, in this instance), you will also need to install one of the
-available OpenCL SDKs.
+available OpenCL SDKs along with Python 2.
 
-* Available OpenCL SDKs:
-  * [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
-  * [AMDAPPSDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) >= 2.9
-  * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl) >= 4.4
+- Available OpenCL SDKs:
+  - [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
+  - [AMDAPPSDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/) >= 2.9
+  - [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl) >= 4.4
+- [Python 2](https://www.python.org/downloads/)
 
 Note: clBLAS, clFFT and Boost.Compute are automatically downloaded and built
 by CMake.
@@ -92,7 +93,8 @@ __1. Configure ArrayFire__
 cd arrayfire
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
+cmake -G "Visual Studio 15 2017 Win64" \
+  -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
 ```
 
 If you are building the CUDA backend with Visual Studio 2017 (v15.5 and
@@ -100,7 +102,8 @@ above), you will need to point to the v140 toolset during the configuration
 step:
 
 ```bash
-cmake -Tv140 -G "Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
+cmake -Tv140 -G "Visual Studio 15 2017 Win64" \
+  -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
 ```
 
 Consult with the "CUDA backend" section above for how to download and install
