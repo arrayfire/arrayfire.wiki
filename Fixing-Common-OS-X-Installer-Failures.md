@@ -31,17 +31,17 @@ Verify that ArrayFire is installed and all dependencies exist in your system by 
 example.
 
 ```
-cp /usr/local/share/ArrayFire/examples/helloworld/helloworld.cpp /tmp
+cp /opt/arrayfire/share/ArrayFire/examples/helloworld/helloworld.cpp /tmp
 cd /tmp
 
 # Test the `CPU` backend
-clang++ -I/usr/local/include -L/usr/local/lib -lafcpu helloworld.cpp -o hello_cpu && ./hello_cpu
+clang++ -I/opt/arrayfire/include -L/opt/arrayfire/lib -lafcpu helloworld.cpp -o hello_cpu && ./hello_cpu
 
 # Test the `OpenCL` backend
-clang++ -I/usr/local/include -L/usr/local/lib -lafopencl helloworld.cpp -o hello_opencl && ./hello_opencl
+clang++ -I/opt/arrayfire/include -L/opt/arrayfire/lib -lafopencl helloworld.cpp -o hello_opencl && ./hello_opencl
 
 # Test the `CUDA` backend (if you have it installed on your system)
-clang++ -I/usr/local/include -L/usr/local/lib -lafcuda helloworld.cpp -o hello_cuda && ./hello_cuda
+clang++ -I/opt/arrayfire/include -L/opt/arrayfire/lib -lafcuda helloworld.cpp -o hello_cuda && ./hello_cuda
 ```
 
 NOTE: For `CUDA`, you'll need `nvcc` on your system with the appropriate directory in your `$PATH`.
