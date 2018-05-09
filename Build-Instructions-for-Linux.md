@@ -87,9 +87,10 @@ Required:
 
 * libglfw-dev (>=3.1.4)
 * libfontconfig1-dev
+* libglm-dev
 
 ```
-sudo apt-get install libglfw3-dev libfontconfig1-dev
+sudo apt-get install libglfw3-dev libfontconfig1-dev libglm-dev
 ```
 
 NOTE: If your system does not have `libglfw3`, on debian / ubuntu based systems you can install it to a system directory or use the following `ppa`
