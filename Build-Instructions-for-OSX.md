@@ -79,11 +79,11 @@ Configure CMake options via `ccmake .`
 
 | Options            | Description            | Default     | 
 | ------------------ | ---------------------- | ----------- |
-| BUILD_CPU          | Enable CPU Build       | ON          |
-| BUILD_CUDA         | Enable CUDA Build      | OFF         |
-| BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
-| BUILD_EXAMPLES     | Builds Examples        | ON          |
-| BUILD_TEST         | Builds Tests           | ON          |
+| AF_BUILD_CPU          | Enable CPU Build       | ON          |
+| AF_BUILD_CUDA         | Enable CUDA Build      | OFF         |
+| AF_BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
+| AF_BUILD_EXAMPLES     | Builds Examples        | ON          |
+| BUILD_TESTING         | Builds Tests           | ON          |
 | CMAKE_BUILD_TYPE   | Build type             | Debug       |
 
 Commands:
@@ -91,7 +91,7 @@ Commands:
 ``` bash
 $ cd /path/to/dir/arrayfire
 $ mkdir build && cd build
-$ cmake .. -DCMAKE_BUILD_TYPE=Release -DBUILD_CUDA=ON -DBUILD_OPENCL=ON # Enables building all 3 backends
+$ cmake .. -DCMAKE_BUILD_TYPE=Release -DAF_BUILD_CUDA=ON -DAF_BUILD_OPENCL=ON # Enables building all 3 backends
 $ make -j8   # or number of threads of your choosing
 ```
 
