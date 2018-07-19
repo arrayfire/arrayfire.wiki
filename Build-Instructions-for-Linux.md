@@ -146,7 +146,7 @@ To change the install prefix use
 cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
 ```
 
-**NOTE:** If the default `gcc` on your machine is gcc >= 6.1 and you want to use CUDA, you will have to run cmake by using an older gcc. 
+**NOTE:** If the default `gcc` on your machine is gcc > 7.3.1 and you want to use CUDA, you will have to run cmake by using an older gcc.
 
 For example on archlinux, you'd have to install gcc5 from the repositories and then run the followinng commad.
 
