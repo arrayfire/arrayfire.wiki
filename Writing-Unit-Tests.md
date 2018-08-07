@@ -6,7 +6,7 @@ ArrayFire uses the Google Test framework for implementing unit tests for the lib
     * `gtest/gtest.h` - to use Google Test framework.
     * `arrayfire.h` - to use arrayfire library.
     * `af/dim4.hpp` & `af/traits.hpp` - these are auxiliary headers used by ArrayFire.
-    * `testHelpers.hpp` - this is optional, but recommended. It has utility functions you can use to read test data from disk, as well as macros that simplify assertion of two `af::array` objects' (or a `std::vector` and an `af::array`) equality in terms of type, size, and elements (either strict equality or "near" equality).
+    * `testHelpers.hpp` - this is optional, but recommended. It has utility functions you can use to read test data from disk, as well as macros that simplify assertion of two `af::array` objects' (or a `std::vector` and an `af::array`) equality in terms of type, size, and elements (either strict equality or "near" equality). It also has a macro for simplifying assertion of whether a C API function returns a successful error code (`AF_SUCCESS`).
 * Create a template class such as below to setup tests for multiple types.
 ```c++
 template<typename T>
