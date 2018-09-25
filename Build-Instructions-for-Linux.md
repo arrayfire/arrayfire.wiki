@@ -47,7 +47,7 @@ Note: On Ubuntu 16.04, change libatlas3g-base to libatlas3-base
 
 #### Installing CUDA
 Download the latest [CUDA toolkit](https://developer.nvidia.com/cuda-downloads).
-You want to download the network installer deb file for your particular ubuntu version. Install CUDA using
+You want to download the network installer deb file for your particular Ubuntu version. Install CUDA using
 ```
 $ sudo dpkg -i cuda-repo-*amd64.deb
 $ sudo apt-get update
@@ -93,7 +93,7 @@ Required:
 sudo apt-get install libglfw3-dev libfontconfig1-dev libglm-dev
 ```
 
-NOTE: If your system does not have `libglfw3`, on debian / ubuntu based systems you can install it to a system directory or use the following `ppa`
+NOTE: If your system does not have `libglfw3`, on Debian / Ubuntu based systems you can install it to a system directory or use the following `ppa`
 
 ```
 sudo apt-add-repository ppa:keithw/glfw3
@@ -111,20 +111,20 @@ To build ArrayFire, first clone the repository with the `--recursive` flag in or
 git clone --recursive https://github.com/arrayfire/arrayfire.git
 ```
 
-In order to build ArrayFire you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
+In order to build ArrayFire, you must first check out the ArrayFire source and ensure that the submodules are up to date. You can do these steps using the following commands:
 
 ## Building ArrayFire
 
 CMake Options:
 
-| Options               | Descrition               | Default        |
-| --------------------- | ------------------------ | -----------    |
-| AF_BUILD_CPU          | Enable CPU backend       | ON             |
+| Options               | Descrition               | Default         |
+| --------------------- | ------------------------ | --------------- |
+| AF_BUILD_CPU          | Enable CPU backend       | ON              |
 | AF_BUILD_CUDA         | Enable CUDA backend      | ON <sup>1</sup> |
 | AF_BUILD_OPENCL       | Enable OpenCL backend    | ON <sup>2</sup> |
-| AF_BUILD_EXAMPLES     | Build examples           | ON             |
-| BUILD_TESTING         | Build tests              | ON             |
-| CMAKE_BUILD_TYPE      | Set build type           | Release        |
+| AF_BUILD_EXAMPLES     | Build examples           | ON              |
+| BUILD_TESTING         | Build tests              | ON              |
+| CMAKE_BUILD_TYPE      | Set build type           |                 |
 
 - <sup>1</sup> If CUDA toolkit is found.
 - <sup>2</sup> If OpenCL libraries are found.
@@ -146,12 +146,12 @@ To change the install prefix use
 cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
 ```
 
-**NOTE:** If the default `gcc` on your machine is gcc > 7.3.1 and you want to use CUDA, you will have to run cmake by using an older gcc.
+Make sure your compiler is compatible with the CUDA toolkit you are going to target. If your default compiler is not compatible with nvcc, you can set the CUDA_HOST_COMPILER CMake variable to target a different compiler on the system.
 
-For example on archlinux, you'd have to install gcc5 from the repositories and then run the followinng commad.
+For example on Arch Linux, you can install gcc7 and configure CMake with the following command:
 
 ``` bash
-CC=/usr/bin/gcc5 CXX=/usr/bin/g++5 cmake .. -DCMAKE_INSTALL_PREFIX=/path/to/install/dir
+cmake -DCMAKE_HOST_COMPILER=/usr/bin/gcc-7 ..
 ```
 
 Then run `make install` (sudo is installing to system directories).
@@ -179,16 +179,16 @@ cd /path/to/dir/arrayfire/build
 
 The ArrayFire source code also includes support for CPack, an automatic package
 script from CMake. On Linux, CPack will build a self-extracting `.sh` installers.
-We provide an option to enable building RPM and DEB packages as well. To enable these, use
+You can call:
+
 ```
-cmake .. -DCREATE_DEB=ON -DCREATE_RPM=ON
+cpack -G DEB
+```
+
+For RPM run the following command
+
+```
+cpack -G RPM
 ```
 
 For RPM, the `rpm` package is required.
-
-```
-sudo apt-get install rpm
-```
-
-To make packages, simply issue the `make package` command after compilation is complete.
-The RPM, DEB, tar.gz, and .sh files will be built in the `build` directory.
