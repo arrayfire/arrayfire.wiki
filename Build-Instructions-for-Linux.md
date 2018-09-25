@@ -181,14 +181,13 @@ The ArrayFire source code also includes support for CPack, an automatic package
 script from CMake. On Linux, CPack will build a self-extracting `.sh` installers.
 You can call:
 
+For a DEB file, run the following command
 ```
 cpack -G DEB
 ```
 
-For RPM run the following command
-
+For a RPM, run the following command
 ```
 cpack -G RPM
 ```
-
-For RPM, the `rpm` package is required.
+Note: For RPM, the `rpm` package is required.
