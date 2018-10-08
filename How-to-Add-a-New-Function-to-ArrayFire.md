@@ -114,12 +114,12 @@ and approve your changes before merging them in.
 
 #### Unified Backend
 
-* `src/api/cpp/unified/<domain>.cpp`
+* `src/api/unified/<domain>.cpp`
   * Contains API delegation from unified level to C API level
   * See the other C++ functions in the same `<domain>.cpp` file
     for examples
 
-* `src/api/cpp/unified/CMakeLists.txt` (should already exist)
+* `src/api/unified/CMakeLists.txt` (should already exist)
   * Add your `<domain>.cpp` file here
 
 #### CPU Backend 
