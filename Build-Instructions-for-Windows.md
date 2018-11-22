@@ -28,8 +28,9 @@ vcpkg install --triplet x64-windows freeimage
 ### Graphics support
 
 ```bash
-vcpkg install --triplet x64-windows glbinding glm glfw3
+vcpkg install --triplet x64-windows glbinding glm glfw3 freetype
 ```
+Using freetype installed using the above command is sufficient for developement purposes. However, if the intention behind building arrayfire is to create a custom package(using `cpack`), then we recommend using a static version of freetype that can be installed in vcpkg using the instructions from [this](https://github.com/arrayfire/forge/wiki/Static-freetype-library-in-x64-windows-triplet-of-vcpkg) page.
 
 - Graphics support controlled via the `AF_WITH_GRAPHICS` variable in CMake
 - [Forge](https://github.com/arrayfire/forge), our high-performance
