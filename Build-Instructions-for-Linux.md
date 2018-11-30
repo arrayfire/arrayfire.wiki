@@ -61,6 +61,7 @@ Required:
     * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads), see instructions above
     * [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
     * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
+* [OpenCL ICD Loader](https://www.khronos.org/news/permalink/opencl-installable-client-driver-icd-loader)
 
 On 64-bit installs, AMDAPPSDK-3.0 installs with a [broken symbolic link](https://github.com/arrayfire/arrayfire/issues/292) which can be fixed by going to `$AMDAPPSDKROOT/lib/x86_64/`and executing:
 ```bash
@@ -76,6 +77,11 @@ sudo apt-get install opencl-headers
 Install boost: 
 ``` bash
 sudo apt-get install libboost-all-dev
+```
+
+Install the OpenCL ICD Loader:
+```bash
+sudo apt-get install ocl-icd-opencl-dev
 ```
 
 Please note that ArrayFire also requires [clBLAS](https://github.com/arrayfire/clBLAS), 
