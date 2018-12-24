@@ -32,7 +32,8 @@ vcpkg install --triplet x64-windows glbinding glm glfw3 freetype
 ```
 Using freetype installed using the above command is sufficient for developement purposes.
 
-- Graphics support controlled via the `AF_WITH_GRAPHICS` variable in CMake
+- Graphics support is enabled at runtime depending on availability of forge and respective dependencies.
+- For development purposes, forge can be built as part of ArrayFire build using the cmake option `AF_BUILD_FORGE`.
 - [Forge](https://github.com/arrayfire/forge), our high-performance
   visualization library, is automatically downloaded and built as an external
   project by CMake.
