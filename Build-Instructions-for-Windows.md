@@ -91,21 +91,19 @@ by CMake.
 
 __1. Configure ArrayFire__
 
-```bash
+```cmd
 cd arrayfire
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" \
-  -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
+cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
 ```
 
 If you are building the CUDA backend with Visual Studio 2017 (v15.5 and
 above), you will need to point to the v140 toolset during the configuration
 step:
 
-```bash
-cmake -Tv140 -G "Visual Studio 15 2017 Win64" \
-  -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
+```cmd
+cmake -Tv140 -G "Visual Studio 15 2017 Win64" -DCMAKE_TOOLCHAIN_FILE="<vcpkg_dir>\scripts\buildsystems\vcpkg.cmake" ..
 ```
 
 Consult with the "CUDA backend" section above for how to download and install
