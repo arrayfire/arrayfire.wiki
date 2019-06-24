@@ -20,8 +20,7 @@ Overview:
 * The following packages are required for the graphics to be enabled:
     * GLFW >= 3.1 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire).
       3rd party maintained [packages](https://launchpad.net/~keithw/+archive/ubuntu/glfw3) are also available).
-    * ArrayFire also requires [Forge](https://github.com/arrayfire/forge) and [glbinding](https://github.com/cginternals/glbinding)
-      but these will automatically be checked out during the compilation stage.
+    * ArrayFire also requires [Forge](https://github.com/arrayfire/forge) but this is a submodule and will be checkout during submodule initilization stage. `AF_BUILD_FORGE` cmake option has to be turned on to build graphics support.
 
 ``` bash
 sudo apt-get install -y build-essential git cmake libfreeimage-dev
