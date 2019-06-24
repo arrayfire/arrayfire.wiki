@@ -28,7 +28,7 @@ vcpkg install --triplet x64-windows freeimage
 ### Graphics support
 
 ```bash
-vcpkg install --triplet x64-windows glbinding glm glfw3 freetype
+vcpkg install --triplet x64-windows glm glfw3 freetype
 ```
 Using freetype installed using the above command is sufficient for developement purposes.
 
@@ -37,7 +37,6 @@ Using freetype installed using the above command is sufficient for developement 
 - [Forge](https://github.com/arrayfire/forge), our high-performance
   visualization library, is automatically downloaded and built as an external
   project by CMake.
-- [glbinding](https://github.com/cginternals/glbinding) (>= 1.10)
 - [GLFW](http://www.glfw.org/) (>= 3.0.4)
 
 ## CPU backend
