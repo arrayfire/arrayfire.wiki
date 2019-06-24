@@ -65,12 +65,11 @@ $ brew install boost
 
 ## ArrayFire graphics dependencies
 
-The graphics backend takes advantage of the latest glbinding and GLFW libraries. These can
-be installed via. brew:
+The graphics backend uses GLFW which can be installed via. brew:
 
 ``` bash
 $ brew tap homebrew/versions
-$ brew install glbinding glfw
+$ brew install glfw
 ```
 
 ## Building ArrayFire
