@@ -58,7 +58,7 @@ Required:
 * Boost (>= 1.48. Latest recommended)
 * An OpenCL SDK which may be one of the following
     * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads), see instructions above
-    * [AMD APP SDK](http://developer.amd.com/tools-and-sdks/opencl-zone/amd-accelerated-parallel-processing-app-sdk/)
+    * [AMDGPU stack](https://amdgpu-install.readthedocs.io/en/latest/index.html)
     * [Intel OpenCL SDK](https://software.intel.com/en-us/intel-opencl)
 * [OpenCL ICD Loader](https://www.khronos.org/news/permalink/opencl-installable-client-driver-icd-loader)
 
