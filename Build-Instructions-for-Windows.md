@@ -28,7 +28,7 @@ vcpkg install --triplet x64-windows freeimage
 ### Graphics support
 
 ```bash
-vcpkg install --triplet x64-windows glm glfw3 freetype
+vcpkg install --triplet x64-windows glfw3 freetype
 ```
 Using freetype installed using the above command is sufficient for developement purposes.
 
