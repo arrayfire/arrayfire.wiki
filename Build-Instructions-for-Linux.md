@@ -15,7 +15,7 @@ Overview:
 
 ## Installing Dependencies
 ### General Dependencies
-* Required: gcc (>=4.7), g++, git (>=1.8), make, cmake
+* Required: gcc (>=4.7), g++, git (>=1.8), make, cmake, boost(>=1.65, >=1.70 recommended)
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled:
     * GLFW >= 3.1 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire).
@@ -25,6 +25,9 @@ Overview:
 ``` bash
 sudo apt-get install -y build-essential git cmake libfreeimage-dev
 sudo apt-get install -y cmake-curses-gui
+wget https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.tar.gz
+tar xf boost_1_70_0.tar.gz
+cp -r boost_1_70_0/boost /usr/local/include
 ```
 
 ### CPU backend dependencies
@@ -55,7 +58,6 @@ $ sudo apt-get install cuda
 
 ### OpenCL backend dependencies
 Required:
-* Boost (>= 1.48. Latest recommended)
 * An OpenCL SDK which may be one of the following
     * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads), see instructions above
     * [AMDGPU stack](https://amdgpu-install.readthedocs.io/en/latest/index.html)
