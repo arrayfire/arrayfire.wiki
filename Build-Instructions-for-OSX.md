@@ -8,7 +8,6 @@ git submodule update
 ```
 
 Overview:
-* [Getting ArrayFire](#getting-arrayfire)
 * [Installing dependencies](#installing-dependencies)
     * [General dependencies](#general-dependencies)
     * [CPU Build dependencies](#cpu-build-dependencies)
