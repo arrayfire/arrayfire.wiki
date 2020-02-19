@@ -3,9 +3,9 @@ The instructions are based on Ubuntu 14.04. Change the packages and package mana
 Overview:
 * [Installing dependencies](#installing-dependencies)
     * [General dependencies](#general-dependencies)
-    * [CPU backend dependencies](#cpu-build-dependencies)
-    * [CUDA backend dependencies](#cuda-build-dependencies)
-    * [OpenCL backend dependencies](#opencl-build-dependencies)
+    * [CPU backend dependencies](#cpu-backend-dependencies)
+    * [CUDA backend dependencies](#cuda-backend-dependencies)
+    * [OpenCL backend dependencies](#opencl-backend-dependencies)
     * [Graphics support](#arrayfire-graphics-library)
 * [Getting ArrayFire](#getting-arrayfire)
 * [Building ArrayFire](#building-arrayfire)
