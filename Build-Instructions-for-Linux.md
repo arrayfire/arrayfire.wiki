@@ -44,7 +44,7 @@ Note: There is a [known issue](https://github.com/arrayfire/arrayfire/issues/153
 
 ### CUDA backend dependencies
 
-* Required: CUDA 7.5 or later
+* Required: CUDA 9.0 or later
 * Recommended: Latest version of CUDA (v9.1 at the time of writing)
 
 #### Installing CUDA
