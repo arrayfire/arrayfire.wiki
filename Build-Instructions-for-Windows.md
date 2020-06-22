@@ -58,7 +58,7 @@ In addition to Boost (>= v1.51) and FreeImage, you will also need:
 
 * Latest CUDA [drivers](http://www.nvidia.com/Download/index.aspx). Note:
   There are known issues with 37x drivers.
-* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 7.0
+* [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) >= 9.0
 * Note: Visual Studio 2017 (v15.5 and above) comes with platform toolset v141,
   which NVCC does not support as of v9.1.
   - Follow these
