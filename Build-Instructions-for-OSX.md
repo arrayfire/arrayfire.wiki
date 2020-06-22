@@ -40,8 +40,8 @@ $ brew install fftw
 
 ### CUDA Build Dependencies
 
-* Required: >=CUDA 7.0, Boost (shared_ptr component)
-* Recommended: Latest version of CUDA (CUDA 8.0 at the time of writing)
+* Required: >=CUDA 9.0, Boost (shared_ptr component)
+* Recommended: Latest version of CUDA (CUDA 10.0 at the time of writing)
 
 #### Boost
 
