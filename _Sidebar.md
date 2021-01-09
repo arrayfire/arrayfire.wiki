@@ -1,4 +1,6 @@
 [Home](https://github.com/arrayfire/arrayfire/wiki)
+* Installing ArrayFire from Package Managers
+  * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
 * Building Arrayfire from Source
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
   * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
