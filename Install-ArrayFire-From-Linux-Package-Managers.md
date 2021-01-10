@@ -1,14 +1,14 @@
-We plan to provide ArrayFire packages for as many Linux distributions as possible. As of today, we made this possible for Ubuntu only.
+We plan to provide ArrayFire packages for as many Linux distributions as possible. Currently, only Ubuntu packages are available.
 
 Given below is the outline of this document for quick navigation.
 * [ArrayFire Packages](#arrayfire-packages)
-* [Ubuntu](#ubuntu)
+* [How To Add Apt Repository In Ubuntu](#ubuntu)
     * [Focal Fossa (20.04)](#focal-fossa-2004)
-        - [Installing on an existing 20.04](#installing-on-an-existing-2004)
-        - [Installing on a Docker 20.04 Image](#installing-on-a-docker-2004-image)
+        - [On an existing 20.04](#on-an-existing-2004)
+        - [On a Docker 20.04 Image](#on-a-docker-2004-image)
     * [Bionic Beaver (18.04)](#bionic-beaver-1804)
-        - [Installing on an existing 18.04](#installing-on-an-existing-1804)
-        - [Installing on a Docker 18.04 Image](#installing-on-a-docker-1804-image)
+        - [On an existing 18.04](#on-an-existing-1804)
+        - [On a Docker 18.04 Image](#on-a-docker-1804-image)
 
 # ArrayFire Packages
 
@@ -37,7 +37,7 @@ Given below is the outline of this document for quick navigation.
 
 # Ubuntu
 
-Adding ArrayFire Ubuntu repository public key is common for all versions.
+Adding ArrayFire Ubuntu repository public key is common for all Ubuntu versions.
 ```bash
 apt-key adv --fetch-key https://repo.arrayfire.com/GPG-PUB-KEY-ARRAYFIRE-2020.PUB
 ```
@@ -48,7 +48,7 @@ Note that to do the above on docker style setup, you may need to install some ad
 Another important note for docker style setup is that depending on the use case for ArrayFire you may have to install other packages such as `build-essential`, `cmake`, `cmake-curses-gui` etc.
 
 ## Focal Fossa (20.04)
-### Installing on an existing 20.04
+### On an existing 20.04
 For an existing development system, that has the essential packages preinstalled, the following commands are sufficient.
 ```bash
 echo "deb [arch=amd64] https://repo.arrayfire.com/ubuntu focal main" | tee /etc/apt/sources.list.d/arrayfire.list
@@ -65,7 +65,7 @@ apt update -y
 popd
 ```
 
-### Installing on a Docker 20.04 Image
+### On a Docker 20.04 Image
 For docker style setup, please use the following atop a clean Ubuntu image. Kindly remove any unnecessary steps depending on your use case.
 ```bash
 apt update
@@ -81,7 +81,7 @@ apt update -y
 
 ## Bionic Beaver (18.04)
 
-### Installing on an existing 18.04
+### On an existing 18.04
 For an existing development system, that has the essential packages preinstalled, the following commands are sufficient.
 ```bash
 echo "deb [arch=amd64] https://repo.arrayfire.com/ubuntu bionic main" | tee /etc/apt/sources.list.d/arrayfire.list
@@ -98,7 +98,7 @@ apt update -y
 popd
 ```
 
-### Installing on a Docker 18.04 Image
+### On a Docker 18.04 Image
 For docker style setup, please use the following atop a clean Ubuntu image. Kindly remove any unnecessary steps depending on your use case.
 ```bash
 apt update
