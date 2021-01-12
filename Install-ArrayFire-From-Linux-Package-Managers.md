@@ -3,12 +3,8 @@ We plan to provide ArrayFire packages for as many Linux distributions as possibl
 Given below is the outline of this document for quick navigation.
 * [ArrayFire Packages](#arrayfire-packages)
 * [How To Add Apt Repository In Ubuntu](#ubuntu)
-    * [Focal (20.04)](#focal-2004)
-    * [Bionic (18.04)](#bionic-1804)
 * [Docker Specific Instructions](#docker)
     * [Ubuntu](#ubuntu-image)
-        - [20.04 Image](#2004-image)
-        - [18.04 Image](#1804-image)
 
 # ArrayFire Packages
 
@@ -37,67 +33,22 @@ Given below is the outline of this document for quick navigation.
 
 # Ubuntu
 
-## Focal (20.04)
-
+Please replace `<distro>` with respective distro code name in the below command and run it.
 ```bash
 apt-key adv --fetch-key https://repo.arrayfire.com/GPG-PUB-KEY-ARRAYFIRE-2020.PUB
-echo "deb [arch=amd64] https://repo.arrayfire.com/ubuntu focal main" | tee /etc/apt/sources.list.d/arrayfire.list
+echo "deb [arch=amd64] https://repo.arrayfire.com/ubuntu <distro> main" | tee /etc/apt/sources.list.d/arrayfire.list
 ```
-To install CUDA backend packages or  an all-backends package such as `arrayfire`, you need to have NVIDIA provided CUDA Ubuntu repository added to your apt sources list. If you don't have it added already, please add it using the below commands.
-```bash
-pushd /tmp
-wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin
-mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600
-apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/7fa2af80.pub
-add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/ /"
-apt update -y
-popd
-```
+To install ArrayFire's CUDA backend packages or an all-backends package such as `arrayfire` or `arrayfire-dev`, please add [NVIDIA provided CUDA Ubuntu repository][1] if you don't have it already.
 
-## Bionic (18.04)
-
-```bash
-apt-key adv --fetch-key https://repo.arrayfire.com/GPG-PUB-KEY-ARRAYFIRE-2020.PUB
-echo "deb [arch=amd64] https://repo.arrayfire.com/ubuntu bionic main" | tee /etc/apt/sources.list.d/arrayfire.list
-```
-To install CUDA backend packages or an all-backends package such as `arrayfire`, you need to have NVIDIA provided CUDA Ubuntu repository added to your apt sources list. If you don't have it added already, please add it using the below commands.
-```bash
-pushd /tmp
-wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin
-mv cuda-ubuntu1804.pin /etc/apt/preferences.d/cuda-repository-pin-600
-apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub
-add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/ /"
-apt update -y
-popd
-```
 
 # Docker
-Note that docker commands listed below are given under the assumption that image where ArrayFire is being installed is a base Ubuntu Image. Please modify/remove commands as needed.
-
 ## Ubuntu Image
+The commands for Ubuntu docker image are same as [earlier](#ubuntu) except that you might need some additional packages installed on the image to successfully the run the commands mentioned in [ubuntu](#ubuntu) section.
 
-### 20.04 Image
 ```bash
-apt update
-apt install -y gnupg2 ca-certificates apt-utils software-properties-common wget
-apt-key adv --fetch-key https://repo.arrayfire.com/GPG-PUB-KEY-ARRAYFIRE-2020.PUB
-echo "deb [arch=amd64] https://repo.arrayfire.com/ubuntu focal main" | tee /etc/apt/sources.list.d/arrayfire.list
-wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/cuda-ubuntu2004.pin
-mv cuda-ubuntu2004.pin /etc/apt/preferences.d/cuda-repository-pin-600
-apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/7fa2af80.pub
-add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2004/x86_64/ /"
-apt update -y
+apt install -y gnupg2 ca-certificates apt-utils software-properties-common
 ```
+Similar to a regular system, if CUDA backend is required please add [NVIDIA provided CUDA Ubuntu repository][1].
 
-### 18.04 Image
-```bash
-apt update
-apt install -y gnupg2 ca-certificates apt-utils software-properties-common wget
-apt-key adv --fetch-key https://repo.arrayfire.com/GPG-PUB-KEY-ARRAYFIRE-2020.PUB
-echo "deb [arch=amd64] https://repo.arrayfire.com/ubuntu bionic main" | tee /etc/apt/sources.list.d/arrayfire.list
-wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-ubuntu1804.pin
-mv cuda-ubuntu1804.pin /etc/apt/preferences.d/cuda-repository-pin-600
-apt-key adv --fetch-keys https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/7fa2af80.pub
-add-apt-repository "deb https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/ /"
-apt update -y
-```
+
+[1]: https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#ubuntu-installation
