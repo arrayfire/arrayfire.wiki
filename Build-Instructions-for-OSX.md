@@ -80,9 +80,12 @@ Configure CMake options via `ccmake .`
 | AF_BUILD_CPU          | Enable CPU Build       | ON          |
 | AF_BUILD_CUDA         | Enable CUDA Build      | OFF         |
 | AF_BUILD_OPENCL       | Enable OpenCL Build    | OFF         |
+| AF_BUILD_FORGE       | Build Forge Graphics Library | OFF         |
 | AF_BUILD_EXAMPLES     | Builds Examples        | ON          |
 | BUILD_TESTING         | Builds Tests           | ON          |
 | CMAKE_BUILD_TYPE   | Build type             | Debug       |
+
+Note that `Forge` graphics library doesn't need to be built to enable graphics support in ArrayFire. However, if do want to use graphics during development, please build forge too.
 
 Commands:
 
