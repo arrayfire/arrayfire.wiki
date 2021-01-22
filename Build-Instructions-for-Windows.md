@@ -119,4 +119,4 @@ Once ArrayFire has been configured, you may build ArrayFire by opening the
 Our [Using ArrayFire on Microsoft Windows with Visual Studio](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Microsoft-Windows-with-Visual-Studio) details how to setup a development environment with ArrayFire projects.
 
 # Known Dependency Compatibility Issues
-- `Boost` - Version 1.71 is known to have build issues when using Visual Studio 2019 version. Kindly downgrade or upgrade to different version.
+- `Boost` - Version 1.71 is known to have build issues when using Visual Studio 2019 version. Kindly upgrade boost to 1.72 which has the fix for this compilation error.
