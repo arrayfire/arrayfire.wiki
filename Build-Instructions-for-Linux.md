@@ -25,10 +25,11 @@ Overview:
 ``` bash
 sudo apt-get install -y build-essential git cmake libfreeimage-dev
 sudo apt-get install -y cmake-curses-gui
-wget https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.tar.gz
+wget <boost source url>
 tar xf boost_1_70_0.tar.gz
 cp -r boost_1_70_0/boost /usr/local/include
 ```
+Please fetch the boost download URL from https://www.boost.org/users/download/ and replace `<boost source url>` with that in the above wget command.
 
 ### CPU backend dependencies
 * Required: BLAS and LAPACK C++ libraries (e.g. openblas, atlas or cblas with lapacke)
