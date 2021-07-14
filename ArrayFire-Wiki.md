@@ -1,5 +1,3 @@
-Welcome to the **ArrayFire** wiki!
-
 ### Getting ArrayFire
 
 #### Binaries and Installers
