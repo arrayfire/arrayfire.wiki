@@ -30,7 +30,6 @@
 
 * [Contributing Code to ArrayFire](https://github.com/arrayfire/arrayfire/wiki/Contributing-Code-to-ArrayFire)
 * Development Guidelines
-  * [Source Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
   * [Adding a New Function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
   * [Add Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
   * [Unit Test Data Format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
