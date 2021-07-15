@@ -19,11 +19,11 @@
 
 ***
 
-* Download Binaries
-  * [Download & Support](https://arrayfire.com/download)
-    * Binaries and Installers
-* Installing via Package Managers
-  * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
+* Getting ArrayFire
+  * [Installers](https://arrayfire.com/download)
+  * Installing via Package Managers
+    * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
+  * [Source](https://github.com/arrayfire/arrayfire/wiki/Source)
 * Building from Source
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
   * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
