@@ -1,5 +1,3 @@
-_“If you develop code with ArrayFire, you’ll always have the fastest possible code.”_
-
 The ArrayFire mission is to develop open source software for the advancement of science and technology through the delivery of the fastest and most productive library for tensor computing. The ArrayFire community, and its leadership roles, are open to any interested developers around the world. Together we aim to foster a great building experience for both users and developers.
 
 The goal of the library is to provide a vendor-neutral and easy-to-use accelerated computing experience while maintaining focus on performance. ArrayFire runs on popular heterogeneous computing frameworks without favoritism towards any particular hardware platform (e.g. CPUs, GPUs, etc).
