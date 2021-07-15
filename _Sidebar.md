@@ -14,7 +14,7 @@
   * [ArrayFire Directory Structure](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
   * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
   * [Adding a New Function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
-  * [Writing Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
+  * [Add Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
   * [Unit Test Data Format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
 
 ***
@@ -37,7 +37,6 @@
   * Building Dependencies
     * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
     * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
-  * [Adding Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
   * [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
 
 ***
