@@ -19,8 +19,8 @@
 
 ***
 
-* Download Binaries & Purchase Support
-  * [Download](https://arrayfire.com/download)
+* Download Binaries
+  * [Download & Support](https://arrayfire.com/download)
 * Installing via Package Managers
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
 * Building from Source
