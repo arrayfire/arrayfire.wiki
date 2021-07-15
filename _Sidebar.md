@@ -37,7 +37,6 @@
   * [Using ArrayFire on Linux](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Linux)
   * [Using ArrayFire on Microsoft Windows with Visual Studio](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Microsoft-Windows-with-Visual-Studio)
   * [Fixing Common OS X Installer Failures](https://github.com/arrayfire/arrayfire/wiki/Fixing-Common-OS-X-Installer-Failures)
-* [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
 
 ***
 
