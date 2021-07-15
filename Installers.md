@@ -1,1 +1,1 @@
-ArrayFire installers can be downloaded from [here](https://arrayfire.com/download). For detailed instructions on how to go through the installation process, kindly visit our documentation page [here](https://arrayfire.org/docs/installing.htm).
+ArrayFire installers can be downloaded from [here](https://arrayfire.com/download). For detailed instructions on how to go through the installation process, kindly visit our [documentation page](https://arrayfire.org/docs/installing.htm).
