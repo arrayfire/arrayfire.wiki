@@ -15,7 +15,7 @@ For routine matters, use the [User Group](https://groups.google.com/forum/#!foru
 
 ArrayFire maintainers are also available if the User Group does not suffice. Maintainers are:
 
-<list coming soon>
+_list coming soon_
 
 Thank you for your contributions!
 
