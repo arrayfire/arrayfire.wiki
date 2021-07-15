@@ -21,6 +21,7 @@
 
 * Download Binaries
   * [Download & Support](https://arrayfire.com/download)
+    * Binaries and Installers
 * Installing via Package Managers
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
 * Building from Source
