@@ -71,7 +71,7 @@ Through ArrayFire's work, the entire open source software community benefits, in
 * Acknowledge your company's sponsorship in all marketing and promotion efforts, including all events the ArrayFire participates in (30+ conferences, meet-ups, etc. per year),
 * Share news and activities related to your company's work in open source, that align with the ArrayFire mission, via our social media channels (e.g. ~10K Twitter followers),
 * Provide your company partnership opportunities to participate in various ArrayFire organized activities and events, e.g. blog posts, press, webinars, meet-ups, conference sessions/booths, presentations, etc,
-* Provide company staff and teams contacts and networking opportunities with industry leaders and legal experts. ArrayFire is well connected to top technical computing experts from around the world, in all vertical markets, e.g. defense, healthcare, finance, energy, entertainment,
+* Provide company staff and teams contacts and networking opportunities with industry leaders and legal experts. ArrayFire is well connected to top technical computing experts from around the world, in all vertical markets, e.g. defense, healthcare, finance, energy, entertainment, etc.
 
 Thank you again for your support of ArrayFire. It is only through the generous contributions of organizations like yours that ArrayFire can continue our important work to provide an excellent technical computing platform that continually improves, championing software freedom in society and striving for truly innovative and cooperative experiences.
 
