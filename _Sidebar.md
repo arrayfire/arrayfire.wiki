@@ -28,9 +28,7 @@
 
 ***
 
-* Contributing Code to ArrayFire
-  * [Contributing by Email](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-email)
-  * [Contributing by Github](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github)
+* [Contributing Code to ArrayFire](https://github.com/arrayfire/arrayfire/wiki/Contributing-Code-to-ArrayFire)
 * Development Guidelines
   * [Source Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
   * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
