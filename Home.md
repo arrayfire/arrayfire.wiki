@@ -4,7 +4,7 @@
 
 ArrayFire binaries and installers can be downloaded from http://arrayfire.com/download/.
 
-These binaries are built with CUDA 10.* for the CUDA backend.
+These binaries are built with CUDA 11.* for the CUDA backend.
 
 #### Source
 
