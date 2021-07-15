@@ -25,7 +25,7 @@ Through ArrayFire's work, the entire open source software community benefits, in
 
 * Developers & End-Users
   * Independent developers, as well as those working on open source within corporations.
-  * End-users seeking information on finding and using ArrayFire and child projects building atop the arrays, like Facebook’s Flashlight.
+  * End-users seeking information on finding and using ArrayFire and child projects building atop the arrays, like [Facebook’s Flashlight](https://github.com/flashlight/flashlight).
   * Members of the press.
 
 * Government Agencies, Education & Non-profits
