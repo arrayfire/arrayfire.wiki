@@ -25,11 +25,11 @@
     * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
   * [Source](https://github.com/arrayfire/arrayfire/wiki/Source)
     * [Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
-  * [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
 * Building from Source
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
   * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
   * [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
+  * [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
 * Building Dependencies
   * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
   * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
