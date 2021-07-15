@@ -29,10 +29,10 @@
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
   * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
   * [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
+  * Building Dependencies
+    * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
+    * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
   * [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
-* Building Dependencies
-  * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
-  * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
 * Using ArrayFire in Various Environments
   * [Using ArrayFire on Linux](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Linux)
   * [Using ArrayFire on Microsoft Windows with Visual Studio](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Microsoft-Windows-with-Visual-Studio)
