@@ -15,7 +15,7 @@ make test
 
 #### cmake
 
-CMake (>= 2.8) is required. Follow instructions from [here](https://github.com/jackywei/HOW-TO-BUILD-HHVM-WiKi/wiki/Build-&-Install-CMake-2.8.10.2-in-CentOS6.3).
+CMake (>= 3.5.1) is required. Follow instructions from [Linux,Unix section](https://cmake.org/install/) to install cmake from source.
 
 #### Boost
 
