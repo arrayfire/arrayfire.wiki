@@ -20,7 +20,7 @@
 ***
 
 * Getting ArrayFire
-  * [Installers](https://arrayfire.com/download)
+  * [Installers](https://github.com/arrayfire/arrayfire/wiki/Installers)
   * Installing via Package Managers
     * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
   * [Source](https://github.com/arrayfire/arrayfire/wiki/Source)
