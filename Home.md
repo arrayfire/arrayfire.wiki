@@ -1,12 +1,12 @@
-### Getting ArrayFire
+# Getting ArrayFire
 
-#### Binaries and Installers
+## Binaries and Installers
 
-ArrayFire binaries and installers can be downloaded from http://arrayfire.com/download/.
+ArrayFire binaries and installers can be downloaded from http://arrayfire.com/download.
 
-These binaries are built with CUDA 11.* for the CUDA backend.
+The binaries are built with `CUDA 11.*` for the CUDA backend.
 
-#### Source
+## Source
 
 Clone ArrayFire using the `--recursive` flag in order to pull necessary submodules for the project:
 
@@ -14,34 +14,34 @@ Clone ArrayFire using the `--recursive` flag in order to pull necessary submodul
 $ git clone --recursive https://github.com/arrayfire/arrayfire.git
 ```
 
-Otherwise, submodules may also be pulled by running the following from the arrayfire repository:
+Otherwise, submodules may also be pulled by running the following from the ArrayFire repository:
 
 ```bash
 $ git submodule init
 $ git submodule update
 ```
 
-### Build Instructions
+# Building ArrayFire from Source
 
-For general usage of ArrayFire, we recommend the installer binaries. However, if you wish to dev on ArrayFire, you will need to build the source code. We have build instructions for Windows, Linux, and OSX:
+For general usage of ArrayFire, we recommend [the installer binaries](http://arrayfire.com/download). However, if you wish to develop on ArrayFire, you will need to build the source code. We have build instructions for Windows, Linux, and OSX:
 
 * [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
 * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
 * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
 
-### Using ArrayFire
+# Using ArrayFire
 
 * [Windows (Microsoft Visual Studio)](Using-ArrayFire-on-Microsoft-Windows-with-Visual-Studio)
 * [Linux (CMake / Makefiles)](Using-ArrayFire-on-Linux)
 
-### Adding unit tests to ArrayFire
+# Adding Unit Tests to ArrayFire
 
-ArrayFire uses the Google Test framework. For adding unit tests, we recommend visiting our [guideline](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests) to writing unit tests for ArrayFire.
+ArrayFire uses the Google Test framework. Follow the [unit test guidelines](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests) to contribute unit tests.
 
-### Directory Structure
+# Directory Structure
 
-You can find the layout of the ArrayFire directory structure over [here](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure).
+Use this link to understand the [ArrayFire directory structure](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure).
 
-### Known Issues
+# Known Issues
 
 The list of currently known issues/bugs and their corresponding status can be found [here](https://github.com/arrayfire/arrayfire/wiki/Known-Issues).
