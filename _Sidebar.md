@@ -25,10 +25,11 @@
     * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
   * [Source](https://github.com/arrayfire/arrayfire/wiki/Source)
     * [Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
-* Using ArrayFire
-  * [Using ArrayFire on Linux](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Linux)
-  * [Using ArrayFire on Microsoft Windows with Visual Studio](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Microsoft-Windows-with-Visual-Studio)
-  * [Fixing Common OS X Installer Failures](https://github.com/arrayfire/arrayfire/wiki/Fixing-Common-OS-X-Installer-Failures)
+* Using ArrayFire on
+  * [Linux](https://arrayfire.org/docs/using_on_linux.htm)
+  * [Microsoft Windows with Visual Studio](https://arrayfire.org/docs/using_on_windows.htm)
+  * [OSX](https://arrayfire.org/docs/using_on_osx.htm)
+    * [Fixing Common OS X Installer Failures](https://github.com/arrayfire/arrayfire/wiki/Fixing-Common-OS-X-Installer-Failures)
 * Building from Source
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
   * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
