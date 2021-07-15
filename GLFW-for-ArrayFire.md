@@ -11,7 +11,7 @@ It is highly recommended to simply download the GLFW 64-bit binaries for Windows
 
 ## OSX
 
-Install GLFW 3.1.2 using [Homebrew](https://brew.sh/) like so:
+Install GLFW using [Homebrew](https://brew.sh/) like so:
 
 ```
 brew tap homebrew/versions
@@ -50,9 +50,9 @@ sudo yum install gcc gcc-c++ cmake xorg-x11-server-devel \
 Once the dependencies are installed, glfw3 can be built and installed using the following commands:
 
 ```bash
-wget https://github.com/glfw/glfw/archive/3.1.2.zip -O glfw-3.1.2.zip
-unzip glfw-3.1.2.zip
-cd glfw-3.1.2
+wget https://github.com/glfw/glfw/archive/refs/tags/3.3.4.zip -O glfw-3.3.4.zip
+unzip glfw-3.3.4.zip
+cd glfw-3.3.4
 mkdir build
 cd build
 cmake .. -DBUILD_SHARED_LIBS=ON -DCMAKE_BUILD_TYPE=Release
