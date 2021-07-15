@@ -24,6 +24,7 @@
   * Installing via Package Managers
     * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
   * [Source](https://github.com/arrayfire/arrayfire/wiki/Source)
+    * [Source Organization](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
 * Building from Source
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
   * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
