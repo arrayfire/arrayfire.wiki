@@ -61,12 +61,13 @@ and approve your changes before merging them in.
 
     test
      |__ exampleFunction.cpp
-     |__ data
-          |__ exampleFunction.test
-          |__ other test data needed
 
     docs
      |__ details/<domain>.dox
+
+    CMakeModules - CMake Find scripts for ArrayFire dependencies
+
+    examples - Code examples using ArrayFire
 
 ### Detailed Layout
 
@@ -190,10 +191,9 @@ and approve your changes before merging them in.
   * It is good practice to add a test for the documentation's code snippets here,
     to verify that the public-facing example indeed works
   
-* `test/data/exampleFunction/<test_data_name>.test`
-  * Refer to the
-    [Unit test data format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
-    section of the wiki for this part. You can have multiple test files if needed
+* `test/build/extern/af_test_data-src/exampleFunction/<test_data_name>.test`
+  * Test data files are fetched during CMake configure stage from [arrayfire-data](https://github.com/arrayfire/arrayfire-data/) repository. Any changes to test data are to be raised as pull requests to the  `arrayfire-data` repository. If such changes are done, then corresponding git hash needs to be updated in ArrayFire's `test/CMakeLists.txt` file.
+  * Refer to the [Unit test data format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format) page to understand the format in which test data needs to be added to `arrayfire-data` repository. You can have multiple test files if needed.
 
 #### Documentation 
 
