@@ -41,3 +41,4 @@
 * Recognition
   * [ArrayFire Citation](https://github.com/arrayfire/arrayfire/wiki/Citation)
   * [Acknowledgements](https://github.com/arrayfire/arrayfire/wiki/Acknowledgements)
+
