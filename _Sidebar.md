@@ -7,18 +7,6 @@
 
 ***
 
-* Contributing Code to ArrayFire
-  * [Contributing by Email](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-email)
-  * [Contributing by Github](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github)
-* Development Guidelines
-  * [Source Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
-  * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
-  * [Adding a New Function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
-  * [Add Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
-  * [Unit Test Data Format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
-
-***
-
 * Getting ArrayFire
   * [Installers](https://github.com/arrayfire/arrayfire/wiki/Installers)
   * Installing via Package Managers
@@ -37,6 +25,18 @@
     * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
     * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
   * [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
+
+***
+
+* Contributing Code to ArrayFire
+  * [Contributing by Email](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-email)
+  * [Contributing by Github](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github)
+* Development Guidelines
+  * [Source Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
+  * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
+  * [Adding a New Function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
+  * [Add Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
+  * [Unit Test Data Format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
 
 ***
 
