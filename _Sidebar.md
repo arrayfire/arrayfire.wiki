@@ -1,26 +1,37 @@
 [Home](https://github.com/arrayfire/arrayfire/wiki)
+* The ArrayFire Community
+  * [Mission Statement](https://github.com/arrayfire/arrayfire/wiki/Mission)
+  * [Code of Conduct](https://github.com/arrayfire/arrayfire/wiki/Code-Of-Conduct)
+  * [Governance](https://github.com/arrayfire/arrayfire/wiki/Governance)
+  * [Sponsorship](https://github.com/arrayfire/arrayfire/wiki/Sponsorship)
+
+***
+
+* Contributing Code to ArrayFire
+  * [Contributing by Email](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-email)
+  * [Contributing by Github](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github)
+* Development Guidelines
+  * [ArrayFire Directory Structure](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
+  * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
+  * [Adding a New Function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
+  * [Writing Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
+  * [Unit Test Data Format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
+
+***
+
+* Download Binaries
+  * [Download](https://arrayfire.com/download)
 * Installing via Package Managers
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
-* Building Arrayfire from Source
+* Building from Source
   * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
   * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
   * [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
-* Contributing code to Arrayfire
-  * [Contributing by email](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-email)
-  * [Contributing with Github](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github)
 * Building Dependencies
   * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
   * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
-* Development Guidelines
-  * [Arrayfire Directory Structure](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
-  * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
-  * [Adding a new function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
-  * [Writing unit tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
-  * [Unit test data format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
-* Using Arrayfire with various environments
-  * [Using Arrayfire on Linux](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Linux)
+* Using ArrayFire in Various Environments
+  * [Using ArrayFire on Linux](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Linux)
   * [Using ArrayFire on Microsoft Windows with Visual Studio](https://github.com/arrayfire/arrayfire/wiki/Using-ArrayFire-on-Microsoft-Windows-with-Visual-Studio)
   * [Fixing Common OS X Installer Failures](https://github.com/arrayfire/arrayfire/wiki/Fixing-Common-OS-X-Installer-Failures)
 * [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
-
-  
