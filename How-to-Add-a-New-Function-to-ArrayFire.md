@@ -197,6 +197,8 @@ and approve your changes before merging them in.
 
 #### Documentation 
 
+ArrayFire is documented using [Doxygen](http://www.doxygen.org). The goal with the documentation is to provide function information in the headers and via HTML pages.
+
 * `docs/details/<domain>.dox`
   * Contains the Doxygen markup for the domain's functions
   * Add your functions' brief and detailed descriptions here. Note that you can
