@@ -11,7 +11,7 @@
   * [Contributing by Email](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-email)
   * [Contributing by Github](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github)
 * Development Guidelines
-  * [ArrayFire Directory Structure](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
+  * [Source Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
   * [Documenting Functions](https://github.com/arrayfire/arrayfire/wiki/Documenting-Functions)
   * [Adding a New Function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
   * [Add Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
@@ -24,7 +24,6 @@
   * Installing via Package Managers
     * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
   * [Source](https://github.com/arrayfire/arrayfire/wiki/Source)
-    * [Files Heirarchy](https://github.com/arrayfire/arrayfire/wiki/Directory-Structure)
 * Using ArrayFire on
   * [Linux](https://arrayfire.org/docs/using_on_linux.htm)
   * [Microsoft Windows with Visual Studio](https://arrayfire.org/docs/using_on_windows.htm)
