@@ -102,6 +102,6 @@ All contributions to the ArrayFire project have to be made under the terms of th
 
 All copyrights remain with the original contributing organization or individual. The copyrights are managed on a file-to-file basis and are clearly listed at the top of each file in the ArrayFire repository. A contributor is eligible to claim copyright for any non-trivial change (e.g. formatting changes are considered trivial).
 
-For more information about coding guidelines and licensing please refer to the [ArrayFire Source Code Structure and Coding Standards](https://github.com/arrayfire/arrayfire/wiki/Contribute-code-using-github).
+For more information about coding guidelines and licensing please refer to the [ArrayFire Source Code Structure and Coding Standards](https://github.com/arrayfire/arrayfire/wiki/Contributing-Code-to-ArrayFire).
 
 (Original text courtesy of the [HPX project](https://hpx.stellar-group.org/governance/).)
