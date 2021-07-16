@@ -3,7 +3,7 @@
   * [Mission Statement](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement)
   * [Code of Conduct](https://github.com/arrayfire/arrayfire/wiki/Code-Of-Conduct)
   * [Governance](https://github.com/arrayfire/arrayfire/wiki/Governance)
-  * [Sponsorship](https://github.com/arrayfire/arrayfire/wiki/Sponsorship)
+#  * [Sponsorship](https://github.com/arrayfire/arrayfire/wiki/Sponsorship)
 
 ***
 
