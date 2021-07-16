@@ -70,9 +70,9 @@ The Chair has no additional authority over other maintainers: the role is coordi
 All participants in the community are encouraged to provide support for new users within the maintenance infrastructure. This support is provided as a way of growing the community. Those seeking support should recognize that all support activity within the project is voluntary and is therefore provided as and when time allows. A user requiring guaranteed response times or results should therefore seek to purchase a support contract from the ArrayFire founding corporation: AccelerEyes LLC (doing business as ArrayFire). However, for those willing to engage with the project on its own terms and willing to help support other users, the following community support channels are ideal:
 
 * Free Community Options
-  * ArrayFire mailing list
-  * ArrayFire-Org Slack
-  * StackOverflow
+  * ArrayFire [mailing list](https://groups.google.com/forum/#!forum/arrayfire-users)
+  * ArrayFire-Org [Slack](http://arrayfire-org.slack.com)
+  * [StackOverflow](https://stackoverflow.com/questions/tagged/arrayfire)
 * Premium Support
   * Internet/Phone Support - available for purchase ([request a quote](https://arrayfire.com/consulting))
   * If you need to contact us, visit our [contact us page](https://arrayfire.com/company/#contact).
