@@ -1,8 +1,14 @@
-### Common Issues
+## Common Issues while Building ArrayFire
+
+### spdlog
+
+With recent(dated: July 20, 2021) changes to master, spdlog system(package manager/vcpkg) package is utilized when available. However, with the spdlog version 1.8.5-2 on Arch Linux, there is a known issue reported [here](https://bugs.archlinux.org/task/71532?project=5&string=spdlog) which results in compilation error for ArrayFire. This problem is currently observed only with the aforementioned version of spdlog on Arch Linux only. As a workaround, you just to uninstall system spdlog so that ArrayFire automatically fetches the required version during CMake configuration step.
+
+### BLAS
 
 If your compiler cannot find the cblas_* symbols when linking, make sure the cblas library that CMake found is correct. You can set the correct cblas library in ccmake.
 
-### Building ArrayFire on CentOS 6.*
+### CentOS 6.*
 
 Install devtoolset-2 using the instructions from [here](http://people.centos.org/tru/devtools-2/readme).
 
