@@ -4,12 +4,6 @@ Below you will find more information about ArrayFire and details on the many opp
 
 We hope your company will join the growing number of corporations committed to the continued success of open source software and the work of ArrayFire on [its mission](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement).
 
-# About ArrayFire
-
-Founded in 2007, AccelerEyes LLC (doing business as “ArrayFire”)  protects and promotes open source software: championing software freedom and collaboration on fundamental science and technology initiatives in society; stewarding core technical computing math and science functions; and, helping to prevent the abuse of the ideals and ethos inherent in the open source movement. ArrayFire is internationally recognized as a primary source for expertise on matters related to array-based accelerated computing.
-
-ArrayFire harnesses the power of distributed peer review and transparency of the process. The promise of open source software is higher quality, greater reliability, more flexibility, lower cost (free actually), and an end to predatory vendor lock-in.
-
 # Your Sponsorship Impact
 
 ArrayFire recognizes corporate use of, and participation in, open source development and communities is vital to overall success. ArrayFire’s Sponsorship Program provides an open and transparent mechanism to allow corporations and individuals to show support for open source software, its development, and the activities of the ArrayFire community.
