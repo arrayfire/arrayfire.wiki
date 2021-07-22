@@ -34,3 +34,7 @@ cd boost_1_55_0/
 ./bootstrap.sh --prefix=/usr/local
 ./b2 install --with=all
 ```
+
+### vcpkg on Linux
+
+- Forge upstream dependency on Linux is built as static library in VCPKG which is not the expected input for ArrayFire build, as it uses shared library of Forge. We already take care of this on Linux but avoiding forge dependency on non-Windows platform in `vcpkg.json` manifest.
