@@ -2,7 +2,8 @@ The ArrayFire mission is to develop open source software for the advancement of 
 
 The goal of the library is to provide a vendor-neutral and easy-to-use technical computing experience while maintaining our core focus on top performance. These goals are described in detail in the following:
 
-* **High utility to technical computing**:  A commitment to always provide the common set of math, science, and engineering technical computing functions needed to accomplish technical computing objectives.
+* **High utility to technical computing**:
+  * A commitment to always provide the common set of math, science, and engineering technical computing functions needed to accomplish technical computing objectives.
   * A commitment to provide wrappers for these functions in the popular languages used by technical computing developers, e.g. C/C++, Fortran, Python, Rust, etc.
 
 * **Vendor-neutrality**:
