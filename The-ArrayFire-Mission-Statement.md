@@ -1,6 +1,6 @@
 The ArrayFire mission is to develop open source software for the advancement of science and technology through the delivery of the fastest and most productive library for tensor computing. We welcome participation in the ArrayFire community, and its leadership roles, by any interested developers around the world. Together we aim to foster a great building experience for both users and developers.
 
-The goal of the library is to provide a vendor-neutral and easy-to-use technical computing experience while maintaining our core focus on top performance. These goals are described in detail in the following:
+The goal of the library is to provide a vendor-neutral and easy-to-use technical computing experience while maintaining our core focus on top performance. This goals is accomplished through the following commitments:
 
 * **High utility to technical computing**:
   * A commitment to always provide the common set of math, science, and engineering technical computing functions needed to accomplish technical computing objectives.
