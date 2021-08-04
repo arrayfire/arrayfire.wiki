@@ -10,8 +10,10 @@ The goal of the library is to provide a vendor-neutral and easy-to-use technical
   * A commitment to run on all popular heterogeneous computing frameworks, e.g. CUDA, OpenCL, oneAPI, x86, without favoritism towards any particular device, e.g. CPUs, GPUs, etc. Software projects that rely on ArrayFire can expect to continuously have the fastest possible code into the future, via a mere upgrade of the ArrayFire library, as we continuously fulfill our mission.
   * A commitment to optimize the library while regularly keeping pace with the evolving technical computing market, avoiding the high maintenance costs come with evolving lower-level kernel code into the future.
 
-* **Easy-to-use**:  A commitment to maintain our focus on programmability so that our users can focus on their projects and algorithms without worrying about low-level hardware details.
+* **Easy-to-use**:
+  * A commitment to maintain our focus on programmability so that our users can focus on their projects and algorithms without worrying about low-level hardware details.
 
-* **Top performance**:  A commitment to do our best to write the fastest possible code, but more importantly our commitment to truly work with developers around the world in a friendly and collaborative way to foster a fair and impartial approach towards putting the best contributions into ArrayFire, always giving credit where credit is due.
+* **Top performance**:  
+  * A commitment to do our best to write the fastest possible code, but more importantly our commitment to truly work with developers around the world in a friendly and collaborative way to foster a fair and impartial approach towards putting the best contributions into ArrayFire, always giving credit where credit is due.
 
 Excellence in computer science and collaboration with developers are values that guide us as we seek to fulfill the goals of this mission. We achieve those by listening to user feedback and systematically improving as fast as possible, given community contributions. We strive to meet the highest development standards in the world of open source including documentation, testing, software development methods, and user outreach, as well as the highest ethical standards of conduct for a healthy collaborative project of this nature.
