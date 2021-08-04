@@ -8,7 +8,7 @@ The goal of the library is to provide a vendor-neutral and easy-to-use technical
 
 * **Vendor-neutrality**:
   * A commitment to run on all popular heterogeneous computing frameworks, e.g. CUDA, OpenCL, oneAPI, x86, without favoritism towards any particular device, e.g. CPUs, GPUs, etc. Software projects that rely on ArrayFire can expect to continuously have the fastest possible code into the future, via a mere upgrade of the ArrayFire library, as we continuously fulfill our mission.
-  * A commitment to optimize the library regularly keeping pace with the evolving technical computing market, avoiding the high maintenance costs come with evolving lower-level kernel code into the future.
+  * A commitment to optimize the library while regularly keeping pace with the evolving technical computing market, avoiding the high maintenance costs come with evolving lower-level kernel code into the future.
 
 * **Easy-to-use**:  A commitment to maintain our focus on programmability so that our users can focus on their projects and algorithms without worrying about low-level hardware details.
 
