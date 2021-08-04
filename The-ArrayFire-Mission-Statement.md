@@ -14,6 +14,7 @@ The goal of the library is to provide a vendor-neutral and easy-to-use technical
   * A commitment to maintain our focus on programmability so that our users can focus on their projects and algorithms without worrying about low-level hardware details.
 
 * **Top performance**:  
-  * A commitment to do our best to write the fastest possible code, but more importantly our commitment to truly work with developers around the world in a friendly and collaborative way to foster a fair and impartial approach towards putting the best contributions into ArrayFire, always giving credit where credit is due.
+  * A commitment to do our best to write the fastest possible code
+  * But more importantly, a commitment to truly work with developers around the world in a friendly and collaborative way to foster a fair and impartial approach towards putting the best contributions into ArrayFire, always giving credit where credit is due.
 
 Excellence in computer science and collaboration with developers are values that guide us as we seek to fulfill the goals of this mission. We achieve those by listening to user feedback and systematically improving as fast as possible, given community contributions. We strive to meet the highest development standards in the world of open source including documentation, testing, software development methods, and user outreach, as well as the highest ethical standards of conduct for a healthy collaborative project of this nature.
