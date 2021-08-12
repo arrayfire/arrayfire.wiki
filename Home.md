@@ -32,4 +32,5 @@ And more importantly, we thank each of you for your support in time, money, and 
 ---
 
 <sup>1</sup> AccelerEyes LLC is the corporate entity doing for-profit business at [arrayfire.com](https://arrayfire.com).
+
 <sup>2</sup> The ArrayFire open source community, led by the Maintainers, own [arrayfire.org](https://arrayfire.org), these Github pages, and the ArrayFire User Group communication channels.
