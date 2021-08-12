@@ -15,13 +15,15 @@ For routine matters, use the [User Group](https://groups.google.com/forum/#!foru
 
 ArrayFire maintainers are also available if the User Group does not suffice. Maintainers are:
 
-* [Umar Arshad](https://github.com/umar456) - ArrayFire
-* [Pradeep Gargipati](https://github.com/9prady9) - ArrayFire
-* [Chris McClanahan](https://github.com/mcclanahoochie) - Google
-* [John Melonakos](https://github.com/melonakos) - ArrayFire - Community Organizer
-* [Gallagher Pryor](https://github.com/gpryor) - ArrayFire
-* [Pavan Yalamanchili](https://github.com/pavanky) - Twitter
-* [Stefan Yurkevitch](https://github.com/syurkevi) - ArrayFire
+* [Umar Arshad](https://github.com/umar456), employed at ArrayFire
+* [Pradeep Gargipati](https://github.com/9prady9), employed at ArrayFire
+* [Chris McClanahan](https://github.com/mcclanahoochie), employed at Google
+* [John Melonakos](https://github.com/melonakos), employed at ArrayFire - Maintainer Chair
+* [Gallagher Pryor](https://github.com/gpryor), employed at ArrayFire
+* [Pavan Yalamanchili](https://github.com/pavanky), employed at Twitter
+* [Stefan Yurkevitch](https://github.com/syurkevi), employed at ArrayFire
 
-Thank you for your contributions!
+We are grateful for the support of our maintainers as well as their respective employers for encouraging open source contributions.
+
+And more importantly, we thank each of you for your support in time, money, and attention to [ArrayFire Mission](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement) that brings us together!
 
