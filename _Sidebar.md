@@ -1,41 +1,41 @@
-[Home](https://github.com/arrayfire/arrayfire/wiki)
+[Home](..)
 * The ArrayFire Community
-  * [Mission Statement](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement)
-  * [Code of Conduct](https://github.com/arrayfire/arrayfire/wiki/Code-Of-Conduct)
-  * [Governance](https://github.com/arrayfire/arrayfire/wiki/Governance)
+  * [Mission Statement](../The-ArrayFire-Mission-Statement)
+  * [Code of Conduct](../Code-Of-Conduct)
+  * [Governance](../Governance)
 
 ***
 
 * Getting ArrayFire
-  * [Installers](https://github.com/arrayfire/arrayfire/wiki/Installers)
+  * [Installers](../Installers)
   * Installing via Package Managers
-    * [Linux](https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers)
-  * [Source](https://github.com/arrayfire/arrayfire/wiki/Source)
+    * [Linux](../Install-ArrayFire-From-Linux-Package-Managers)
+  * [Source](../Source)
 * Using ArrayFire on
   * [Linux](https://arrayfire.org/docs/using_on_linux.htm)
   * [Microsoft Windows with Visual Studio](https://arrayfire.org/docs/using_on_windows.htm)
   * [OSX](https://arrayfire.org/docs/using_on_osx.htm)
-    * [Fixing Common OS X Installer Failures](https://github.com/arrayfire/arrayfire/wiki/Fixing-Common-OS-X-Installer-Failures)
+    * [Fixing Common OS X Installer Failures](../Fixing-Common-OS-X-Installer-Failures)
 * Building from Source
-  * [Linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux)
-  * [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
-  * [Windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows)
+  * [Linux](../Build-Instructions-for-Linux)
+  * [OSX](../Build-Instructions-for-OSX)
+  * [Windows](../Build-Instructions-for-Windows)
   * Building Dependencies
-    * [GLFW](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire)
-    * [CBLAS for Windows](https://github.com/arrayfire/arrayfire/wiki/CBLAS-for-Windows)
-  * [Known Issues](https://github.com/arrayfire/arrayfire/wiki/Known-Issues)
+    * [GLFW](../GLFW-for-ArrayFire)
+    * [CBLAS for Windows](../CBLAS-for-Windows)
+  * [Known Issues](../Known-Issues)
 
 ***
 
-* [Contributing Code to ArrayFire](https://github.com/arrayfire/arrayfire/wiki/Contributing-Code-to-ArrayFire)
+* [Contributing Code to ArrayFire](../Contributing-Code-to-ArrayFire)
 * Development Guidelines
-  * [Adding a New Function](https://github.com/arrayfire/arrayfire/wiki/How-to-Add-a-New-Function-to-ArrayFire)
-  * [Add Unit Tests](https://github.com/arrayfire/arrayfire/wiki/Writing-Unit-Tests)
-  * [Unit Test Data Format](https://github.com/arrayfire/arrayfire/wiki/Unit-Tests-Data-Format)
+  * [Adding a New Function](../How-to-Add-a-New-Function-to-ArrayFire)
+  * [Add Unit Tests](../Writing-Unit-Tests)
+  * [Unit Test Data Format](../Unit-Tests-Data-Format)
 
 ***
 
 * Recognition
-  * [ArrayFire Citation](https://github.com/arrayfire/arrayfire/wiki/Citation)
-  * [Acknowledgements](https://github.com/arrayfire/arrayfire/wiki/Acknowledgements)
+  * [ArrayFire Citation](../Citation)
+  * [Acknowledgements](../Acknowledgements)
 
