@@ -27,7 +27,7 @@ Maintainers are:
 
 We are grateful for the support of our maintainers<sup>2</sup> as well as their respective employers for encouraging open source contributions.
 
-And more importantly, we thank each of you for your support in time, money, and attention to the [ArrayFire Mission](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement)!
+And most importantly, we thank each of you for your support in time, money, and/or attention to the [ArrayFire Mission](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement)!
 
 ---
 
