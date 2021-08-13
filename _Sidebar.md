@@ -2,7 +2,7 @@
 * The ArrayFire Community
   * [Mission Statement](../The-ArrayFire-Mission-Statement)
   * [Code of Conduct](../Code-Of-Conduct)
-  * [Governance](../Governance)
+  * [Governance](Governance)
 
 ***
 
