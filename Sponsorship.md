@@ -6,7 +6,7 @@ We hope your company will join the growing number of corporations committed to t
 
 # Your Sponsorship Impact
 
-ArrayFire recognizes corporate use of, and participation in, open source development and communities is vital to overall success. ArrayFire’s Sponsorship Program provides an open and transparent mechanism to allow corporations and individuals to show support for open source software, its development, and the activities of the ArrayFire community.
+ArrayFire recognizes corporate use of, and participation in, open source development and communities is vital to overall success. The ArrayFire Sponsorship Program provides an open and transparent mechanism to allow corporations and individuals to show support for open source software, its development, and the activities of the ArrayFire community.
 
 Corporate participation enables ArrayFire to:
 
@@ -17,19 +17,19 @@ Corporate participation enables ArrayFire to:
 
 Through ArrayFire's work, the entire open source software community benefits, including:
 
-* Developers & End-Users
+* **Developers & End-Users**
   * Independent developers, as well as those working on open source within corporations.
   * End-users seeking information on finding and using ArrayFire and child projects building atop the arrays, like [Facebook’s Flashlight](https://github.com/flashlight/flashlight).
   * Members of the press.
 
-* Government Agencies, Education & Non-profits
+* **Government Agencies, Education & Non-profits**
   * Procurement offices assessing feasibility/adoption of fast technical computing.
   * Department managers seeking best practices in technical computing.
   * IP portfolio managers building software with reliable technical computing building block or taking in contributions from the same.
   * Business analysts in search of technical computing use cases or case studies.
   * Government agencies, educational institutions, & non-profit organizations.
 
-* Corporations & Business
+* **Corporations & Business**
   * Companies with licensing questions, and addressing issues of stewardship.
   * Project/product managers in need of best technical computing practices, resources, and knowledge sharing.
   * Legal staff and contract managers using and maintaining open source technical computing software.
