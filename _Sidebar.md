@@ -7,7 +7,7 @@
 
 ***
 
-* Getting ArrayFire
+* [Getting ArrayFire](Getting-ArrayFire)
   * [Installers](Installers)
   * Installing via Package Managers
     * [Linux](Install-ArrayFire-From-Linux-Package-Managers)
