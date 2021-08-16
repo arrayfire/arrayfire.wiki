@@ -14,4 +14,4 @@ for Linux, OSX, and Windows platforms.
 
 #### Build from source
 
-Build from source by following instructions on our wiki for [linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux), [windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows), and [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX)
+Build from source by following instructions on our wiki for [linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux), [windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows), and [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX).
