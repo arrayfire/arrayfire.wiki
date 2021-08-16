@@ -9,9 +9,14 @@ go through [our GitHub wiki page][1] for the detailed instructions.
 
 #### Official installers
 
-Execute one of our [official binary installers](https://arrayfire.com/download)
-for Linux, OSX, and Windows platforms.
+Execute one of our [official binary installers][2] for Linux, OSX, and Windows platforms.
 
 #### Build from source
 
-Build from source by following instructions on our wiki for [linux](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux), [windows](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows), and [OSX](https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX).
+Build from source by following instructions on our wiki for [linux][3], [windows][4], and [OSX][5].
+
+[1]: https://github.com/arrayfire/arrayfire/wiki/Install-ArrayFire-From-Linux-Package-Managers
+[2]: https://arrayfire.com/download
+[3]: https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Linux
+[4]: https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-Windows
+[5]: https://github.com/arrayfire/arrayfire/wiki/Build-Instructions-for-OSX
