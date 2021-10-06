@@ -55,7 +55,7 @@ Maintainers consist of individuals identified as ‘project owners’ on the dev
 
 Maintainership is by invitation from the existing maintainers. A nomination will result in discussion and then a majority vote by existing maintainers.
 
-The maintainers meet in person or virtually on a regular basis (once every quarter, typically the 3rd Tuesday evening of each quarter) to discuss topics of interest to the overall project and to make decisions regarding topics related to the project structure, project directions, and day-to-day issues of the project, as needed.
+The maintainers meet in person or virtually once every quarter, typically the 3rd Monday evening (EST) of each quarter, to discuss topics of interest to the overall project and to make decisions regarding topics related to the project structure, project directions, and day-to-day issues of the project, as needed.
 
 The maintainer chair is ultimately responsible for dispute resolution, should it be required.
 
