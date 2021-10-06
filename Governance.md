@@ -26,7 +26,7 @@ The project asks its users to participate in the project and community as much a
 
 * evangelizing about the project (e.g. a link on a website and word-of-mouth awareness raising)
 * informing developers of strengths and weaknesses from a new user perspective
-* providing moral support (a ‘thank you’ goes a long way)
+* providing moral support (a 'thank you' goes a long way)
 * providing financial support (the software is open source, but its developers need to eat)
 
 Users who continue to engage with the project and its community will often become more and more involved. Such users may find themselves becoming Contributors, as described in the next section. The ArrayFire [user group](https://groups.google.com/forum/#!forum/arrayfire-users) is an appropriate place to ask related questions or to get involved in any way.
@@ -55,7 +55,7 @@ Maintainers consist of individuals identified as ‘project owners’ on the dev
 
 Maintainership is by invitation from the existing maintainers. A nomination will result in discussion and then a majority vote by existing maintainers.
 
-The maintainers meet in person or virtually once every quarter, typically the 3rd Monday evening (EST) of each quarter, to discuss topics of interest to the overall project and to make decisions regarding topics related to the project structure, project directions, and day-to-day issues of the project, as needed.
+The maintainers meet in person or virtually once every quarter, typically the 3rd Monday evening (EST) of each quarter, to discuss topics of interest to the overall project and to make decisions regarding topics related to the project structure, project directions, and day-to-day issues of the project, as needed. See the [Meetings of the Maintainers](https://github.com/arrayfire/arrayfire/wiki/Meetings-of-the-Maintainers) page for past and future meeting information.
 
 The maintainer chair is ultimately responsible for dispute resolution, should it be required.
 
