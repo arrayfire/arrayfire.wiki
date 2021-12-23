@@ -132,6 +132,12 @@ CMake Options:
 | AF_BUILD_EXAMPLES     | Build examples           | ON              |
 | BUILD_TESTING         | Build tests              | ON              |
 | CMAKE_BUILD_TYPE      | Set build type           |                 |
+|AF_COMPUTE_LIBRARY     | Set BLAS backend         | Intel-MKL       |
+
+`AF_COMPUTE_LIBRARY` can take one of the following strings:
+- Intel-MKL
+- FFTW/LAPACK/BLAS
+Please ensure to have corresponding dependencies installed as mentioned earlier. Intel MKL can be installed using the oneAPI toolkit installation executables.
 
 - <sup>1</sup> If CUDA toolkit is found.
 - <sup>2</sup> If OpenCL libraries are found.
