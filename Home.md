@@ -18,7 +18,7 @@ ArrayFire maintainers lead our community and are also available for answering qu
 Maintainers are:
 
 * [Umar Arshad](https://github.com/umar456), employed at AccelerEyes<sup>1</sup>
-* [Pradeep Gargipati](https://github.com/9prady9), employed at AccelerEyes
+* [Pradeep Gargipati](https://github.com/9prady9), employed at VoltronData
 * [Chris McClanahan](https://github.com/mcclanahoochie), employed at Google
 * [John Melonakos](https://github.com/melonakos), employed at AccelerEyes - Maintainer Chair
 * [Gallagher Pryor](https://github.com/gpryor), employed at AccelerEyes
