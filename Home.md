@@ -25,10 +25,7 @@ Maintainers are:
 * [Pavan Yalamanchili](https://github.com/pavanky), employed at Twitter
 * [Stefan Yurkevitch](https://github.com/syurkevi), employed at ArrayFire
 
-We are grateful for the support of our maintainers<sup>1</sup> as well as their respective employers for encouraging open source contributions.
+We are grateful for the support of our maintainers as well as their respective employers for encouraging open source contributions.
 
 And most importantly, we thank each of you for your support in time, money, and/or attention to the [ArrayFire Mission](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement)!
 
----
-
-<sup>1</sup> The ArrayFire open source community, led by the Maintainers, own [arrayfire.org](https://arrayfire.org), these Github pages, and the ArrayFire User Group communication channels.
