@@ -17,10 +17,10 @@ ArrayFire maintainers lead our community and are also available for answering qu
 
 Maintainers are:
 
-* [Umar Arshad](https://github.com/umar456), employed at ArrayFire
+* [Umar Arshad](https://github.com/umar456), employed at ArrayFire - Maintainer Chair
 * [Pradeep Gargipati](https://github.com/9prady9), employed at VoltronData
 * [Chris McClanahan](https://github.com/mcclanahoochie), employed at Google
-* [John Melonakos](https://github.com/melonakos), employed at ArrayFire - Maintainer Chair
+* [John Melonakos](https://github.com/melonakos), employed at ArrayFire
 * [Gallagher Pryor](https://github.com/gpryor), employed at ArrayFire
 * [Pavan Yalamanchili](https://github.com/pavanky), employed at Twitter
 * [Stefan Yurkevitch](https://github.com/syurkevi), employed at ArrayFire
