@@ -2,7 +2,11 @@
 
 In this page, we plan for meetings of the maintainers and archive minutes from those meetings, held quarterly. Use [this calendar invite](https://calendar.google.com/event?action=TEMPLATE&tmeid=NzMwb3B0bGFzcjIxM2l2MWxlZ2RjM2pwdGRfMjAyMTEwMTlUMDAzMDAwWiBkbzM2b2Jnam1scmduMHY0cXAwMDNoZzBrY0Bn&tmsrc=do36obgjmlrgn0v4qp003hg0kc%40group.calendar.google.com&scp=ALL) to add the meeting to your calendar. All meetings are open to the public. See [Governance](https://github.com/arrayfire/arrayfire/wiki/Governance) for more information.
 
-# Future Meeting
+# Upcoming Meetings
+
+## April 18, 2022
+**Agenda**
+TBD
 
 # Past Meetings
 
