@@ -13,7 +13,7 @@ The sidebar navigation will guide you to the right spot.
 
 For routine matters, use the [User Group](https://groups.google.com/forum/#!forum/arrayfire-users) to ask questions.
 
-ArrayFire maintainers lead our community and are also available for answering questions if the User Group does not suffice.
+ArrayFire maintainers lead our community and are also available for answering questions if the User Group does not suffice. [[Meetings of the Maintainers]] are quarterly and open to the public.
 
 Maintainers are:
 
