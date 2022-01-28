@@ -6,7 +6,7 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 
 ## April 18, 2022
 **Agenda**
-TBD
+* TBD
 
 # Past Meetings
 
