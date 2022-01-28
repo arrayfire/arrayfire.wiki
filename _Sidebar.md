@@ -5,6 +5,7 @@
   * [Governance](Governance)
   * [Sponsorship](Sponsorship)
   * [Meetings](Meetings-of-the-Maintainers)
+  * [Roadmap](Roadmap)
 
 ***
 
