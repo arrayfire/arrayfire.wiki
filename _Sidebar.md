@@ -4,6 +4,7 @@
   * [Code of Conduct](Code-Of-Conduct)
   * [Governance](Governance)
   * [Sponsorship](Sponsorship)
+  * [Meetings](Meetings-of-the-Maintainers)
 
 ***
 
