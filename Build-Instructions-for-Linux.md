@@ -15,7 +15,7 @@ Overview:
 
 ## Installing Dependencies
 ### General Dependencies
-* Required: gcc (>=4.7), g++, git (>=1.8), make, cmake, boost(>=1.65, >=1.70 recommended)
+* Required: gcc (>=7.x), g++, git (>=1.8), make, cmake, boost(>=1.65, >=1.70 recommended)
 * Recommended: FreeImage (version 3), cmake-curses-gui
 * The following packages are required for the graphics to be enabled:
     * GLFW >= 3.1 (build instructions available [here](https://github.com/arrayfire/arrayfire/wiki/GLFW-for-ArrayFire).
