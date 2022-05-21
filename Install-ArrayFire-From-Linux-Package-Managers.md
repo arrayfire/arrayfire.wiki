@@ -7,7 +7,7 @@ Given below is the outline of this document for quick navigation.
     * [Ubuntu](#ubuntu-image)
 
 
-# Debian/Ubuntu
+# Debian 10+/Ubuntu 18.04+
 
 ```bash
 apt-key adv --fetch-key https://repo.arrayfire.com/GPG-PUB-KEY-ARRAYFIRE-2020.PUB
@@ -16,6 +16,7 @@ echo "deb [arch=amd64] https://repo.arrayfire.com/debian all main" | tee /etc/ap
 
 To install ArrayFire's CUDA backend packages or an all-backends package such as `arrayfire` or `arrayfire-dev`, please add [NVIDIA provided CUDA Ubuntu repository][1] if you don't have it already.
 
+<details>
 
 ## ArrayFire Packages
 
@@ -40,7 +41,7 @@ To install ArrayFire's CUDA backend packages or an all-backends package such as 
     - `arrayfire-unified3` - ArrayFire Unified backend shared libraries. Requires other runtime backends to function.
 
 > ℹ️ All installation and associated commands need `sudo` privileges if they modify system files.
-
+</details>
 
 # Docker
 ## Ubuntu Image
