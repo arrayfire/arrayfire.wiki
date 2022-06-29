@@ -6,26 +6,26 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 
 ## July 18, 2022
 **Agenda**
-* TBD
+*TBD
 
 # Past Meetings
 
 ## April 18, 2022
 **Agenda**
-* Introductions
-* Presentation of [slides](https://docs.google.com/presentation/d/1sq6oMKvDiQrdJB4nHzCDEuYIXRN_jtGQJEtsAqEdd1I/edit?usp=sharing) (Umar)
-* Concluding remarks
+*Introductions
+*Presentation of [slides](https://docs.google.com/presentation/d/1sq6oMKvDiQrdJB4nHzCDEuYIXRN_jtGQJEtsAqEdd1I/edit?usp=sharing) (Umar)
+*Concluding remarks
 
 ## January 24, 2022
 **Agenda**
-* Introductions
-* Presentation of [slides](https://docs.google.com/presentation/d/1NTFzQeaMuyXrwOQM-8Y4JFLVXZ8T9_HICzAJ0Cd1nTA/edit?usp=sharing) (Umar)
-* Motion to transfer Chair from John Melonakos to Umar Arshad
-** Passed
-* Concluding remarks
+*Introductions
+*Presentation of [slides](https://docs.google.com/presentation/d/1NTFzQeaMuyXrwOQM-8Y4JFLVXZ8T9_HICzAJ0Cd1nTA/edit?usp=sharing) (Umar)
+*Motion to transfer Chair from John Melonakos to Umar Arshad
+**Passed
+*Concluding remarks
 
 ## October 18, 2021
 **Agenda**
-* Introductions
-* Presentation of [slides](https://docs.google.com/presentation/d/13JHtKgbuTsFaOfZJkwqXkdGCcmxmmeh3ZhEVheVSXJM/edit?usp=sharing) (John)
-* Concluding remarks
+*Introductions
+*Presentation of [slides](https://docs.google.com/presentation/d/13JHtKgbuTsFaOfZJkwqXkdGCcmxmmeh3ZhEVheVSXJM/edit?usp=sharing) (John)
+*Concluding remarks
