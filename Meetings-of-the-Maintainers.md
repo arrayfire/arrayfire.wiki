@@ -4,11 +4,17 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 
 # Upcoming Meetings
 
-## April 18, 2022
+## July 18, 2022
 **Agenda**
 * TBD
 
 # Past Meetings
+
+## April 18, 2022
+**Agenda**
+* Introductions
+* Presentation of [slides](https://docs.google.com/presentation/d/1sq6oMKvDiQrdJB4nHzCDEuYIXRN_jtGQJEtsAqEdd1I/edit?usp=sharing) (Umar)
+* Concluding remarks
 
 ## January 24, 2022
 **Agenda**
@@ -21,12 +27,5 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 ## October 18, 2021
 **Agenda**
 * Introductions
-* Solicit upfront input to guide the meeting
-* Discuss metrics (funding, users, notable case studies)
-* Discuss outstanding issues
-* Discuss roadmap
-* Discuss partnerships
-* Discuss fundraising (e.g. numFocus application)
-* Discuss any special issues/voting actions
-* Set goals
-* Concluding remarks and discussing any scheduling details
+* Presentation of [slides](https://docs.google.com/presentation/d/13JHtKgbuTsFaOfZJkwqXkdGCcmxmmeh3ZhEVheVSXJM/edit?usp=sharing) (John)
+* Concluding remarks
