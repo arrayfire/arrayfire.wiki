@@ -4,11 +4,17 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 
 # Upcoming Meetings
 
-## July 18, 2022
+## October 17, 2022
 **Agenda**
 * TBD
 
 # Past Meetings
+
+## July 18, 2022
+**Agenda**
+* Introductions
+* Presentation of [slides](https://docs.google.com/presentation/d/1zashLYyspR5AAV2yVKbbcaTXkbBfoiVmq4I3oQNsbqQ/edit?usp=sharing) (Umar)
+* Concluding remarks
 
 ## April 18, 2022
 **Agenda**
