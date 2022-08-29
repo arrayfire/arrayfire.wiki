@@ -37,9 +37,9 @@ Please fetch the boost download URL from https://www.boost.org/users/download/ a
 
 ``` bash
 # Using OpenBLAS
-sudo apt-get install libopenblas-dev libfftw3-dev liblapacke-dev
+sudo apt-get install libopenblas-dev libfftw3-dev liblapack-dev
  # Using ATLAS
-sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapacke-dev
+sudo apt-get install libatlas3gf-base libatlas-dev libfftw3-dev liblapack-dev
 ```
 Note: There is a [known issue](https://github.com/arrayfire/arrayfire/issues/1532#issue-169307723) on Ubuntu 16.04, atlas and lapacke combination causes undefined reference errors as the version of lapacke that comes with package manager is broken. We recommend using OpenBLAS on ubuntu 16.04.
 
