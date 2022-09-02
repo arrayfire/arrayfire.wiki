@@ -1,13 +1,13 @@
 The ArrayFire mission is to develop open-source software for advancing science and technology through the fastest and most productive library for tensor computing. We welcome interested developers worldwide to participate in the ArrayFire community and its leadership roles. Together we aim to foster an excellent technical computing experience for users and developers.
 
-The library's goal is to provide a vendor-neutral and easy-to-use technical computing experience while maintaining our core focus on top performance. This goal is accomplished through the following commitments:
+The library's goal is to provide a vendor-neutral and easy-to-use technical computing experience while maintaining our core focus on top performance. We accomplish this goal through the following commitments:
 
-* **High utility to technical computing**:
-  * A commitment to always providing the common set of math, science, and engineering technical computing functions needed to accomplish technical computing objectives.
-  * A commitment to providing wrappers for these functions in the popular languages used by technical computing developers, e.g. C/C++, Fortran, Python, Rust, etc.
+* **High-utility in technical computing**:
+  * A commitment to consistently providing the standard set of math, science, and engineering technical computing functions needed to accomplish technical computing objectives.
+  * A commitment to providing wrappers for these functions in the popular languages technical computing developers use, e.g., C/C++, Fortran, Python, Rust, etc.
 
 * **Vendor-neutrality**:
-  * A commitment to run on all popular heterogeneous computing frameworks, e.g. CUDA, OpenCL, oneAPI, x86, without favoritism towards any particular device, e.g. CPUs, GPUs, etc. Software projects that rely on ArrayFire can expect to continuously have the fastest possible code into the future via a mere upgrade of the ArrayFire library as we continuously fulfill our mission.
+  * A commitment to run on all popular heterogeneous computing frameworks, e.g., CUDA, OpenCL, oneAPI, x86, without favoritism towards any particular device, e.g., CPUs, GPUs, etc. Software projects that rely on ArrayFire can expect to continuously have the fastest possible code into the future via a mere upgrade of the ArrayFire library as we fulfill our mission.
   * A commitment to optimize the library while regularly keeping pace with the evolving technical computing market, avoiding the high maintenance costs of evolving lower-level kernel code into the future.
 
 * **Easy-to-use**:
