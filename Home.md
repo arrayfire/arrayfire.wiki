@@ -17,13 +17,13 @@ ArrayFire maintainers lead our community and are also available for answering qu
 
 Maintainers are:
 
-* [Umar Arshad](https://github.com/umar456), ArrayFire - Maintainer Chair
+* [Umar Arshad](https://github.com/umar456), Intel - Maintainer Chair
 * [Pradeep Gargipati](https://github.com/9prady9), VoltronData
 * [Chris McClanahan](https://github.com/mcclanahoochie), Google
-* [John Melonakos](https://github.com/melonakos), ArrayFire
-* [Gallagher Pryor](https://github.com/gpryor), ArrayFire
+* [John Melonakos](https://github.com/melonakos), Intel
+* [Gallagher Pryor](https://github.com/gpryor), Intel
 * [Pavan Yalamanchili](https://github.com/pavanky), Twitter
-* [Stefan Yurkevitch](https://github.com/syurkevi), ArrayFire
+* [Stefan Yurkevitch](https://github.com/syurkevi), Intel
 
 We are grateful for the support of our maintainers as well as their respective employers for encouraging open source contributions.
 
