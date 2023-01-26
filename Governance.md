@@ -1,35 +1,35 @@
-[The Mission of ArrayFire](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement) draws a very diverse community of participants, collaborators, and contributors, who have wildly different interests and goals but are unified in the pursuit of productive performance for technical computing functions. We establish high standards for collaboration, debate, delegation of responsibility, and ethics in order to pursue excellence and to attract a talented and diverse global community.
+[The Mission of ArrayFire](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement) draws a diverse community of participants, collaborators, and contributors, who have wildly different interests and goals but are unified in the pursuit of productive performance for technical computing functions. We establish high standards for collaboration, debate, delegation of responsibility, and ethics to pursue excellence and to attract a talented and diverse global community.
 
-The ArrayFire project is a meritocratic, consensus-based community project. Anyone with an interest in the project can join the community, contribute to the project design, and participate in the decision-making process. This document describes how that participation takes place and how to earn merit within the project community.
+The ArrayFire project is a meritocratic, consensus-based community project. Anyone interested in the project can join the community, contribute to the design, and participate in the decision-making process. This document describes how that participation takes place and how to earn merit within the project community.
 
 # Overview
 
 The ArrayFire project is governed by our [Code of Conduct](https://github.com/arrayfire/arrayfire/wiki/Code-Of-Conduct). It lays out our expectations of those who participate, represent, or engage with the project. Essentially, it calls on people to treat one another with respect regardless of their differences of opinion, and it is the foundation for all of our governance practices.
 
-ArrayFire itself is published under a liberal open source BSD-3 license and has an open, active, and thriving developer community. The copyrights are being held by the contributing organizations and individuals.
+ArrayFire is published under a liberal open-source BSD-3 license and has an open, active, and thriving developer community. AccelerEyes, LLC (dba ArrayFire) holds the copyrights.
 
 Our goals in setting up the governance structures of the ArrayFire project are to ensure that:
 
-1. There is a defined process that helps people participate in decisions regarding the ArrayFire community and distribution. It should be clear who is responsible for any given decision, and how others might contribute to the outcome.
+1. There is a defined process that helps people participate in decisions regarding the ArrayFire community and distribution. It should be clear who is responsible for any given decision and how others might contribute to the outcome.
 2. Decisions regarding the ArrayFire distribution and community are taken in an accountable, fair, and transparent fashion.
-3. Necessary decisions are actually taken, even when there is no clear consensus among the community. There is a single path for the appeal or escalation of a decision when needed.
+3. Necessary decisions are taken, even when there is no clear consensus among the community. There is a single path for the appeal or escalation of a decision when needed.
 
 # Roles and responsibilities
 
-This section describes the formal roles that members of the community may engage in and their authority within the project.
+This section describes the formal roles that community members may engage in and their authority within the project.
 
 ## Users
 
-Users are community members who have a need for the project. They are the most important members of the community, and without them, the project would have no purpose. Anyone can be a user; there are no special requirements.
+Users are community members who need the project. They are the most important members of the community, and without them, the project would have no purpose. Anyone can be a user; there are no special requirements.
 
-The project asks its users to participate in the project and community as much as possible. User contributions enable the project team to ensure that they are satisfying the needs of those users. Common user contributions include (but are not limited to):
+The project asks its users to participate in the project and community as much as possible. User contributions enable the project team to ensure that they satisfy the needs of those users. Typical user contributions include (but are not limited to):
 
-* evangelizing about the project (e.g. a link on a website and word-of-mouth awareness raising)
+* evangelizing about the project (e.g., a link on a website and word-of-mouth awareness raising)
 * informing developers of strengths and weaknesses from a new user perspective
-* providing moral support (a 'thank you' goes a long way)
+* providing moral support (a "thank you" goes a long way)
 * providing financial support (the software is open source, but its developers need to eat)
 
-Users who continue to engage with the project and its community will often become more and more involved. Such users may find themselves becoming Contributors, as described in the next section. The ArrayFire [user group](https://groups.google.com/forum/#!forum/arrayfire-users) is an appropriate place to ask related questions or to get involved in any way.
+Users who continue to engage with the project and its community will often become more and more involved. Such users may become Contributors, as described in the next section. The ArrayFire [user group](https://groups.google.com/forum/#!forum/arrayfire-users) is an appropriate place to ask related questions or to get involved in any way.
 
 ## Contributors
 
@@ -51,7 +51,7 @@ Contributors engage with the project through the issue tracker and mailing list 
 
 ## Maintainers
 
-Maintainers consist of individuals identified as ‘project owners’ on the development site. Maintainers’ responsibilities ensure the smooth running of the project. Maintainers are expected to review code contributions, participate in strategic planning, approve changes to the governance model and manage the copyrights within the project outputs. The maintainers provide a publicly accessible roadmap for the project.
+Maintainers are individuals identified as ‘project owners’ on the development site. Maintainers’ responsibilities ensure the smooth running of the project. Maintainers are expected to review code contributions, participate in strategic planning, approve changes to the governance model and manage the copyrights within the project outputs. The maintainers provide a publicly accessible roadmap for the project.
 
 Maintainership is by invitation from the existing maintainers. A nomination will result in discussion and then a majority vote by existing maintainers.
 
@@ -61,13 +61,13 @@ The maintainer chair is ultimately responsible for dispute resolution, should it
 
 ## Maintainer Chair
 
-The Chair is a single individual, voted for by the maintainers. Once someone has been appointed Chair, they remain in that role until they choose to retire, or the maintainers vote for a replacement.
+The Chair is a single individual, voted for by the maintainers. Once someone has been appointed Chair, they remain in that role until they choose to retire or the maintainers vote for a replacement.
 
-The Chair has no additional authority over other maintainers: the role is coordinator and facilitator. The Chair is also expected to ensure that all governance processes are adhered to and has the casting vote when the project fails to reach consensus.
+The Chair has no additional authority over other maintainers: the role is coordinator and facilitator. The Chair is also expected to ensure that all governance processes are adhered to and has the casting vote when the project fails to reach a consensus.
 
 # Support
 
-All participants in the community are encouraged to provide support for new users within the maintenance infrastructure. This support is provided as a way of growing the community. Those seeking support should recognize that all support activity within the project is voluntary and is therefore provided as and when time allows. A user requiring guaranteed response times or results should therefore seek to purchase a support contract from the ArrayFire founding corporation: AccelerEyes LLC (doing business as ArrayFire). However, for those willing to engage with the project on its own terms and willing to help support other users, the following community support channels are ideal:
+All participants in the community are encouraged to provide support for new users within the maintenance infrastructure. This support is provided as a way of growing the community. Those seeking support should recognize that all support activity within the project is voluntary and is therefore provided as and when time allows. A user requiring guaranteed response times or results should therefore seek to purchase a support contract from the ArrayFire founding corporation: AccelerEyes LLC (doing business as ArrayFire). However, for those willing to engage with the project on its terms and willing to help support other users, the following community support channels are ideal:
 
 * Free Community Options
   * ArrayFire [mailing list](https://groups.google.com/forum/#!forum/arrayfire-users)
@@ -82,15 +82,15 @@ All participants in the community are encouraged to provide support for new user
 
 # Decision-making Process
 
-Decisions about the future of the project are made through discussion with all members of the community, from the newest user to the most experienced maintainer. All non-sensitive maintenance discussion takes place on the ArrayFire user’s mailing list. Occasionally, sensitive discussion occurs privately.
+Decisions about the project's future are made through discussion with all community members, from the newest user to the most experienced maintainer. All non-sensitive maintenance discussion takes place on the ArrayFire user’s mailing list. Occasionally, sensitive discussion occurs privately.
 
-In order to ensure that the project is not bogged down by endless discussion and continual voting, the project operates a policy of lazy consensus. This allows the majority of decisions to be made without resorting to a formal vote.
+To ensure that the project is not bogged down by endless discussion and continual voting, the project operates a policy of lazy consensus. This allows most decisions to be made without resorting to a formal vote.
 
 # Voting
 
-Not all decisions can be made using lazy consensus. Issues such as those affecting the strategic direction or legal standing of the project must gain explicit approval in the form of a vote. Every member of the community is encouraged to express their opinions in all discussions and all votes. However, only maintainers have binding votes for the purposes of decision-making.
+Not all decisions can be made using lazy consensus. Issues such as those affecting the strategic direction or legal standing of the project must gain explicit approval in the form of a vote. Every community member is encouraged to express their opinions in all discussions and all votes. However, only maintainers have binding votes for decision-making.
 
-Formal votes on issues or proposals can be called in the quarterly maintainer meetings with a majority vote of maintainers deciding the matter.
+Formal votes on issues or proposals can be called in the quarterly maintainer meetings, with a majority vote of maintainers deciding the matter.
 
 # Contribution Process
 
@@ -98,10 +98,10 @@ Anyone can contribute to the project, regardless of their skills, as there are m
 
 The ArrayFire developer mailing list is the most appropriate place for a contributor to ask for help when making their first contribution.
 
-All contributions to the ArrayFire project have to be made under the terms of the BSD-3 license. All of ArrayFire (and we really mean all of it) is released under this license. We insist upon all contributions being released under the same license to simplify the life of our users. This ensures a clear licensing policy.
+All contributions to the ArrayFire project must be made under the terms of the BSD-3 license. All of ArrayFire (and we mean *all* of it) is released under this license. We insist that all contributions be released under the same license to simplify the life of our users. This ensures a clear licensing policy.
 
-All copyrights remain with the original contributing organization or individual. The copyrights are managed on a file-to-file basis and are clearly listed at the top of each file in the ArrayFire repository. A contributor is eligible to claim copyright for any non-trivial change (e.g. formatting changes are considered trivial).
+All copyrights remain with the original contributing organization or individual. The copyrights are managed file-to-file and are listed at the top of each file in the ArrayFire repository. A contributor can claim copyright for any non-trivial change (e.g., formatting changes are considered trivial).
 
-For more information about coding guidelines and licensing please refer to the [ArrayFire Source Code Structure and Coding Standards](https://github.com/arrayfire/arrayfire/wiki/Contributing-Code-to-ArrayFire).
+For more information about coding guidelines and licensing, please refer to the [ArrayFire Source Code Structure and Coding Standards](https://github.com/arrayfire/arrayfire/wiki/Contributing-Code-to-ArrayFire).
 
 (Original text courtesy of the [HPX project](https://hpx.stellar-group.org/governance/).)
