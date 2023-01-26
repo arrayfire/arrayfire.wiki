@@ -1,6 +1,6 @@
 Welcome to the ArrayFire Community Wiki!
 
-The wiki contains:
+The wiki contains the following:
 * ArrayFire community information
 * Information on downloading and installing ArrayFire
 * Information on making code contributions
@@ -13,7 +13,7 @@ The sidebar navigation will guide you to the right spot.
 
 For routine matters, use the [User Group](https://groups.google.com/forum/#!forum/arrayfire-users) to ask questions.
 
-ArrayFire maintainers lead our community and are also available for answering questions if the User Group does not suffice. [[Meetings of the Maintainers]] are quarterly and open to the public.
+ArrayFire maintainers lead our community and are available to answer questions if the User Group does not suffice. [[Meetings of the Maintainers]] are quarterly and open to the public.
 
 Maintainers are:
 
@@ -25,7 +25,7 @@ Maintainers are:
 * [Pavan Yalamanchili](https://github.com/pavanky), Twitter
 * [Stefan Yurkevitch](https://github.com/syurkevi), Intel
 
-We are grateful for the support of our maintainers as well as their respective employers for encouraging open source contributions.
+We are grateful for the support of our maintainers and their respective employers for encouraging open-source contributions.
 
 And most importantly, we thank each of you for your support in time, money, and/or attention to the [ArrayFire Mission](https://github.com/arrayfire/arrayfire/wiki/The-ArrayFire-Mission-Statement)!
 
