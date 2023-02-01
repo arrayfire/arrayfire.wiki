@@ -1,6 +1,6 @@
 In quarterly [[Meetings of the Maintainers]], we review the following roadmap setting a high-level direction for future work. The suggested version numbers and features are not binding and often change. The information is updated once per quarter.
 
-# v3.9 (Apr 2023)
+# ArrayFire 3.9 (Apr 2023)
 * Beta support for oneAPI
 * Broadcasting
 * intl/uintl versions of select/replace to fix accuracy issues [1 hour]
@@ -8,7 +8,7 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
 * Non-linear interp [40 hours]
   * https://numpy.org/doc/stable/reference/generated/numpy.interp.html
 
-# V3.10 (Oct 2023)
+# ArrayFire 3.10 (Oct 2023)
 * Continuous delivery
   * Support more distro packages
     * Based on Debian [2 hours]
@@ -20,8 +20,7 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
   * https://numpy.org/doc/stable/reference/random/generated/numpy.random.permutation.html
 * Stream function/Input streaming [80 hours]
 
-
-# 3.11
+# ArrayFire 3.11 (Apr 2024)
 * Data Frames
 * JIT CPU
 * Multi-GPU
@@ -29,12 +28,10 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
 * CPU Optimization/Parallelism
 * OpenCL targeting multiple devices(CPU specific kernels)
 
-
-# v4.0
-* TBD
+# ArrayFire 4.0 (Oct 2024)
 * Support only float/double for pow
-* ND Arrays? Is there interest that should be answered prior to implementation?
-* Drop unnecessary type support for existing API for example, drop unused types from image processing.
+* ND Arrays? Is there interest that should be answered before implementation?
+* Drop unnecessary type support for existing API; for example, drop unused types from image processing.
 * Char -> bool types
 * Merge index and index_gen
 * Merge assign and assign_gen
@@ -59,7 +56,7 @@ API Changes
 ## Bug Fixes
 * [BUG] LAPACKE Error when using solve on OpenCL backend bug
 * test_svd_dense_opencl fails on Ubuntu 20.04 LTS using NVIDIA OpenCL on AWS g3s.xlarge instance bug
-* test_array_cpu hangs on Ubuntu 20.04 LTS using NVIDA OpenCL bug
+* test_array_cpu hangs on Ubuntu 20.04 LTS using NVIDIA OpenCL bug
 * Failed tests when compiling on AWS c6gd.2xlarge Instance bug
 * [BUG] Unable to use forge/windows in arrayfire (MacOS Big Sur) bug
 * [BUG] matmul nondeterministic result on CPU backend with gomp bug dependency
