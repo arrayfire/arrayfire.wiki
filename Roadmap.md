@@ -1,32 +1,43 @@
 In quarterly [[Meetings of the Maintainers]], we review the following roadmap setting a high-level direction for future work. The suggested version numbers and features are not binding and often change. The information is updated once per quarter.
 
-# v3.8.2
-* Continuous delivery
-  * Support more distro packages
-    * 20.04 [4-8 hours]
-    * Based on Debian [2 hours]
-    * Cent OS 7/8[16 hours]
-    * Perhaps Amazon Linux AMI (or more cloud providers) if it gives better experience for users compared to using sh files
-  * Python CI [16 hours]
-* Memory corruption issues with af_get_device_ptr() when not followed by sync() bug[4 hours]
-* Debugging/Diagnostic functions [2 hours]
-
-# v3.9
-* Non-linear interp [40 hours]
-  * https://numpy.org/doc/stable/reference/generated/numpy.interp.html
+# v3.9 (Apr 2023)
+* Beta support for oneAPI
+* Broadcasting
 * intl/uintl versions of select/replace to fix accuracy issues [1 hour]
   * https://github.com/arrayfire/arrayfire/pull/3115
-* Stream function/Input streaming [80 hours]
+* Non-linear interp [40 hours]
+  * https://numpy.org/doc/stable/reference/generated/numpy.interp.html
+
+# V3.10 (Oct 2023)
+* Continuous delivery
+  * Support more distro packages
+    * Based on Debian [2 hours]
+    * Cent OS 7/8 [16 hours]
+    * Perhaps Amazon Linux AMI (or more cloud providers) if it gives a better experience for users compared to using sh files
+  * Python CI [16 hours]
+* Debugging/Diagnostic functions [2 hours]
 * Random Shuffle
   * https://numpy.org/doc/stable/reference/random/generated/numpy.random.permutation.html
+* Stream function/Input streaming [80 hours]
 
-# V3.10
-* oneAPI support [320 hours]
-* Hardware abstraction Layer
-* Custom kernels using SYCL/OpenCL
+
+# 3.11
+* Data Frames
+* JIT CPU
+* Multi-GPU
+* Multiple backend interoperability
+* CPU Optimization/Parallelism
+* OpenCL targeting multiple devices(CPU specific kernels)
+
 
 # v4.0
 * TBD
+* Support only float/double for pow
+* ND Arrays? Is there interest that should be answered prior to implementation?
+* Drop unnecessary type support for existing API for example, drop unused types from image processing.
+* Char -> bool types
+* Merge index and index_gen
+* Merge assign and assign_gen
 
 
 # Brainstorming List
@@ -35,30 +46,11 @@ Items from the list below are mapped to the
 ## Features
 
 No API Changes
-
-* JIT CPU
-* Hardware abstraction layer
-* Multi-GPU
-* Random Shuffle
-  * https://numpy.org/doc/stable/reference/random/generated/numpy.random.permutation.html
-* Timeline Support for multiple backends
-* CPU Optimization/Parallelism
-* OpenCL targeting multiple devices(CPU specific kernels)
-* Multiple backend interoperability
 * Pan ArrayFire support to accept an existing array as output
-* Data frames?
 * Strings? String operations on af::array
-* Support only float/double for pow
 * Simpler graphics API
 
-API Breaking Changes
-
-* ND Arrays? Is there interest that should be answered prior to implementation?
-* Drop unnecessary type support for existing API for example, drop unused types from image processing.
-* Char -> bool types
-* Merge index and index_gen
-* Merge assign and assign_gen
-
+API Changes
 
 ## Maintenance
 * Add additional hardware to CI
@@ -95,5 +87,5 @@ API Breaking Changes
 
 ## Documentation
 * Internals: jit, memory manager, af::proxy
-* Better API documentation?
-* New examples?
+* Better API documentation
+* New examples
