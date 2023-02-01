@@ -9,6 +9,7 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
   * https://numpy.org/doc/stable/reference/generated/numpy.interp.html
 
 # ArrayFire 3.10 (Oct 2023)
+* Improved oneAPI performance
 * Continuous delivery
   * Support more distro packages
     * Based on Debian [2 hours]
