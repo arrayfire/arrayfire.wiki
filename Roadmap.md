@@ -8,7 +8,7 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
 * Non-linear interp [40 hours]
   * https://numpy.org/doc/stable/reference/generated/numpy.interp.html
 
-# ArrayFire 3.10 (Jan 2023)
+# ArrayFire 3.10 (Jan 2024)
 * Improved oneAPI performance
 * Continuous delivery
   * Support more distro packages
