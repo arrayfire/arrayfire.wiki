@@ -53,6 +53,8 @@ API Changes
 ## Maintenance
 * Add additional hardware to CI
 * benchmarking regressions
+* Add bf16 support
+* Backend interop between backends
 
 ## Bug Fixes
 * [BUG] LAPACKE Error when using solve on OpenCL backend bug
