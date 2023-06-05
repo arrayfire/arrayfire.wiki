@@ -5,7 +5,7 @@
   * [Governance](Governance)
   * [Sponsorship](Sponsorship)
   * [Meetings](Meetings-of-the-Maintainers)
-  * [The ArrayFire Roadmap](Roadmap)
+  * [Roadmap](The-ArrayFire-Roadmap)
 
 ***
 
