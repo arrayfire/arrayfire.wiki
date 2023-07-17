@@ -22,7 +22,7 @@ Maintainers are:
 * [Chris McClanahan](https://github.com/mcclanahoochie), Google
 * [John Melonakos](https://github.com/melonakos), Intel
 * [Gallagher Pryor](https://github.com/gpryor), Intel
-* [Pavan Yalamanchili](https://github.com/pavanky), Twitter
+* [Pavan Yalamanchili](https://github.com/pavanky), Meta
 * [Stefan Yurkevitch](https://github.com/syurkevi), Intel
 
 We are grateful for the support of our maintainers and their respective employers for encouraging open-source contributions.
