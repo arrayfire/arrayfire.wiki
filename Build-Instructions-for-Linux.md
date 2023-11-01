@@ -88,7 +88,15 @@ sudo apt-get install ocl-icd-opencl-dev
 
 Please note that ArrayFire also requires [clBLAS](https://github.com/arrayfire/clBLAS), 
 [clFFT](https://github.com/arrayfire/clFFT) and [Boost.Compute](https://github.com/kylelutz/compute)
-but these will automatically be checked out during the compilation stage.
+but these will automatically be checked out during the compilation stage.  
+
+### OneAPI backend dependencies
+Required:
+Installed OneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
+Once toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars.sh script. For example:
+```
+source /opt/intel/oneapi/setvars.sh
+```
 
 ## ArrayFire graphics library
 Required:
@@ -129,6 +137,7 @@ CMake Options:
 | AF_BUILD_CPU          | Enable CPU backend       | ON              |
 | AF_BUILD_CUDA         | Enable CUDA backend      | ON <sup>1</sup> |
 | AF_BUILD_OPENCL       | Enable OpenCL backend    | ON <sup>2</sup> |
+| AF_BUILD_ONEAPI       | Enable OneAPI backend    | OFF             |
 | AF_BUILD_EXAMPLES     | Build examples           | ON              |
 | BUILD_TESTING         | Build tests              | ON              |
 | CMAKE_BUILD_TYPE      | Set build type           |                 |
