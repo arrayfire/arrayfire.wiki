@@ -85,7 +85,16 @@ available OpenCL SDKs along with Python 2.
 - [Python 2](https://www.python.org/downloads/)
 
 Note: clBLAS, clFFT and Boost.Compute are automatically downloaded and built
-by CMake.
+by CMake.  
+
+## OneAPI backend
+Required:
+Installed OneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
+Once toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars script. For example:
+```
+"C:\Program Files (x86)\Intel\oneAPI\setvars.bat"
+```
+Building the OneAPI backend will also require setting the `AF_BUILD_ONEAPI=1` CMake option as the OneAPI backend is disabled by default.
 
 # ArrayFire Build Instructions
 
