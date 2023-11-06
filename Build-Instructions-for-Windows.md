@@ -69,14 +69,14 @@ In addition to Boost (>= v1.51) and FreeImage, you will also need:
   - Follow the build instructions below to configure the project to point to
     the v140 toolset.
 
-## OneAPI backend
-Required:
-Installed OneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
-Once toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars script. For example:
+## oneAPI backend
+Required:  Install oneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
+
+Once the toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars script. For example:
 ```
 "C:\Program Files (x86)\Intel\oneAPI\setvars.bat"
 ```
-Building the OneAPI backend will also require setting the `AF_BUILD_ONEAPI=1` CMake option, as the OneAPI backend is disabled by default.
+Building the oneAPI backend requires setting the `AF_BUILD_ONEAPI=1` CMake option since the oneAPI backend is disabled by default.
 
 ## OpenCL backend
 
