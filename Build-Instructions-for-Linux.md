@@ -5,6 +5,7 @@ Overview:
     * [General dependencies](#general-dependencies)
     * [CPU backend dependencies](#cpu-backend-dependencies)
     * [CUDA backend dependencies](#cuda-backend-dependencies)
+    * [oneAPI backend dependencies](#oneapi-backend-dependencies)
     * [OpenCL backend dependencies](#opencl-backend-dependencies)
     * [Graphics support](#arrayfire-graphics-library)
 * [Getting ArrayFire](#getting-arrayfire)
@@ -57,6 +58,14 @@ $ sudo apt-get update
 $ sudo apt-get install cuda
 ```
 
+### oneAPI backend dependencies
+Required:
+Installed OneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
+Once toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars.sh script. For example:
+```
+source /opt/intel/oneapi/setvars.sh
+```
+
 ### OpenCL backend dependencies
 Required:
 * An OpenCL SDK which may be one of the following
@@ -89,14 +98,6 @@ sudo apt-get install ocl-icd-opencl-dev
 Please note that ArrayFire also requires [clBLAS](https://github.com/arrayfire/clBLAS), 
 [clFFT](https://github.com/arrayfire/clFFT) and [Boost.Compute](https://github.com/kylelutz/compute)
 but these will automatically be checked out during the compilation stage.  
-
-### OneAPI backend dependencies
-Required:
-Installed OneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
-Once toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars.sh script. For example:
-```
-source /opt/intel/oneapi/setvars.sh
-```
 
 ## ArrayFire graphics library
 Required:
