@@ -59,9 +59,9 @@ $ sudo apt-get install cuda
 ```
 
 ### oneAPI backend dependencies
-Required:
-Installed OneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
-Once toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars.sh script. For example:
+Required:  Install the oneAPI [Base Toolkit](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) with compiler and libraries.
+
+Once the toolkit is installed, enable necessary paths to all compilers and libraries by running the setvars.sh script. For example:
 ```
 source /opt/intel/oneapi/setvars.sh
 ```
