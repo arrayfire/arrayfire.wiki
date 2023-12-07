@@ -1,12 +1,8 @@
 # Overview
 
-In this page, we plan for meetings of the maintainers and archive minutes from those meetings, held quarterly. Use [this calendar invite](https://calendar.google.com/event?action=TEMPLATE&tmeid=NzMwb3B0bGFzcjIxM2l2MWxlZ2RjM2pwdGRfMjAyMTEwMTlUMDAzMDAwWiBkbzM2b2Jnam1scmduMHY0cXAwMDNoZzBrY0Bn&tmsrc=do36obgjmlrgn0v4qp003hg0kc%40group.calendar.google.com&scp=ALL) to add the meeting to your calendar. All meetings are open to the public. See [Governance](https://github.com/arrayfire/arrayfire/wiki/Governance) for more information.
+In this page, we plan for meetings of the maintainers and archive minutes from those meetings, held twice annually. Use [this calendar invite](https://calendar.google.com/event?action=TEMPLATE&tmeid=NzMwb3B0bGFzcjIxM2l2MWxlZ2RjM2pwdGRfMjAyMTEwMTlUMDAzMDAwWiBkbzM2b2Jnam1scmduMHY0cXAwMDNoZzBrY0Bn&tmsrc=do36obgjmlrgn0v4qp003hg0kc%40group.calendar.google.com&scp=ALL) to add the meeting to your calendar. All meetings are open to the public. See [Governance](https://github.com/arrayfire/arrayfire/wiki/Governance) for more information.
 
 # Upcoming Meetings
-
-## October 16, 2023
-**Agenda**
-* TBD
 
 ## January 15, 2023
 **Agenda**
@@ -19,9 +15,6 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 * Introductions
 * Presentation of [slides](https://docs.google.com/presentation/d/1AJAiQaoybwlF2NApi28eMfo7qUHwqcJNkzshr7m0We0/edit?usp=sharing) (Umar)
 * Concluding remarks
-
-## April 17, 2023
-* Skipped
 
 ## January 23, 2023
 **Agenda**
