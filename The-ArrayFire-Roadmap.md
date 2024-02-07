@@ -8,7 +8,7 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
 * Non-linear interp [40 hours]
   * https://numpy.org/doc/stable/reference/generated/numpy.interp.html
 
-# ArrayFire 3.10 (Jan 2024)
+# ArrayFire 3.10 (Jul 2024)
 * Improved oneAPI performance
 * Continuous delivery
   * Support more distro packages
@@ -21,7 +21,7 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
   * https://numpy.org/doc/stable/reference/random/generated/numpy.random.permutation.html
 * Stream function/Input streaming [80 hours]
 
-# ArrayFire 3.11 (Jul 2024)
+# ArrayFire 3.11 (Jan 2025)
 * Data Frames
 * JIT CPU
 * Multi-GPU
@@ -29,7 +29,7 @@ In quarterly [[Meetings of the Maintainers]], we review the following roadmap se
 * CPU Optimization/Parallelism
 * OpenCL targeting multiple devices(CPU specific kernels)
 
-# ArrayFire 4.0 (Jan 2025)
+# ArrayFire 4.0 (Jul 2025)
 * Support only float/double for pow
 * ND Arrays? Is there interest that should be answered before implementation?
 * Drop unnecessary type support for existing API; for example, drop unused types from image processing.
