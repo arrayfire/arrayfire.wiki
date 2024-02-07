@@ -1,13 +1,5 @@
 In quarterly [[Meetings of the Maintainers]], we review the following roadmap setting a high-level direction for future work. The suggested version numbers and features are not binding and often change. The information is updated once per quarter.
 
-# ArrayFire 3.9 (Jul 2023)
-* Beta support for oneAPI
-* Broadcasting
-* intl/uintl versions of select/replace to fix accuracy issues [1 hour]
-  * https://github.com/arrayfire/arrayfire/pull/3115
-* Non-linear interp [40 hours]
-  * https://numpy.org/doc/stable/reference/generated/numpy.interp.html
-
 # ArrayFire 3.10 (Jul 2024)
 * Improved oneAPI performance
 * Continuous delivery
