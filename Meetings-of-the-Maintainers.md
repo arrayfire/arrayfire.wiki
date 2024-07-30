@@ -4,11 +4,17 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 
 # Upcoming Meetings
 
-## January 15, 2023
+## August 12, 2024
 **Agenda**
 * TBD
 
 # Past Meetings
+
+## February 12, 2024
+**Agenda**
+* Introductions
+* Presentation of [slides](https://docs.google.com/presentation/d/1-3aY0x-kRfznf4-wu0Sl71zdkNrvgt32I8RzcwbcNk0/edit?usp=sharing) (Umar)
+* Concluding remarks
 
 ## July 17, 2023
 **Agenda**
