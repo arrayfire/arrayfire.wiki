@@ -4,7 +4,7 @@ In this page, we plan for meetings of the maintainers and archive minutes from t
 
 # Upcoming Meetings
 
-## August 12, 2024
+## February 10, 2025
 **Agenda**
 * TBD
 
